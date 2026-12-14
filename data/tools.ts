@@ -1949,4 +1949,33 @@ export const TOOLS: Tool[] = [
       "Export a Webflow-ready page layout from a text description",
     ],
   },
+  {
+    slug: "jinglelark",
+    name: "JingleLark",
+    tagline: "AI radio imaging: station IDs, sweepers and DJ drops mixed and ready to air",
+    description: "JingleLark turns a line of script into a finished radio jingle, reading it in one of dozens of AI on-air voices and mixing it with an intro, bed and outro. Mixes are ducked and loudness-matched automatically, and only the voiceover costs credits, so you can rebuild the mix as often as you like.",
+    category: "video-audio",
+    tags: ["radio","jingles","text-to-speech","voiceover","audio-production"],
+    url: "https://jinglelark.com/",
+    pricing: "paid",
+    featured: false,
+    logo: "📻",
+    domain: "jinglelark.com",
+    pros: [
+          "One-time credit packs that never expire, no subscription",
+          "Unlimited free remixes and watermark-free downloads",
+          "Automatic ducking and loudness normalization",
+          "Voice cloning and roughly 30 script languages"
+    ],
+    cons: [
+          "Speaks scripts only and cannot sing",
+          "Voice segments capped at about 70 seconds",
+          "Most voices are English"
+    ],
+    useCases: [
+          "Internet and community radio station IDs",
+          "Show tags and sweepers for podcasters and DJs",
+          "Seasonal promos for small broadcasters"
+    ],
+  },
 ];
