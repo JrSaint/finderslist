@@ -1002,4 +1002,33 @@ export const DEVELOPER_TOOLS: DeveloperTool[] = [
       "A product manager tracks feature requests with custom priority and effort attributes",
     ],
   },
+  {
+    slug: "ml-junction",
+    name: "ML Junction",
+    tagline: "One API for every major AI model, with routing, fallback and per-request receipts",
+    description: "ML Junction is an AI gateway that routes each request to a suitable model across providers, with capability-safe fallback, sticky cache routing and bring-your-own-key support. Every request comes with a receipt showing the route taken, its cost and the privacy policy applied, and existing OpenAI or Anthropic SDK code works by swapping the base URL.",
+    category: "api-tools",
+    tags: ["ai-gateway","llm-routing","byok","openai-compatible","cost-control"],
+    url: "https://mljunction.com",
+    pricing: "paid",
+    featured: false,
+    logo: "🔀",
+    domain: "mljunction.com",
+    pros: [
+          "Drop-in compatibility with OpenAI and Anthropic SDKs",
+          "Automatic fallback that preserves required model capabilities",
+          "Per-request receipts for cost and privacy auditing",
+          "Bring-your-own-key option"
+    ],
+    cons: [
+          "Newer entrant with a smaller track record than established gateways",
+          "Pricing details are not prominent on the homepage",
+          "Adds another hop between your app and model providers"
+    ],
+    useCases: [
+          "SaaS teams shipping AI features across several model providers",
+          "Engineering teams enforcing AI spend and privacy policies",
+          "Adding resilient failover to production LLM calls"
+    ],
+  },
 ];
