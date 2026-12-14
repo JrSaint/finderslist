@@ -592,4 +592,33 @@ export const ECOMMERCE_TOOLS: EcommerceTool[] = [
       "Set up auto-fulfillment so every new order ships automatically without manual input",
     ],
   },
+  {
+    slug: "b2b-supplier-hub",
+    name: "B2B Supplier Hub",
+    tagline: "Find verified wholesale distributors, stock levels and prices by brand, product or UPC",
+    description: "B2B Supplier Hub helps Amazon wholesale sellers and online resellers find which distributors carry a product, along with stock, minimum orders and wholesale cost ranges, before paying anything. You pay to unlock a specific supplier's contact details, and a Chrome extension shows the distributors behind Amazon listings as you browse.",
+    category: "dropshipping",
+    tags: ["wholesale","sourcing","amazon-fba","suppliers","chrome-extension"],
+    url: "https://b2bsupplierhub.com",
+    pricing: "paid",
+    featured: false,
+    logo: "🏭",
+    domain: "b2bsupplierhub.com",
+    pros: [
+          "Stock, price range and data freshness visible before you unlock a supplier",
+          "Search by UPC, MPN, brand or keyword",
+          "Target Price calculation accounts for Amazon fees and shipping",
+          "Unlocked suppliers stay accessible even after cancelling"
+    ],
+    cons: [
+          "Plans start at $99/month with only a few supplier unlocks",
+          "Extra unlocks cost $100 each",
+          "Card required to start the 14-day trial"
+    ],
+    useCases: [
+          "Amazon wholesale sellers sourcing new brands",
+          "Online resellers comparing distributors on stock and minimum order",
+          "Small retail buyers looking for authorized suppliers"
+    ],
+  },
 ];
