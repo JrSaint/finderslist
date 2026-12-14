@@ -666,4 +666,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
       "Review your week's planned vs actual time to improve estimation over time",
     ],
   },
+  {
+    slug: "mumbleflow",
+    name: "MumbleFlow",
+    tagline: "Local dictation and cited meeting notes for Apple Silicon Macs, $5 one-time",
+    description: "MumbleFlow is a native Mac app that turns spoken English into cleaned-up, punctuated text and drops it into whatever app you're using. Its Oat workspace records meetings on demand, producing timestamped transcripts with cited decisions and next steps, all processed and searchable locally.",
+    category: "ai-productivity",
+    tags: ["dictation","speech-to-text","meeting-notes","mac","local-ai"],
+    url: "https://mumble.helix-co.com/",
+    pricing: "paid",
+    featured: false,
+    logo: "🎙️",
+    domain: "mumble.helix-co.com",
+    pros: [
+          "One-time $5 price with no subscription",
+          "Speech processing and search run locally on your Mac",
+          "Meeting summaries link back to transcript timestamps",
+          "Removes filler words and applies your corrections automatically"
+    ],
+    cons: [
+          "Requires an Apple Silicon Mac on macOS 26 or later",
+          "English speech only",
+          "No calendar, Gmail or Slack integrations yet"
+    ],
+    useCases: [
+          "Dictating emails and documents hands-free",
+          "Capturing local, private meeting notes",
+          "Searching past meetings for decisions and action items"
+    ],
+  },
 ];
