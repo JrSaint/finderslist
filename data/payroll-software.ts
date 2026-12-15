@@ -611,4 +611,33 @@ export const PAYROLL_TOOLS: PayrollTool[] = [
           "HR professionals doing quick sanity checks on payroll scenarios before processing"
     ],
   },
+  {
+    slug: "payhr",
+    name: "payhr",
+    tagline: "Free payroll for Canadian small businesses, with timesheets and employee records",
+    description: "payhr is Canadian-built payroll software aimed at small businesses. Its free plan covers unlimited employees, contractors and pay runs along with timesheets and employee records, while automated payments and filing are sold as optional paid services. The company was founded in 2024 and is based in Brampton, Ontario.",
+    category: "payroll-processing",
+    tags: ["payroll","canada","small business","timesheets","free payroll","t4"],
+    url: "https://payhr.ca/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🍁",
+    domain: "payhr.ca",
+    pros: [
+          "Free plan with unlimited employees, contractors and pay runs",
+          "Built specifically for Canadian payroll rules and forms",
+          "Timesheets and employee records included",
+          "Low-cost upgrade for automated payments and remittances"
+    ],
+    cons: [
+          "Does not support Quebec payroll",
+          "Automated pay and filing carry monthly and per-use fees",
+          "Young company founded in 2024 with a limited track record"
+    ],
+    useCases: [
+          "Ontario small business running payroll without a monthly software fee",
+          "Owner paying a mix of employees and contractors from one system",
+          "Startup tracking timesheets and generating pay stubs and T4s"
+    ],
+  },
 ];
