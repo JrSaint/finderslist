@@ -544,4 +544,33 @@ export const FIELD_SERVICE_TOOLS: FieldServiceTool[] = [
       "Industrial services team managing equipment maintenance with asset lifecycle tracking",
     ],
   },
+  {
+    slug: "kaamcam",
+    name: "KaamCam",
+    tagline: "Field service software for contractors: job photos, scheduling, estimates and invoices",
+    description: "KaamCam is field service software built around job-site photo documentation for contractors. It keeps photos, schedules, estimates, invoices, time records and client details in one place across web, iOS and Android. Pricing is a single flat per-seat plan with every feature included, which keeps it simple for small crews.",
+    category: "mobile-workforce",
+    tags: ["field service","contractors","job photos","scheduling","estimates","invoicing"],
+    url: "https://kaamcam.com/",
+    pricing: "paid",
+    featured: false,
+    logo: "📸",
+    domain: "kaamcam.com",
+    pros: [
+          "One flat per-seat price with all features included",
+          "Job photo documentation tied to schedules and invoices",
+          "Web, iOS and Android apps",
+          "Seven-day trial with no credit card required"
+    ],
+    cons: [
+          "Some integrations are still marked as coming soon",
+          "Extra photo storage is a paid add-on",
+          "Newer product with a short track record versus established FSM platforms"
+    ],
+    useCases: [
+          "Remodeling contractor documenting job progress with timestamped photos",
+          "Small crew scheduling jobs and sending estimates from a phone",
+          "Owner-operator invoicing clients as soon as a job is finished"
+    ],
+  },
 ];
