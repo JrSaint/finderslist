@@ -1978,4 +1978,33 @@ export const TOOLS: Tool[] = [
           "Seasonal promos for small broadcasters"
     ],
   },
+  {
+    slug: "articulated",
+    name: "Articulated",
+    tagline: "AI speech coaching for articulation training and public speaking",
+    description: "Articulated is an AI speech coach for iOS and Android. Users practice interview answers, meeting updates, presentations and everyday conversations out loud, then get feedback on clarity, fluency, structure, vocabulary, confidence and engagement. A Phrase Lab targets unclear phrasing and progress tracking encourages regular practice, with personalized coaching behind a paid subscription.",
+    category: "productivity",
+    tags: ["speech coaching","public speaking","communication","interview practice","ai coach","mobile app"],
+    url: "https://articulated.app",
+    pricing: "paid",
+    featured: false,
+    logo: "🗣️",
+    domain: "articulated.app",
+    pros: [
+          "Feedback across clarity, fluency, structure and confidence",
+          "Practice scenarios for interviews, meetings and presentations",
+          "Phrase Lab focuses on fixing unclear phrasing",
+          "Available on both iOS and Android"
+    ],
+    cons: [
+          "Personalized coaching requires a paid subscription",
+          "Mobile only, with no web or desktop version",
+          "AI feedback is no substitute for a human speech coach on complex issues"
+    ],
+    useCases: [
+          "Job seeker rehearsing interview answers out loud",
+          "Manager tightening a presentation before a leadership meeting",
+          "Non-native speaker building clearer everyday articulation"
+    ],
+  },
 ];
