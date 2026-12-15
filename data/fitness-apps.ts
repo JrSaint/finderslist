@@ -501,4 +501,33 @@ export const FITNESS_APP_TOOLS: FitnessAppTool[] = [
       "Health-focused professional monitoring sleep quality and HRV trends for longevity",
     ],
   },
+  {
+    slug: "sugarfree",
+    name: "SugarFree: Sugar & Macros AI",
+    tagline: "Track sugar and macros with reviewable AI food estimates on iPhone",
+    description: "SugarFree is an iPhone food diary focused on sugar, calories and macros. Foods are logged by photo, barcode or text, and the app shows its nutrition and portion estimates for review before anything is saved. It is free to download with a Premium subscription for full access, and it is upfront that AI estimates can be wrong and that it is a self-tracking tool rather than medical advice.",
+    category: "nutrition-diet",
+    tags: ["sugar tracker","macros","food diary","ai nutrition","barcode scanner","ios app"],
+    url: "https://trysugarfree.com/en/",
+    pricing: "paid",
+    featured: false,
+    logo: "🍬",
+    domain: "trysugarfree.com",
+    pros: [
+          "Log food by photo, barcode or text",
+          "Estimates can be reviewed and corrected before saving",
+          "Sugar-first focus that general calorie apps lack",
+          "Daily trend views for sugar and macros"
+    ],
+    cons: [
+          "Full access requires a Premium subscription",
+          "AI estimates can be inaccurate and cannot detect hidden sugar in photos",
+          "iPhone only"
+    ],
+    useCases: [
+          "Someone cutting back on added sugar and wanting a daily tally",
+          "Macro tracker logging meals quickly from photos",
+          "Shopper scanning barcodes to compare sugar content"
+    ],
+  },
 ];
