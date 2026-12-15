@@ -573,4 +573,33 @@ export const ELEARNING_TOOLS: ElearningTool[] = [
     ],
     useCases: ["Technical skill instructors", "Certification prep courses", "Business skill trainers"],
   },
+  {
+    slug: "unscript",
+    name: "Unscript",
+    tagline: "Practice speaking English on iPhone with less and less of a script",
+    description: "Unscript is an iPhone and iPad app for English speaking practice built on a fading-script method. Each lesson runs four rounds, moving from the full script to keywords, then first letters, then no script at all. Speech practice runs on-device with recordings and spaced review, and the app needs no account and shows no ads.",
+    category: "microlearning",
+    tags: ["english speaking","language learning","ios app","spaced repetition","speaking practice"],
+    url: "https://hintlib.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "🗨️",
+    domain: "hintlib.com",
+    pros: [
+          "Fading-script method builds toward unscripted speaking",
+          "On-device speech practice with no account required",
+          "No ads and a sizeable set of free lessons",
+          "Spaced review brings back earlier material"
+    ],
+    cons: [
+          "iPhone and iPad only",
+          "Full lesson library requires paid access",
+          "Covers English speaking only, not grammar or writing"
+    ],
+    useCases: [
+          "English learner rehearsing everyday situations out loud",
+          "Professional preparing for meetings held in English",
+          "Self-study learner wanting short daily speaking drills"
+    ],
+  },
 ];
