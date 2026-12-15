@@ -724,4 +724,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Team wanting an open-source office editor with optional AI help"
     ],
   },
+  {
+    slug: "workcalclab",
+    name: "WorkCalcLab",
+    tagline: "Free calculators for work hours, time cards, shifts and pay",
+    description: "WorkCalcLab is a collection of browser-based calculators for everyday work maths. It covers work hours, time cards, timesheets, shifts, break time, decimal hours, overtime pay, salary conversions, pay raises and commissions. Everything runs in the browser with no account, which makes it a quick alternative to building a spreadsheet for a one-off calculation.",
+    category: "time-tracking",
+    tags: ["time card calculator","work hours","overtime","timesheet","salary calculator","free tool"],
+    url: "https://workcalclab.com/",
+    pricing: "free",
+    featured: false,
+    logo: "⏱️",
+    domain: "workcalclab.com",
+    pros: [
+          "Free with no account required",
+          "Covers hours, overtime, salary and commission in one place",
+          "Calculations run locally in the browser",
+          "Faster than building a spreadsheet for one-off sums"
+    ],
+    cons: [
+          "Does not store timesheets or track time continuously",
+          "No team features, approvals or payroll export",
+          "Results are estimates that ignore local labour rules"
+    ],
+    useCases: [
+          "Hourly worker totalling a week of shifts and breaks",
+          "Small business owner checking an overtime pay figure",
+          "Employee converting an hourly rate to an annual salary"
+    ],
+  },
 ];
