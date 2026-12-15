@@ -331,4 +331,33 @@ export const BUDGETING_APP_TOOLS: BudgetingAppTool[] = [
     cons: ["Desktop-first approach feels dated compared to mobile-native competitors", "Subscription pricing replaced the old one-time purchase model", "Steep learning curve for users who only need basic budgeting", "Mobile app is a companion to desktop — not a standalone solution"],
     useCases: ["Landlord tracking rental income, expenses, and tax deductions across multiple properties", "Investor needing detailed portfolio analysis with capital gains and cost basis tracking", "Power user managing every aspect of personal finance from budgeting to tax preparation"],
   },
+  {
+    slug: "cenno",
+    name: "Cenno",
+    tagline: "Private offline expense tracking for iPhone and iPad with rollover budgets",
+    description: "Cenno is an offline expense tracker for iPhone and iPad. It records unlimited expenses, supports rollover budgets and exports your records for free, with no account and no bank linking. Sync is optional and uses your own iCloud, while Cenno Pro adds imports, multiple ledgers, advanced reports, recurring entries and themes.",
+    category: "envelope-budgeting",
+    tags: ["expense tracker","offline","privacy","rollover budgets","ios app","no account"],
+    url: "https://cenno.app",
+    pricing: "freemium",
+    featured: false,
+    logo: "🧮",
+    domain: "cenno.app",
+    pros: [
+          "Works fully offline with no account or bank connection",
+          "Unlimited expenses, rollover budgets and export in the free tier",
+          "Optional sync through your own iCloud",
+          "No ads"
+    ],
+    cons: [
+          "iPhone and iPad only",
+          "Manual entry only, with no automatic bank import",
+          "Imports, multiple ledgers and advanced reports require Pro"
+    ],
+    useCases: [
+          "Privacy-minded user tracking spending without linking a bank",
+          "Budgeter carrying unspent category money into the next month",
+          "Traveler logging expenses offline and exporting them later"
+    ],
+  },
 ];
