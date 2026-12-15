@@ -542,4 +542,33 @@ export const MENTAL_HEALTH_TOOLS: MentalHealthTool[] = [
           "Recovery journal kept alongside meetings or counselling"
     ],
   },
+  {
+    slug: "bottle-me",
+    name: "Bottle Me",
+    tagline: "A private mood and emotion journal built around filling glass bottles with colour",
+    description: "Bottle Me is a mood and emotion tracker for iPhone and iPad that turns daily check-ins into glass bottles filled with colour. It is designed to support a private journaling routine and help users notice their own emotional patterns over time. Basic logging is free with a one-time Pro upgrade, and the app presents itself as a wellness tool rather than a substitute for clinical care.",
+    category: "mood-tracking",
+    tags: ["mood tracker","emotion journal","journaling","self-awareness","wellness","ios app"],
+    url: "https://bottleme.app/en",
+    pricing: "freemium",
+    featured: false,
+    logo: "🫙",
+    domain: "bottleme.app",
+    pros: [
+          "Distinctive visual approach that makes daily logging inviting",
+          "Core mood logging is free",
+          "Pro is a one-time purchase rather than a subscription",
+          "Private journaling with a clear privacy policy"
+    ],
+    cons: [
+          "iPhone and iPad only",
+          "No clinical tools, assessments or therapist access",
+          "Pro price is not published on the website"
+    ],
+    useCases: [
+          "Person building a short daily mood check-in habit",
+          "Journaler wanting to see emotional patterns across weeks",
+          "Couple using duo mode to share how each day felt"
+    ],
+  },
 ];
