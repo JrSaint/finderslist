@@ -695,4 +695,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Searching past meetings for decisions and action items"
     ],
   },
+  {
+    slug: "officedex",
+    name: "OfficeDex",
+    tagline: "Open-source desktop office suite with optional AI for docs, slides and sheets",
+    description: "OfficeDex is an open-source desktop office suite for macOS and Windows that edits DOCX, PPTX and XLSX files directly. Manual editing is free after registration, and an optional AI agent can draft from a brief or reference material and then refine by instruction. Files stay in a local workspace, with hosted AI billed in credits or routed through your own model provider.",
+    category: "ai-productivity",
+    tags: ["office suite","open source","docx","pptx","xlsx","ai writing","desktop app"],
+    url: "https://officedex.ai/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🗂️",
+    domain: "officedex.ai",
+    pros: [
+          "Open source under GPL-3.0",
+          "Edits standard DOCX, PPTX and XLSX files without conversion",
+          "Workspace files are stored locally",
+          "AI is optional and can use your own provider"
+    ],
+    cons: [
+          "Desktop only, with no web or mobile version",
+          "Hosted AI runs on credits and prompts are sent to the chosen AI service",
+          "Early-stage product next to mature office suites"
+    ],
+    useCases: [
+          "Consultant drafting a slide deck from a written brief",
+          "Analyst editing spreadsheets locally without a cloud office subscription",
+          "Team wanting an open-source office editor with optional AI help"
+    ],
+  },
 ];
