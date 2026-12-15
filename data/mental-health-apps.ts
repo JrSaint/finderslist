@@ -513,4 +513,33 @@ export const MENTAL_HEALTH_TOOLS: MentalHealthTool[] = [
       "Use self-help guides to develop coping strategies while waiting for a therapy appointment",
     ],
   },
+  {
+    slug: "drugfree",
+    name: "Drugfree: Sober Tracker",
+    tagline: "Private clean-day tracking, urge logs and journaling for iPhone and iPad",
+    description: "Drugfree is a self-tracking app for people changing their relationship with alcohol, nicotine and other habits. It tracks clean days, logs urges and keeps a private journal, and core tracking needs no account. An optional online Sober Coach requires explicit consent and is for adults only, and the app is clear that it is a support tool, not medical care, supervised detox or therapy.",
+    category: "substance-recovery",
+    tags: ["sobriety tracker","sober counter","urge log","journaling","habit change","ios app"],
+    url: "https://drugfree.app/",
+    pricing: "paid",
+    featured: false,
+    logo: "🌱",
+    domain: "drugfree.app",
+    pros: [
+          "Core tracking works without an account",
+          "Urge logging and journaling alongside the day counter",
+          "AI coach is opt-in and requires explicit consent",
+          "Lifetime purchase option as well as subscriptions"
+    ],
+    cons: [
+          "Full access requires a subscription or lifetime purchase",
+          "iPhone and iPad only",
+          "Not a substitute for medical care, detox or therapy"
+    ],
+    useCases: [
+          "Person tracking alcohol-free days privately",
+          "Someone quitting nicotine and logging urges to spot triggers",
+          "Recovery journal kept alongside meetings or counselling"
+    ],
+  },
 ];
