@@ -155,4 +155,33 @@ export const AI_CODING_TOOLS: AICodingTool[] = [
   { slug: "continue-dev", name: "Continue", tagline: "Open-source AI coding assistant that you can customize and self-host", description: "Continue is an open-source AI coding assistant for VS Code and JetBrains. It supports any LLM (local or cloud), custom slash commands, and context providers. Teams can self-host and customize it to fit their specific workflows, making it the most flexible AI coding tool available.", category: "code-completion", tags: ["continue", "open source", "customizable", "self-hosted", "vs code", "jetbrains"], url: "https://continue.dev", pricing: "free", featured: false, logo: "🔄", domain: "continue.dev", pros: ["Fully open-source and free with no usage limits", "Supports any LLM — local models, OpenAI, Anthropic, or self-hosted", "Custom slash commands and context providers for team-specific workflows", "Works in both VS Code and JetBrains IDEs", "Self-hostable for organizations with strict data privacy requirements"], cons: ["Requires configuration — not plug-and-play like GitHub Copilot", "Code completion quality depends entirely on the chosen LLM", "Smaller community than commercial alternatives", "Some features require technical knowledge to set up and maintain"], useCases: ["Team running local LLMs for code completion in an air-gapped environment", "Developer building custom slash commands for project-specific code generation", "Organization wanting full control over their AI coding assistant and data flow"] },
   { slug: "pieces", name: "Pieces for Developers", tagline: "AI-powered developer productivity suite with on-device processing", description: "Pieces is a developer productivity tool that saves, enriches, and reuses code snippets with AI. It provides on-device AI processing for privacy, context-aware code suggestions, and workflow copilot features. Integrates across browsers, IDEs, and collaboration tools.", category: "documentation", tags: ["pieces", "code snippets", "on-device ai", "productivity", "privacy", "workflow"], url: "https://pieces.app", pricing: "freemium", featured: false, logo: "🧩", domain: "pieces.app", pros: ["On-device AI processing — code never leaves your machine", "Automatically enriches saved snippets with context, tags, and descriptions", "Works across IDEs, browsers, and collaboration tools seamlessly", "Copilot features suggest relevant snippets from your personal library", "Free tier with generous on-device AI capabilities"], cons: ["Requires local compute resources for on-device AI processing", "Snippet library approach is niche compared to full coding assistants", "Smaller user base and community than mainstream tools", "Less useful if you don't frequently reuse code patterns"], useCases: ["Developer building a personal library of reusable code patterns with AI enrichment", "Privacy-conscious engineer wanting AI coding help without cloud data transmission", "Team sharing annotated code snippets across IDE and browser workflows"] },
   { slug: "codeclimate", name: "Code Climate", tagline: "Automated code review and engineering analytics platform", description: "Code Climate provides automated code review with AI-powered analysis for test coverage, maintainability, and code quality. Its Velocity product offers engineering analytics to measure team productivity. Used by thousands of organizations to maintain code quality standards.", category: "code-review", tags: ["code climate", "code quality", "test coverage", "engineering analytics", "maintainability"], url: "https://codeclimate.com", pricing: "freemium", featured: false, logo: "🌡️", domain: "codeclimate.com", pros: ["Automated maintainability and test coverage grading on every commit", "Engineering Velocity product measures team productivity and cycle time", "Identifies code smells, duplication, and complexity automatically", "Free for open-source projects with full quality analysis", "Integrates with GitHub, GitLab, and Bitbucket pull request workflows"], cons: ["Quality analysis focuses on maintainability — not deep bug detection", "Velocity metrics can be controversial as productivity measures", "Language support is limited to major languages only", "Pricing for private repos can be steep for small teams"], useCases: ["Engineering manager tracking test coverage and code quality trends over time", "Team enforcing minimum maintainability standards on every pull request", "CTO using Velocity metrics to identify bottlenecks in the development process"] },
+  {
+    slug: "hol-guard",
+    name: "HOL Guard",
+    tagline: "Local policy checks for AI coding-agent shell, secrets, MCP and install actions",
+    description: "HOL Guard is a local-first runtime control layer for AI coding agents. It sits on the developer's machine and checks shell commands, secret reads, MCP calls and package installs against a policy before they run, answering allow, stop or ask. The core is open source under Apache-2.0, with an optional hosted Guard Cloud for teams that would rather not self-manage policies.",
+    category: "code-review",
+    tags: ["ai agents","agent security","guardrails","mcp","open source","cli"],
+    url: "https://hol.org/guard",
+    pricing: "freemium",
+    featured: false,
+    logo: "🛡️",
+    domain: "hol.org",
+    pros: [
+          "Open-source core under Apache-2.0 that runs entirely on your machine",
+          "Covers shell commands, secrets access, MCP servers and package installs in one policy",
+          "Free local tier with no time limit",
+          "Works across macOS, Linux and Windows"
+    ],
+    cons: [
+          "Does not claim to stop every prompt injection, and scans are not a safety guarantee",
+          "Team policy management and hosting require a paid Guard Cloud plan",
+          "Young project with a smaller community than established developer security tools"
+    ],
+    useCases: [
+          "Developer requiring approval before a coding agent runs destructive shell commands",
+          "Team enforcing a shared policy on which MCP servers and packages agents may install",
+          "Security-minded engineer keeping agents away from local secrets and credential files"
+    ],
+  },
 ];
