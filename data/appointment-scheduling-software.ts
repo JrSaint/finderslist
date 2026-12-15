@@ -406,4 +406,33 @@ export const APPOINTMENT_SCHEDULING_TOOLS: AppointmentSchedulingTool[] = [
           "Clinic administrators tracking patient records and generating operational reports"
     ],
   },
+  {
+    slug: "cabimed",
+    name: "CabIMed",
+    tagline: "Medical calendar and online appointment booking for healthcare practices in Belgium",
+    description: "CabIMed is an independent platform created in Belgium by a general practitioner. It combines a medical calendar, online appointment booking, a practice website and a patient space, and can be configured for different professions and practice setups. Professional access is free after the request is reviewed, with optional SMS services quoted separately, and the interface is in French.",
+    category: "healthcare",
+    tags: ["medical scheduling","belgium","healthcare","online booking","practice website","french"],
+    url: "https://cabimed.be/pro",
+    pricing: "free",
+    featured: false,
+    logo: "🩺",
+    domain: "cabimed.be",
+    pros: [
+          "Free professional access with no card required",
+          "Built by a practising general practitioner",
+          "Calendar, booking, practice website and patient space together",
+          "Public demo available without logging in"
+    ],
+    cons: [
+          "Interface is in French only",
+          "Aimed at practices in Belgium",
+          "SMS reminders are an optional paid service"
+    ],
+    useCases: [
+          "Belgian general practitioner opening online booking for patients",
+          "Small practice replacing a paper diary with a shared medical calendar",
+          "Health professional launching a simple practice website with booking"
+    ],
+  },
 ];
