@@ -528,4 +528,33 @@ export const SUPPLY_CHAIN_TOOLS: SupplyChainTool[] = [
       "Company building a proactive supply chain risk management program",
     ],
   },
+  {
+    slug: "eudr-tools",
+    name: "EUDR Tools",
+    tagline: "Free EUDR scope, country-risk and supplier geolocation preparation tools",
+    description: "EUDR Tools is a free set of browser utilities for companies preparing for the EU Deforestation Regulation. It checks whether HS and CN codes fall in scope, shows the official country-risk classifications, and validates or repairs supplier GeoJSON and KML plot files. It is a preparation aid only: it does not certify compliance or submit due diligence statements on your behalf.",
+    category: "supplier-management",
+    tags: ["eudr","deforestation regulation","compliance","geolocation","supplier data","free tool"],
+    url: "https://eudrtools.com",
+    pricing: "free",
+    featured: false,
+    logo: "🌳",
+    domain: "eudrtools.com",
+    pros: [
+          "Free to use with no account required",
+          "Validates and repairs supplier GeoJSON and KML files",
+          "Quick HS and CN scope check for regulated commodities",
+          "Honest about what it does not do"
+    ],
+    cons: [
+          "Does not submit due diligence statements or connect to the EU system",
+          "Small toolset compared with full compliance platforms",
+          "Independent project with no guarantee of long-term maintenance"
+    ],
+    useCases: [
+          "Importer checking whether a product's HS code falls under EUDR",
+          "Sourcing team cleaning supplier plot geolocation files before submission",
+          "Trader looking up a country's official deforestation risk classification"
+    ],
+  },
 ];
