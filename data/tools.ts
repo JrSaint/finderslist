@@ -2036,4 +2036,33 @@ export const TOOLS: Tool[] = [
           "Volunteer-run organization tracking grant deadlines in one place"
     ],
   },
+  {
+    slug: "jobsaicopilot",
+    name: "JobsAICopilot",
+    tagline: "AI job application bot that tailors and submits applications for you",
+    description: "JobsAICopilot is an AI job application bot that scans company career pages daily and tailors and submits applications on a job seeker's behalf. Users upload a resume once and set filters for titles, locations and salary. A Review Mode lets you approve each application before it is sent, and the product also includes a job tracker and resume and cover-letter tools.",
+    category: "productivity",
+    tags: ["job search","auto apply","resume","cover letter","career","ai agent"],
+    url: "https://jobsaicopilot.com/",
+    pricing: "paid",
+    featured: false,
+    logo: "💼",
+    domain: "jobsaicopilot.com",
+    pros: [
+          "Applies directly on company career pages rather than only job boards",
+          "Review Mode lets you approve each application first",
+          "Filters for title, location and salary",
+          "Includes a job tracker plus resume and cover-letter tools"
+    ],
+    cons: [
+          "No free trial, and pricing is above many job-search tools",
+          "Scale and user-count claims are not independently verifiable",
+          "Automated applications can be less targeted than hand-written ones"
+    ],
+    useCases: [
+          "Active job seeker applying at volume without filling in forms by hand",
+          "Career changer tailoring a resume for each role automatically",
+          "Busy professional running a passive search in the background"
+    ],
+  },
 ];
