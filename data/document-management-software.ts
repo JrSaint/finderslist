@@ -550,4 +550,33 @@ export const DOCUMENT_MANAGEMENT_TOOLS: DocumentManagementTool[] = [
       "Organization modernizing from legacy DMS to an AI-powered platform",
     ],
   },
+  {
+    slug: "anyfyle",
+    name: "AnyFyle",
+    tagline: "120+ free file tools that run on your device, with no uploads or account",
+    description: "AnyFyle is a free web toolkit of file utilities that process everything on the user's own device. It converts, compresses, merges, splits, OCRs and edits PDFs, images, video and audio without uploading files to a server. There is no account, watermark or usage cap, and it supports English and Arabic, including Arabic OCR and right-to-left layouts.",
+    category: "workflow-automation",
+    tags: ["pdf tools","file converter","ocr","privacy","free tool","arabic"],
+    url: "https://anyfyle.com",
+    pricing: "free",
+    featured: false,
+    logo: "📁",
+    domain: "anyfyle.com",
+    pros: [
+          "Files are processed on-device and never uploaded",
+          "Free with no account, watermark or usage limit",
+          "Wide coverage across PDF, image, video and audio tasks",
+          "Arabic OCR and full right-to-left support"
+    ],
+    cons: [
+          "No document storage, versioning or team features",
+          "Heavy jobs depend on the speed of your own device",
+          "Not a replacement for a full document management system"
+    ],
+    useCases: [
+          "Office worker merging and compressing PDFs without uploading sensitive files",
+          "Arabic-language team running OCR on scanned documents",
+          "Freelancer converting image and video formats quickly in the browser"
+    ],
+  },
 ];
