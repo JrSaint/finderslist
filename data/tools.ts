@@ -2007,4 +2007,33 @@ export const TOOLS: Tool[] = [
           "Non-native speaker building clearer everyday articulation"
     ],
   },
+  {
+    slug: "bespoke-grants",
+    name: "Bespoke Grants",
+    tagline: "AI funder research, LOI drafts and grant tracking for small nonprofits",
+    description: "Bespoke Grants helps small U.S. nonprofits find funders that match their mission, geography and budget using public IRS foundation giving history. It drafts letters of inquiry and tracks grant opportunities in the same workflow, so a small team can go from research to outreach in one place. New accounts get one free personalized search, and the full workflow is a flat monthly subscription.",
+    category: "research",
+    tags: ["grants","nonprofit","funder research","letter of inquiry","fundraising","ai research"],
+    url: "https://bespokegrants.ai",
+    pricing: "paid",
+    featured: false,
+    logo: "🎯",
+    domain: "bespokegrants.ai",
+    pros: [
+          "Funder matches grounded in public IRS giving history",
+          "Flat $19/month pricing with no annual contract",
+          "LOI drafting and grant tracking in one workflow",
+          "One free sourced search to judge fit before paying"
+    ],
+    cons: [
+          "Focused on U.S. nonprofits and U.S. funders only",
+          "Free preview is limited to a single search per account",
+          "Application rules still need to be confirmed with each funder"
+    ],
+    useCases: [
+          "Small nonprofit building a shortlist of aligned foundations",
+          "Development director drafting a first letter of inquiry",
+          "Volunteer-run organization tracking grant deadlines in one place"
+    ],
+  },
 ];
