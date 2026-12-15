@@ -243,4 +243,33 @@ export const AI_VIDEO_TOOLS: AIVideoTool[] = [
           "Producing content for product launches without a video production team"
     ],
   },
+  {
+    slug: "genflick",
+    name: "GenFlick",
+    tagline: "Chat-driven AI movie studio that plans, generates, edits and publishes films",
+    description: "GenFlick is a chat-driven AI studio for making short films, series, music videos and ads. An AI Director helps plan the story, a canvas handles brainstorming and storyboards, and scenes are generated across several third-party video models before being edited and published to public watch pages. It adds creator monetization on top, including pay-per-view and patronage, and runs on a free tier plus subscriptions and prepaid credits.",
+    category: "text-to-video",
+    tags: ["ai video","ai filmmaking","text to video","storyboard","multi-model","creator monetization"],
+    url: "https://genflick.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "🎬",
+    domain: "genflick.com",
+    pros: [
+          "Covers planning, generation, editing and publishing in one workflow",
+          "Access to several video models from a single account",
+          "Free tier and small credit packs make it cheap to try",
+          "Built-in watch pages and monetization options for creators"
+    ],
+    cons: [
+          "Credit-based pricing makes longer projects hard to budget",
+          "Output quality depends on the underlying third-party models",
+          "Newer platform with a small audience on its watch pages"
+    ],
+    useCases: [
+          "Indie creator producing a short AI film from script to published watch page",
+          "Agency generating ad concepts and storyboards for client review",
+          "Musician making a music video without a production crew"
+    ],
+  },
 ];
