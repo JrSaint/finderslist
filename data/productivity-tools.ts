@@ -811,4 +811,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Traveler building a packing list from a template"
     ],
   },
+  {
+    slug: "grantcue",
+    name: "GrantCue",
+    tagline: "Find grants, then track deadlines, tasks and awards in one pipeline",
+    description: "GrantCue combines grant discovery with grant management for nonprofits, research institutions, SBIR/STTR startups and public-sector teams. Its catalog covers federal, state and foundation funding, with eligibility filters, saved searches and alerts. Saved grants move through a pipeline with deadlines, assignees and reminders. A free plan covers one user, and paid plans start at $49 a month.",
+    category: "project-management",
+    tags: ["grant management","grant discovery","nonprofit","sbir","deadline tracking","fundraising"],
+    url: "https://www.grantcue.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "🏅",
+    domain: "grantcue.com",
+    pros: [
+          "Discovery and management in the same tool",
+          "Covers federal, state and foundation funding",
+          "Free plan for a single user",
+          "Deadlines, assignees and reminders built in"
+    ],
+    cons: [
+          "Team collaboration requires a paid plan",
+          "Few independent user reviews so far",
+          "Eligibility still has to be confirmed with each funder"
+    ],
+    useCases: [
+          "Nonprofit tracking several applications and deadlines",
+          "Startup searching for SBIR/STTR opportunities",
+          "Research office assigning grant tasks across a team"
+    ],
+  },
 ];
