@@ -92,4 +92,33 @@ export const INVOICING_TOOLS: InvoicingTool[] = [
           "Small businesses requiring basic PDF manipulation alongside invoicing"
     ],
   },
+  {
+    slug: "uvs-tool-hub-invoice-generator",
+    name: "UVs Tool Hub Invoice & Quotation Generator",
+    tagline: "Free browser tool for invoices, quotations and pro formas with PDF download",
+    description: "UVs Tool Hub offers a free invoice and quotation generator for freelancers and small businesses. You can add branding, line items, discounts and tax options, then download a PDF or keep a draft to reuse. It handles quotes and pro formas as well as invoices, and sits alongside the site's other PDF and image utilities.",
+    category: "invoicing-software",
+    tags: ["invoice generator","quotation","pro forma","pdf","freelancer","free tool"],
+    url: "https://uvstoolhub.com/tools/invoice-generator/",
+    pricing: "free",
+    featured: false,
+    logo: "🧾",
+    domain: "uvstoolhub.com",
+    pros: [
+          "Free to use in the browser",
+          "Covers quotes and pro formas as well as invoices",
+          "Reusable drafts",
+          "Custom branding and tax options"
+    ],
+    cons: [
+          "Does not collect payments or send reminders",
+          "No accounting integrations",
+          "You need to check local invoicing rules yourself"
+    ],
+    useCases: [
+          "Freelancer sending a one-off invoice",
+          "Small business preparing a quotation for a client",
+          "Exporter drafting a pro forma document"
+    ],
+  },
 ];
