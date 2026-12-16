@@ -2065,4 +2065,33 @@ export const TOOLS: Tool[] = [
           "Busy professional running a passive search in the background"
     ],
   },
+  {
+    slug: "ai-compare-ninja",
+    name: "AI Compare Ninja",
+    tagline: "Compare AI tools by task and price, and estimate LLM API costs",
+    description: "AI Compare Ninja is a free research site for choosing AI software. It catalogues more than a thousand AI tools with prices, plans and usage limits linked to vendor sources, and lets you put two tools side by side. Calculators estimate subscription totals and token-based API costs, which helps small teams and developers budget before committing.",
+    category: "research",
+    tags: ["ai comparison","llm pricing","api cost calculator","software research","ai directory"],
+    url: "https://www.aicompare.ninja/en/",
+    pricing: "free",
+    featured: false,
+    logo: "🥷",
+    domain: "aicompare.ninja",
+    pros: [
+          "Free to use",
+          "Prices and limits link back to official vendor sources",
+          "Calculators for both subscriptions and API usage",
+          "Available in several languages"
+    ],
+    cons: [
+          "Supported by ads and affiliate links",
+          "API cost estimates can differ from a vendor's final bill",
+          "Comparisons are limited to two tools at a time"
+    ],
+    useCases: [
+          "Developer estimating monthly API spend before picking a model",
+          "Small team comparing plan limits across two AI writing tools",
+          "Buyer checking whether a subscription or API access is cheaper"
+    ],
+  },
 ];
