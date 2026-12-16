@@ -840,4 +840,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Research office assigning grant tasks across a team"
     ],
   },
+  {
+    slug: "smartainewtab",
+    name: "SmartAINewTab",
+    tagline: "Open-source Chrome bookmark manager and new-tab workspace",
+    description: "SmartAINewTab is an open-source Chrome extension that turns your existing bookmarks into an organized new-tab page. It adds categories, groups, search and a bookmark health check on top of Chrome's own bookmarks. Everything works locally without an account, and AI organization is optional using your own provider key.",
+    category: "ai-productivity",
+    tags: ["bookmark manager","chrome extension","new tab","open source","local-first"],
+    url: "https://smartainewtab.online/",
+    pricing: "free",
+    featured: false,
+    logo: "🔖",
+    domain: "smartainewtab.online",
+    pros: [
+          "Open source with a public repository",
+          "Uses your native Chrome bookmarks",
+          "No account needed for core features",
+          "AI is optional and runs on your own key"
+    ],
+    cons: [
+          "Early version with a short track record",
+          "AI providers may charge their own fees",
+          "No team or shared workspace features"
+    ],
+    useCases: [
+          "Heavy bookmarker tidying years of saved links",
+          "Developer wanting an auditable new-tab extension",
+          "Researcher searching bookmarks from the new-tab page"
+    ],
+  },
 ];
