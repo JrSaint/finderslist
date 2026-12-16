@@ -782,4 +782,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Privacy-conscious user who wants coaching without the cloud"
     ],
   },
+  {
+    slug: "online-lists-maker",
+    name: "Online Lists Maker",
+    tagline: "Free shared checklists and to-do lists with no signup",
+    description: "Online Lists Maker is a free browser tool for checklists, shopping lists, packing lists and to-dos. Each list has an edit link for collaborators and a view-only link for everyone else, and changes show up within seconds. There is no account to create, and lists can be printed or exported as TXT or CSV.",
+    category: "project-management",
+    tags: ["checklist","to-do list","shared lists","no signup","templates","free tool"],
+    url: "https://onlinelistsmaker.com/",
+    pricing: "free",
+    featured: false,
+    logo: "✅",
+    domain: "onlinelistsmaker.com",
+    pros: [
+          "Free with no account required",
+          "Separate edit and view-only links",
+          "Real-time collaboration",
+          "Exports to TXT and CSV"
+    ],
+    cons: [
+          "Clearing browser data removes your shortcuts to saved lists",
+          "Anyone holding the edit link can change a list",
+          "No assignees, deadlines or project views"
+    ],
+    useCases: [
+          "Family sharing a grocery list",
+          "Event organizer handing a checklist to volunteers",
+          "Traveler building a packing list from a template"
+    ],
+  },
 ];
