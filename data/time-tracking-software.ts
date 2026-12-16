@@ -151,4 +151,33 @@ export const TIME_TRACKING_TOOLS: TimeTrackingTool[] = [
   { slug: "desktime", name: "DeskTime", tagline: "Automatic time tracking with productivity analysis for teams", description: "DeskTime automatically tracks time spent on applications, URLs, and documents, categorizing activities as productive, unproductive, or neutral. It includes project tracking, absence management, and optional screenshots. Popular with European companies for its balance of monitoring and privacy.", category: "employee-monitoring", tags: ["desktime", "automatic tracking", "productivity analysis", "screenshots", "absence management", "european"], url: "https://desktime.com", pricing: "freemium", featured: false, logo: "🖥️", domain: "desktime.com", pros: ["Automatic tracking categorizes activities as productive, unproductive, or neutral", "Optional screenshots balance accountability with less invasive monitoring", "Absence management and project tracking included", "Popular in Europe with GDPR-aware privacy features"], cons: ["Automatic categorization may misclassify some work-related activities", "Screenshot feature may still feel intrusive to some employees", "Free plan is limited to a single user"], useCases: ["European company wanting productivity tracking with GDPR-compliant privacy features", "Manager seeking automatic activity categorization without manual time entry", "Remote team wanting lightweight monitoring with optional screenshot verification"] },
   { slug: "freshbooks-time", name: "FreshBooks Time Tracking", tagline: "Time tracking built into FreshBooks accounting with one-click invoicing", description: "FreshBooks includes built-in time tracking that integrates directly with its invoicing and accounting features. Track time, then create invoices from logged hours with one click. Best for freelancers and small businesses already using FreshBooks for their accounting.", category: "freelancer", tags: ["freshbooks", "time tracking", "invoicing", "accounting", "freelancer", "one-click billing"], url: "https://www.freshbooks.com/timesheets-and-time-tracking", pricing: "paid", featured: false, logo: "🟢", domain: "freshbooks.com", pros: ["Seamless integration with FreshBooks invoicing and accounting", "One-click conversion from tracked hours to client invoices", "Simple timer interface accessible from web and mobile", "No additional subscription needed for FreshBooks users"], cons: ["Only available as part of FreshBooks — not a standalone time tracker", "Time tracking features are basic compared to dedicated tools", "Reporting capabilities are limited for complex project analysis"], useCases: ["FreshBooks user wanting to track billable hours and invoice clients in one workflow", "Freelancer needing simple time tracking integrated with their accounting software", "Small business using FreshBooks who wants to avoid adding another tool for time tracking"] },
   { slug: "kronos", name: "UKG (Kronos)", tagline: "Enterprise workforce management for time, attendance, and HR compliance", description: "UKG (Ultimate Kronos Group) is the enterprise leader in workforce management, serving millions of employees worldwide. It handles time and attendance, scheduling, absence management, and labor compliance for the largest organizations. UKG's Dimensions platform provides real-time analytics and AI-powered scheduling.", category: "enterprise", tags: ["ukg", "kronos", "enterprise", "workforce management", "compliance", "scheduling"], url: "https://www.ukg.com", pricing: "paid", featured: false, logo: "🏛️", domain: "ukg.com", pros: ["Enterprise leader serving millions of employees across global organizations", "Comprehensive labor compliance tracking for complex regulatory environments", "AI-powered scheduling optimizes shift assignments based on demand and skills", "Dimensions platform provides real-time workforce analytics"], cons: ["Enterprise pricing and implementation costs are substantial", "Complex platform requires dedicated HR/IT resources for administration", "Overkill for small to mid-size businesses with simple time tracking needs"], useCases: ["Large hospital system managing time and attendance for thousands of shift workers", "Global manufacturer ensuring labor compliance across multiple countries and regulations", "Enterprise HR team using AI scheduling to optimize workforce costs and coverage"] },
+  {
+    slug: "hourscounter",
+    name: "HoursCounter",
+    tagline: "Free time card calculator for hours, breaks and weekly overtime",
+    description: "HoursCounter is a free browser calculator for checking weekly or biweekly time cards. It handles overnight shifts and unpaid breaks, works out overtime separately for each workweek and can estimate gross pay. Results can be printed or exported as CSV, and entries stay on the page unless you choose to save them locally.",
+    category: "freelancer",
+    tags: ["time card calculator","work hours","overtime","biweekly","csv export","free tool"],
+    url: "https://hourscounter.com/",
+    pricing: "free",
+    featured: false,
+    logo: "⏲️",
+    domain: "hourscounter.com",
+    pros: [
+          "Free with no signup",
+          "Overtime calculated per workweek on biweekly cards",
+          "CSV export and printing",
+          "Handles overnight shifts and unpaid breaks"
+    ],
+    cons: [
+          "Not a live timer or ongoing timesheet",
+          "Default overtime rule may not match your state or contract",
+          "No approvals or payroll integration"
+    ],
+    useCases: [
+          "Hourly worker checking a paycheck",
+          "Small team adding up handwritten time cards",
+          "Freelancer converting shifts into decimal hours"
+    ],
+  },
 ];
