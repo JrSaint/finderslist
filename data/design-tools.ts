@@ -843,4 +843,33 @@ export const DESIGN_TOOLS: DesignTool[] = [
           "Freelancer opening a client's CDR or EPS file"
     ],
   },
+  {
+    slug: "appscreen",
+    name: "AppScreen",
+    tagline: "Panorama-style App Store screenshot builder that runs in the browser",
+    description: "AppScreen is a browser editor for App Store screenshots built around one wide canvas, so a phone mockup or caption can flow across several panels. When you export, it slices the canvas into a separate image for each slide. The free tier needs no account, and Pro is a one-time $9 that lifts the project limit and adds iPad frames and an MCP interface for AI agents.",
+    category: "graphic-design",
+    tags: ["app store screenshots","mockups","ios","indie developers","aso","one-time purchase"],
+    url: "https://appscreen.pro",
+    pricing: "freemium",
+    featured: false,
+    logo: "📱",
+    domain: "appscreen.pro",
+    pros: [
+          "Panorama canvas lets designs span several screenshots",
+          "Free editor with no account needed",
+          "Pro is a one-time $9 rather than a subscription",
+          "MCP interface allows scripted edits by AI agents"
+    ],
+    cons: [
+          "Focused on iPhone and iPad listings",
+          "Free tier limits the number of projects",
+          "iPad frames and agent access require Pro"
+    ],
+    useCases: [
+          "Indie iOS developer preparing a first App Store listing",
+          "App marketer testing a connected panorama layout",
+          "Small studio refreshing screenshots for a new release"
+    ],
+  },
 ];
