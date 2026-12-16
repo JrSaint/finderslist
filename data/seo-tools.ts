@@ -566,4 +566,33 @@ export const SEO_TOOL_TOOLS: SeoToolTool[] = [
       "Agency running prioritized technical audits to identify highest-impact fixes first",
     ],
   },
+  {
+    slug: "seocheck-ai",
+    name: "Seocheck-AI",
+    tagline: "Website scanner that checks security headers and technical SEO together",
+    description: "Seocheck-AI audits a website from its domain alone, checking security headers and TLS alongside titles, canonicals, robots.txt and sitemaps. The baseline report is free and scores each area, while the advanced report with a prioritized action plan is unlocked with credits. It does not measure rankings, traffic or backlinks.",
+    category: "technical-seo",
+    tags: ["site audit","security headers","technical seo","website scanner","tls"],
+    url: "https://seocheck-ai.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "🩻",
+    domain: "seocheck-ai.com",
+    pros: [
+          "Combines security and SEO checks in one scan",
+          "Free baseline report",
+          "Needs only a domain to start",
+          "Open about what it does not measure"
+    ],
+    cons: [
+          "Full action plan requires paid credits",
+          "No rank tracking or backlink data",
+          "Little independent feedback so far"
+    ],
+    useCases: [
+          "Site owner checking basics before a launch",
+          "Freelancer running a quick audit for a prospect",
+          "Developer spotting missing security headers"
+    ],
+  },
 ];
