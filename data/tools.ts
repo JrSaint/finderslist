@@ -2152,4 +2152,33 @@ export const TOOLS: Tool[] = [
           "Office worker handling a one-off PDF task"
     ],
   },
+  {
+    slug: "aitraining-jobs",
+    name: "AITraining.jobs",
+    tagline: "Job board for AI training work, with the hourly pay each role advertises",
+    description: "AITraining.jobs is a free job board for people who want paid work training AI models. It gathers openings for AI trainers, evaluators, data annotators and subject experts from many platforms, and an AI search lets you describe the job you want in plain words. Listings show the hourly pay each role advertises, and no signup is needed to browse.",
+    category: "productivity",
+    tags: ["job board","ai training jobs","data annotation","rlhf","remote work","ai search"],
+    url: "https://aitraining.jobs",
+    pricing: "free",
+    featured: false,
+    logo: "🧑‍🏫",
+    domain: "aitraining.jobs",
+    pros: [
+          "Free to browse with no signup",
+          "Brings many AI training platforms into one search",
+          "Shows advertised hourly pay",
+          "Plain-language AI search"
+    ],
+    cons: [
+          "Applications and pay are handled by each third-party platform",
+          "Advertised rates may not match actual earnings",
+          "Covers only AI training and evaluation roles"
+    ],
+    useCases: [
+          "Freelancer comparing annotation rates across platforms",
+          "Subject expert looking for paid model evaluation work",
+          "Job seeker exploring remote AI training roles"
+    ],
+  },
 ];
