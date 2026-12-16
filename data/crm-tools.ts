@@ -1060,4 +1060,33 @@ export const CRM_TOOLS: CRMTool[] = [
           "Growing businesses seeking compliant, organized lead engagement without a complex CRM"
     ],
   },
+  {
+    slug: "slarivo-leads",
+    name: "Slarivo Leads",
+    tagline: "Shared workspace for lead owners, notes, pipeline stages and follow-ups",
+    description: "Slarivo Leads is a lightweight web CRM for teams that handle customer enquiries together. Each lead carries an owner, notes, a pipeline stage and a planned next step, and scheduled follow-ups appear in a shared agenda. Core access is currently free under a fair-use policy, and a demo with fictional data lets you look around first.",
+    category: "crm",
+    tags: ["lead management","small business crm","sales pipeline","follow-ups","free crm"],
+    url: "https://slarivo.com/leads/",
+    pricing: "free",
+    featured: false,
+    logo: "📇",
+    domain: "slarivo.com",
+    pros: [
+          "Core access is currently free",
+          "Shared agenda keeps follow-ups visible to the team",
+          "Simple owner, note and stage model",
+          "Public demo using fictional data"
+    ],
+    cons: [
+          "New product with little independent feedback",
+          "Calls and WhatsApp open in external apps and are not sent automatically",
+          "Free access is subject to fair use and could change"
+    ],
+    useCases: [
+          "Small team moving customer enquiries out of a spreadsheet",
+          "Sales lead assigning owners and tracking next steps",
+          "Service business scheduling follow-ups on quotes"
+    ],
+  },
 ];
