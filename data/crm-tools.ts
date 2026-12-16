@@ -1089,4 +1089,33 @@ export const CRM_TOOLS: CRMTool[] = [
           "Service business scheduling follow-ups on quotes"
     ],
   },
+  {
+    slug: "auto555",
+    name: "AUTO555",
+    tagline: "Russian-language CRM for car-rental fleets, bookings and customers",
+    description: "AUTO555 is a Russian-language cloud CRM built for car-rental operators rather than travellers. It keeps vehicles, customers, bookings, contracts and finances in one web app, and a website widget sends reservations straight into the system. The free plan covers five cars and one user, with paid plans from 2,990 rubles a month.",
+    category: "crm",
+    tags: ["car rental","fleet","booking management","russian-language","vertical crm"],
+    url: "https://auto555.ru/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🚗",
+    domain: "auto555.ru",
+    pros: [
+          "Built specifically for car-rental businesses",
+          "Permanent free plan for up to five cars",
+          "Website booking widget feeds the CRM directly",
+          "Public demo with fictional data"
+    ],
+    cons: [
+          "Russian-language product priced in rubles",
+          "1C and Avito integrations are still planned",
+          "Free plan is limited to one user"
+    ],
+    useCases: [
+          "Small rental operator replacing spreadsheets",
+          "Fleet manager tracking returns and contracts",
+          "Rental company taking bookings from its own website"
+    ],
+  },
 ];
