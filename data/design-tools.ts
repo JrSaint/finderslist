@@ -872,4 +872,33 @@ export const DESIGN_TOOLS: DesignTool[] = [
           "Small studio refreshing screenshots for a new release"
     ],
   },
+  {
+    slug: "spriteframe",
+    name: "SpriteFrame",
+    tagline: "Turn character images, PNG frames and video into sprite sheets",
+    description: "SpriteFrame is a browser tool that makes sprite sheets for 2D games. You can combine PNG frames or extract them from a short MP4 for free without an account, then export a sheet or separate PNGs with JSON timing data. AI features that animate a single character image or remove backgrounds run on credits.",
+    category: "motion",
+    tags: ["sprite sheet","2d animation","game development","ai animation","pixel art"],
+    url: "https://spriteframe.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "👾",
+    domain: "spriteframe.com",
+    pros: [
+          "PNG and video tools are free with no account",
+          "Exports JSON timing data with the frames",
+          "Shows the credit cost before an AI task runs",
+          "Sheets can be used in Godot and Unity workflows"
+    ],
+    cons: [
+          "AI animation requires an account and credits",
+          "Video clips are capped at 30 seconds",
+          "Sheets are limited to 120 frames"
+    ],
+    useCases: [
+          "Indie developer animating a character from one image",
+          "Game artist packing PNG frames into a sheet",
+          "Hobbyist converting a short clip into sprites"
+    ],
+  },
 ];
