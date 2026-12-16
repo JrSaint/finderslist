@@ -1118,4 +1118,33 @@ export const CRM_TOOLS: CRMTool[] = [
           "Rental company taking bookings from its own website"
     ],
   },
+  {
+    slug: "a777aa",
+    name: "A777AA",
+    tagline: "Russian-language CRM for car dealers, vehicle stock, leads and deal margins",
+    description: "A777AA is a Russian-language cloud CRM for used-car resellers, dealerships and dealer groups. It links VIN-level stock records with enquiries, test drives, reservations, contracts and finances, and tracks each car's full cost so margins are visible before the sale. One owner can use it free, and team plans start at 4,990 rubles a month.",
+    category: "crm",
+    tags: ["car dealership","vehicle inventory","auto crm","russian-language","sales pipeline"],
+    url: "https://a777aa.ru/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🚙",
+    domain: "a777aa.ru",
+    pros: [
+          "Cost and margin tracked for every vehicle",
+          "Free plan for a single owner",
+          "Stock, leads and deals in one system",
+          "Works in the browser on desktop and phone"
+    ],
+    cons: [
+          "Russian-language product priced in rubles",
+          "Avito and Auto.ru are not connected automatically",
+          "Team features require a paid plan"
+    ],
+    useCases: [
+          "Used-car reseller tracking purchase and repair costs",
+          "Dealership managing test drives and reservations",
+          "Dealer group overseeing several branches"
+    ],
+  },
 ];
