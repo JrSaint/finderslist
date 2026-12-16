@@ -814,4 +814,33 @@ export const DESIGN_TOOLS: DesignTool[] = [
       "An agency always has access to current client logos via Brandfolder links",
     ],
   },
+  {
+    slug: "aura-by-deslove",
+    name: "Aura by Deslove",
+    tagline: "Free browser vector editor for SVG graphics, icons and logos",
+    description: "Aura is a free vector editor that runs in the browser, with a Bézier pen tool, shapes, text and layers for drawing icons, logos and illustrations. It opens SVG, AI, EPS, PDF, CDR and Figma files and exports to SVG, PDF, PNG and JPEG. You can draw without an account, but opening files, saving and exporting need a free login. Aura is in its first beta, so expect some rough edges.",
+    category: "graphic-design",
+    tags: ["vector editor","svg","logo design","icons","browser-based","free tool"],
+    url: "https://deslove.com/online-vector-editor",
+    pricing: "free",
+    featured: false,
+    logo: "✒️",
+    domain: "deslove.com",
+    pros: [
+          "Free to use in the browser",
+          "Opens AI, EPS, CDR and Figma files as well as SVG",
+          "Manual node and Bézier handle editing",
+          "Windows desktop edition also available"
+    ],
+    cons: [
+          "First beta, so errors are possible",
+          "Import, save and export require an account",
+          "Some file conversions are processed on Deslove's server"
+    ],
+    useCases: [
+          "Designer making a quick icon without installing software",
+          "Founder drafting a simple logo in SVG",
+          "Freelancer opening a client's CDR or EPS file"
+    ],
+  },
 ];
