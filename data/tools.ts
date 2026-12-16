@@ -2181,4 +2181,33 @@ export const TOOLS: Tool[] = [
           "Job seeker exploring remote AI training roles"
     ],
   },
+  {
+    slug: "headshotsly",
+    name: "Headshotsly",
+    tagline: "AI headshots from your selfies, sold as a one-time pack",
+    description: "Headshotsly turns up to five selfies into AI-generated headshots in a couple of minutes. Styles cover LinkedIn, dating, medical, legal and real estate profiles. You can try a free photo first, then buy a one-time pack of five 4K images with no subscription.",
+    category: "image",
+    tags: ["ai headshots","linkedin photo","profile picture","portrait","one-time purchase"],
+    url: "https://headshotsly.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "📸",
+    domain: "headshotsly.com",
+    pros: [
+          "One-time pack instead of a subscription",
+          "Free photo to try before paying",
+          "Styles for specific professions",
+          "Results in about two minutes"
+    ],
+    cons: [
+          "Prices differ between pages, so check before buying",
+          "Likeness depends on the quality of your selfies",
+          "Some employers and ID uses require a real photograph"
+    ],
+    useCases: [
+          "Job seeker refreshing a LinkedIn photo",
+          "Clinic building a consistent staff directory",
+          "Freelancer needing a quick profile picture"
+    ],
+  },
 ];
