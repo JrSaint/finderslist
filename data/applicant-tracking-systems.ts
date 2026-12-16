@@ -683,4 +683,33 @@ export const ATS_TOOLS: ATSTool[] = [
     cons: ["Smaller integration ecosystem than major ATS platforms", "Candidate sourcing capabilities are basic without CRM or AI features", "Less brand recognition may require stakeholder education during selection", "Limited advanced analytics compared to data-focused competitors like Ashby"],
     useCases: ["Engineering-heavy startup needing efficient multi-interviewer scheduling for technical panels", "Growing tech company with 100-500 employees wanting collaborative evaluation tools", "Team prioritizing scheduling efficiency and structured feedback for consistent hiring decisions"],
   },
+  {
+    slug: "fitlane-ai",
+    name: "Fitlane AI",
+    tagline: "AI-ranked job matching that connects developers and IT companies directly",
+    description: "Fitlane AI is a hiring platform focused on software developers and IT companies. It ranks matches with a score it can explain, keeps candidate profiles private by default and lets both sides talk in a built-in chat. Companies are verified by corporate email domain. Job seekers use it free, and employers get a monthly free allowance with optional top-up packs.",
+    category: "sourcing-tools",
+    tags: ["developer hiring","ai matching","tech recruiting","direct hiring","candidate sourcing"],
+    url: "https://fitlaneai.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "🧭",
+    domain: "fitlaneai.com",
+    pros: [
+          "Match scores come with an explanation",
+          "Free for job seekers",
+          "Companies verified by email domain",
+          "Built-in chat supports direct hiring"
+    ],
+    cons: [
+          "New platform with few independent reviews",
+          "Limited to software and IT roles",
+          "Not a full applicant tracking system"
+    ],
+    useCases: [
+          "IT company sourcing developers without an agency",
+          "Developer looking for roles while keeping a profile private",
+          "Startup founder hiring a first engineer directly"
+    ],
+  },
 ];
