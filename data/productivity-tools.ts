@@ -753,4 +753,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Employee converting an hourly rate to an annual salary"
     ],
   },
+  {
+    slug: "deskrange-ai",
+    name: "DeskRange AI",
+    tagline: "Private Windows posture coaching calibrated to how you sit",
+    description: "DeskRange AI is a Windows desktop app that uses your webcam to nudge you when your posture drifts during long workdays. Setup captures your own good, medium and bad positions, so cues are based on your range rather than a generic ideal. Processing and analytics stay on the PC, and a lifetime license is a one-time $9.99.",
+    category: "ai-productivity",
+    tags: ["posture","desk work","windows app","webcam","on-device ai","one-time purchase"],
+    url: "https://deskrange.aibucket.org",
+    pricing: "paid",
+    featured: false,
+    logo: "🪑",
+    domain: "deskrange.aibucket.org",
+    pros: [
+          "One-time $9.99 price with no subscription",
+          "Camera data and analytics stay on your PC",
+          "Calibrated to your own sitting range",
+          "Coaching can be snoozed or paused"
+    ],
+    cons: [
+          "Windows only",
+          "Needs a webcam running while you work",
+          "New product with few independent reviews"
+    ],
+    useCases: [
+          "Remote worker getting quiet reminders through a long desk day",
+          "Developer tracking how posture changes over a week",
+          "Privacy-conscious user who wants coaching without the cloud"
+    ],
+  },
 ];
