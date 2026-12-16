@@ -435,4 +435,33 @@ export const APPOINTMENT_SCHEDULING_TOOLS: AppointmentSchedulingTool[] = [
           "Health professional launching a simple practice website with booking"
     ],
   },
+  {
+    slug: "homade",
+    name: "Homade",
+    tagline: "Russian-language booking and salon management for beauty professionals",
+    description: "Homade is a Russian-language web app for beauty salons, barbershops and independent professionals. It combines online booking and staff schedules with client records, payroll, payments and inventory. The Solo plan is free for one professional and includes online booking, while paid plans support larger teams and multiple branches.",
+    category: "beauty-wellness",
+    tags: ["salon software","online booking","barbershop","russian-language","payroll","inventory"],
+    url: "https://homade.ru/",
+    pricing: "freemium",
+    featured: false,
+    logo: "💅",
+    domain: "homade.ru",
+    pros: [
+          "Free Solo plan for one professional",
+          "Online booking included on every plan",
+          "Payroll and inventory alongside scheduling",
+          "Public demo with fictional data"
+    ],
+    cons: [
+          "Russian-language product priced in rubles",
+          "Few independent reviews available",
+          "Teams and branches need a paid plan"
+    ],
+    useCases: [
+          "Independent stylist taking bookings online",
+          "Salon calculating staff pay from completed visits",
+          "Barbershop managing several chairs and product stock"
+    ],
+  },
 ];
