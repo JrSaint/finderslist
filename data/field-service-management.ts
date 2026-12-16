@@ -573,4 +573,33 @@ export const FIELD_SERVICE_TOOLS: FieldServiceTool[] = [
           "Owner-operator invoicing clients as soon as a job is finished"
     ],
   },
+  {
+    slug: "ordex",
+    name: "Ordex",
+    tagline: "Management software for cleaning companies in Spain",
+    description: "Ordex is field management software built for professional cleaning companies in Spain. Managers plan shifts and sites, while crews clock in with geolocation, complete mobile checklists and collect customer signatures that become PDF job reports. Invoicing is designed around Spain's Verifactu rules, and time tracking starts at €3.50 per active employee a month.",
+    category: "mobile-workforce",
+    tags: ["cleaning business","time tracking","job reports","spain","invoicing","verifactu"],
+    url: "https://ordex.es",
+    pricing: "paid",
+    featured: false,
+    logo: "🧹",
+    domain: "ordex.es",
+    pros: [
+          "Purpose-built for cleaning companies",
+          "Signed job reports generated as PDFs",
+          "Geolocated clock-in for field staff",
+          "Published pricing with no long-term commitment"
+    ],
+    cons: [
+          "Focused on businesses operating in Spain",
+          "Separate fees for platform, office and field users",
+          "The sales CRM is a paid add-on"
+    ],
+    useCases: [
+          "Cleaning company scheduling crews across client sites",
+          "Supervisor collecting signed proof of service",
+          "Spanish business preparing for Verifactu invoicing"
+    ],
+  },
 ];
