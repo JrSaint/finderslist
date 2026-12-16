@@ -2123,4 +2123,33 @@ export const TOOLS: Tool[] = [
           "Developer inspecting the manifest structure of a signed file"
     ],
   },
+  {
+    slug: "toolfk",
+    name: "ToolFK",
+    tagline: "Browser toolbox combining AI image and video tools with everyday utilities",
+    description: "ToolFK gathers a large set of free browser utilities in one place, from code formatting and encryption to PDF processing and image editing. It also includes AI tools for text-to-image, text-to-video and image-to-video. It works best as a bookmark for quick one-off jobs rather than as a main creative workspace.",
+    category: "productivity",
+    tags: ["online tools","ai image","ai video","developer utilities","pdf tools","free tool"],
+    url: "https://www.toolfk.com",
+    pricing: "free",
+    featured: false,
+    logo: "🧰",
+    domain: "toolfk.com",
+    pros: [
+          "Wide range of utilities in a single site",
+          "Runs in the browser with nothing to install",
+          "Mixes developer tools with AI creation tools",
+          "Free to use for quick jobs"
+    ],
+    cons: [
+          "AI image and writing tools are starter-level",
+          "Breadth comes at the expense of depth",
+          "Not designed for team or project work"
+    ],
+    useCases: [
+          "Developer formatting or encoding a snippet quickly",
+          "Creator testing an image-to-video idea",
+          "Office worker handling a one-off PDF task"
+    ],
+  },
 ];
