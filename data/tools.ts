@@ -2094,4 +2094,33 @@ export const TOOLS: Tool[] = [
           "Buyer checking whether a subscription or API access is cheaper"
     ],
   },
+  {
+    slug: "c2pa-lab",
+    name: "C2PA Lab",
+    tagline: "Inspect C2PA Content Credentials in your browser without uploading files",
+    description: "C2PA Lab is a free, independent inspector for Content Credentials, the provenance records attached to some photos, videos, audio files and PDFs. It shows verification status, signer details, recorded actions and ingredients, with processing handled on your own device. The site is clear that a valid signature confirms a manifest is intact, not that every claim in it is true.",
+    category: "research",
+    tags: ["c2pa","content credentials","provenance","media verification","ai detection","privacy"],
+    url: "https://c2palab.com/",
+    pricing: "free",
+    featured: false,
+    logo: "🔎",
+    domain: "c2palab.com",
+    pros: [
+          "Free with no signup",
+          "Files are inspected locally rather than uploaded",
+          "Handles images, video, audio and PDFs up to 200 MB",
+          "Explains the limits of provenance checks plainly"
+    ],
+    cons: [
+          "Only useful for files that carry C2PA data",
+          "Cannot tell you whether an unsigned file is AI-generated",
+          "Independent project, not affiliated with the C2PA coalition"
+    ],
+    useCases: [
+          "Journalist checking the recorded history of a submitted photo",
+          "Creator confirming Content Credentials survived an export",
+          "Developer inspecting the manifest structure of a signed file"
+    ],
+  },
 ];
