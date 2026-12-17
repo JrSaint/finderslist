@@ -1031,4 +1031,33 @@ export const DEVELOPER_TOOLS: DeveloperTool[] = [
           "Adding resilient failover to production LLM calls"
     ],
   },
+  {
+    slug: "adafix",
+    name: "ADAFix",
+    tagline: "Scan sites, approve source-level accessibility fixes and monitor regressions",
+    description: "ADAFix scans public pages for accessibility barriers, proposes exact source-level HTML and React repairs for you to review, and verifies the live result once approved. It then monitors for regressions so fixed issues stay fixed. It supports WordPress, Shopify, Wix, Squarespace, Webflow and React, and is clear that a scan alone does not prove legal compliance.",
+    category: "monitoring",
+    tags: ["accessibility","wcag","ada","remediation","regression monitoring"],
+    url: "https://adafix.app/",
+    pricing: "freemium",
+    featured: false,
+    logo: "♿",
+    domain: "adafix.app",
+    pros: [
+          "Real source-level fixes rather than an overlay widget",
+          "You review and approve each repair",
+          "Ongoing regression monitoring",
+          "Free initial scan"
+    ],
+    cons: [
+          "Free scan only checks initial HTML",
+          "Manual testing still needed for full coverage",
+          "New service with little independent track record"
+    ],
+    useCases: [
+          "Small businesses fixing accessibility issues on builder sites",
+          "Agencies remediating client sites with an approval step",
+          "Catching accessibility regressions after site updates"
+    ],
+  },
 ];
