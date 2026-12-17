@@ -301,4 +301,33 @@ export const AI_VIDEO_TOOLS: AIVideoTool[] = [
           "Creators comparing models without separate subscriptions"
     ],
   },
+  {
+    slug: "stivio",
+    name: "Stivio",
+    tagline: "Turn any photo into a moving HD video in minutes",
+    description: "Stivio animates a single photo into a 3 to 30 second HD MP4 using models such as Kling, Wan, MiniMax and Seedance, guided by a plain-English motion prompt. It shows the exact credit cost before you generate and refunds credits automatically if a render fails. New accounts get free credits, and an API and WordPress plugin are available.",
+    category: "text-to-video",
+    tags: ["image to video","photo animation","kling","seedance","credits","api"],
+    url: "https://stivio.ai/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🎞️",
+    domain: "stivio.ai",
+    pros: [
+          "Choice of several leading video models",
+          "Clear credit cost before each render",
+          "Automatic refunds on failed generations",
+          "Free credits and a first video free"
+    ],
+    cons: [
+          "Image-to-video only, no full text-to-video editing",
+          "Clips capped at 30 seconds",
+          "Relies on third-party models"
+    ],
+    useCases: [
+          "Animating product photos for social ads",
+          "Bringing old family photos to life",
+          "Quick motion clips for creators without video skills"
+    ],
+  },
 ];
