@@ -869,4 +869,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Researcher searching bookmarks from the new-tab page"
     ],
   },
+  {
+    slug: "boxbox",
+    name: "BoxBox",
+    tagline: "Mac companion that alerts you when AI tasks finish and logs work in one timeline",
+    description: "BoxBox sits on your Mac and watches tasks running in AI tools like Claude, Codex and Cursor, alerting you when one finishes or needs input. It also keeps a shared timeline of work across those tools, so you can see what your agents did without digging through each app. A 15-day Pro trial needs no account or card, then it drops to a free tier.",
+    category: "ai-productivity",
+    tags: ["ai agents","notifications","macos","claude","codex","cursor"],
+    url: "https://boxbox.work/",
+    pricing: "freemium",
+    featured: false,
+    logo: "📦",
+    domain: "boxbox.work",
+    pros: [
+          "Tracks tasks across several AI tools in one place",
+          "Alerts when a task finishes or needs attention",
+          "No account or card needed for the trial",
+          "Free tier keeps your work records"
+    ],
+    cons: [
+          "macOS only (iOS still in beta)",
+          "Supported capabilities vary by integration",
+          "New product with little independent review history"
+    ],
+    useCases: [
+          "Developers running several AI coding agents in parallel",
+          "Getting notified when a long Claude or Codex task completes",
+          "Reviewing a day's AI-assisted work in one timeline"
+    ],
+  },
 ];
