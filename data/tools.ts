@@ -2210,4 +2210,33 @@ export const TOOLS: Tool[] = [
           "Freelancer needing a quick profile picture"
     ],
   },
+  {
+    slug: "agenvas",
+    name: "Agenvas",
+    tagline: "Open-source, self-hosted AI canvas for text, images, video, audio and agents",
+    description: "Agenvas is an MIT-licensed, self-hosted canvas where text, image, video and audio generation sit side by side as connected cards. You bring your own OpenAI-compatible endpoints, media providers or ComfyUI, and agents can read bound context and propose media jobs for your approval. The software is free; you pay only for hosting and the model providers you connect.",
+    category: "design",
+    tags: ["open source","self-hosted","ai canvas","comfyui","multimodal","agents"],
+    url: "https://agenvas.com/",
+    pricing: "free",
+    featured: false,
+    logo: "🎨",
+    domain: "agenvas.com",
+    pros: [
+          "Free and MIT licensed",
+          "Bring your own models and providers",
+          "Text, image, video and audio on one canvas",
+          "Agents propose jobs for approval rather than acting alone"
+    ],
+    cons: [
+          "Requires Docker self-hosting",
+          "Current build designed for a single administrator",
+          "Early-stage project with a small community"
+    ],
+    useCases: [
+          "Creators who want a self-hosted alternative to paid AI canvases",
+          "Prototyping multimodal content workflows with your own models",
+          "Teams keeping prompts and assets on their own infrastructure"
+    ],
+  },
 ];
