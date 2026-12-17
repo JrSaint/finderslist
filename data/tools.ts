@@ -2239,4 +2239,33 @@ export const TOOLS: Tool[] = [
           "Teams keeping prompts and assets on their own infrastructure"
     ],
   },
+  {
+    slug: "vizcept",
+    name: "Vizcept",
+    tagline: "AI scientific figure generator for theses, papers and linguistics",
+    description: "Vizcept turns a plain-language description or a pasted methods section into publication-ready figures such as conceptual frameworks, CONSORT flow diagrams and syntax trees. For structured figures, a language model reads your text and code lays out the diagram, so counts and arrows stay accurate. You revise in plain language, keep every version and export editable SVG or PNG.",
+    category: "research",
+    tags: ["scientific figures","consort","syntax trees","academic","svg export"],
+    url: "https://vizcept.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "📊",
+    domain: "vizcept.com",
+    pros: [
+          "Builds in figure conventions like CONSORT 2025",
+          "Editable SVG export with real text",
+          "Plain-language revisions with version history",
+          "Includes a journal AI-figure disclosure guide"
+    ],
+    cons: [
+          "Free exports are watermarked",
+          "4K output needs a plan or credit pack",
+          "Limited to academic figure types"
+    ],
+    useCases: [
+          "Graduate students drafting thesis conceptual frameworks",
+          "Researchers producing CONSORT flow diagrams for trials",
+          "Linguistics students drawing syntax trees"
+    ],
+  },
 ];
