@@ -2268,4 +2268,33 @@ export const TOOLS: Tool[] = [
           "Linguistics students drawing syntax trees"
     ],
   },
+  {
+    slug: "arcmira",
+    name: "Arcmira",
+    tagline: "Search YouTube transcripts for quotes, speakers, mentions and sponsors",
+    description: "Arcmira indexes spoken content from YouTube so you can find who said what, with timestamps, across videos and livestreams. It separates organic recommendations from sponsored ad reads and offers speaker-attributed transcripts. Access it on the web or through a REST API, a remote MCP server and Python and TypeScript SDKs.",
+    category: "research",
+    tags: ["youtube","transcripts","mcp","api","sponsor tracking","media monitoring"],
+    url: "https://arcmira.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "🔎",
+    domain: "arcmira.com",
+    pros: [
+          "Timestamped quote and speaker search",
+          "Distinguishes sponsored reads from organic mentions",
+          "API, MCP and SDK access for AI workflows",
+          "Free plan available"
+    ],
+    cons: [
+          "Coverage limited to indexed YouTube content",
+          "Paid reads consume credits",
+          "Search window depends on your plan"
+    ],
+    useCases: [
+          "Marketers tracking brand mentions and sponsor reads",
+          "Journalists finding exact quotes in video interviews",
+          "Giving AI agents searchable access to spoken content"
+    ],
+  },
 ];
