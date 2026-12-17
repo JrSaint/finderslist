@@ -1147,4 +1147,33 @@ export const CRM_TOOLS: CRMTool[] = [
           "Dealer group overseeing several branches"
     ],
   },
+  {
+    slug: "blynkai-clinch",
+    name: "BlynkAI Clinch",
+    tagline: "Personal AI sales copilot on iPhone for deals, follow-ups and forecasts",
+    description: "Clinch is an iPhone app that turns voice notes, text and chat screenshots into organized deal updates for individual sellers. It tracks customer needs and sales stages, schedules follow-up reminders and builds an editable six-month weighted forecast. An MCP connector lets ChatGPT, Claude and other assistants work with your deal data.",
+    category: "crm",
+    tags: ["personal crm","ios","sales forecast","voice notes","mcp"],
+    url: "https://blynkai.app/clinch/",
+    pricing: "paid",
+    featured: false,
+    logo: "🤝",
+    domain: "blynkai.app",
+    pros: [
+          "Captures deals from voice, text or screenshots",
+          "Transparent, editable sales forecasts",
+          "Follow-up reminders keep deals moving",
+          "Connector for AI assistants"
+    ],
+    cons: [
+          "iPhone only",
+          "Built for individuals, not team pipelines",
+          "Premium features require a subscription"
+    ],
+    useCases: [
+          "Independent sales reps without a company CRM",
+          "Logging deal notes right after a client call",
+          "Forecasting personal quota over the next six months"
+    ],
+  },
 ];
