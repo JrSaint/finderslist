@@ -602,4 +602,33 @@ export const ELEARNING_TOOLS: ElearningTool[] = [
           "Self-study learner wanting short daily speaking drills"
     ],
   },
+  {
+    slug: "blynkai-cardify",
+    name: "BlynkAI Cardify",
+    tagline: "Turn missed homework questions into AI flashcards and practice sets",
+    description: "Cardify is an iPhone and iPad study app for middle and high school students that turns photographed mistake questions into concept, weakness and variant flashcards. Students compare their work with step-by-step solutions, review what went wrong and print practice sets. It can also connect to ChatGPT or Claude.",
+    category: "microlearning",
+    tags: ["flashcards","k12","math","ios","mistake notebook","spaced review"],
+    url: "https://blynkai.app/cardify/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🗂️",
+    domain: "blynkai.app",
+    pros: [
+          "Targets each student's actual mistakes",
+          "Generates variant questions for extra practice",
+          "Printable A4 practice sets",
+          "Connects to ChatGPT or Claude"
+    ],
+    cons: [
+          "iPhone and iPad only",
+          "Focused mainly on K-12 math",
+          "New app with few reviews"
+    ],
+    useCases: [
+          "Students building a mistake notebook for exam prep",
+          "Parents helping kids review graded homework",
+          "Tutors creating targeted practice from errors"
+    ],
+  },
 ];
