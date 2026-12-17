@@ -530,4 +530,33 @@ export const INVENTORY_MANAGEMENT_TOOLS: InventoryManagementTool[] = [
       "Ecommerce business wanting centralized control of global inventory and shipping",
     ],
   },
+  {
+    slug: "warestat",
+    name: "WareStat",
+    tagline: "Free desktop inventory and warehouse management for small businesses",
+    description: "WareStat is a free desktop application for Windows and macOS that covers products, stock levels, suppliers, purchase orders, customer orders and sales in one place. It suits small businesses that want proper inventory control without a monthly SaaS bill. Because it runs locally, it lacks the cloud sync and marketplace integrations of multichannel platforms.",
+    category: "small-business",
+    tags: ["free","desktop","purchase orders","warehouse","windows","macos"],
+    url: "https://www.warestat.com",
+    pricing: "free",
+    featured: false,
+    logo: "📦",
+    domain: "warestat.com",
+    pros: [
+          "Completely free",
+          "Covers purchasing, orders, sales and reporting",
+          "Runs on both Windows and macOS",
+          "Data stays on your own machine"
+    ],
+    cons: [
+          "Desktop-only, no cloud or mobile access",
+          "No API or e-commerce marketplace sync",
+          "Few public user reviews so far"
+    ],
+    useCases: [
+          "Small retailers replacing spreadsheet stock tracking",
+          "Wholesalers managing suppliers and purchase orders",
+          "Businesses that want inventory software with no subscription"
+    ],
+  },
 ];
