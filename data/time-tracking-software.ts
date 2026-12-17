@@ -180,4 +180,33 @@ export const TIME_TRACKING_TOOLS: TimeTrackingTool[] = [
           "Freelancer converting shifts into decimal hours"
     ],
   },
+  {
+    slug: "hourtick",
+    name: "Hourtick",
+    tagline: "Time tracking, tasks and team chat for people and AI agents",
+    description: "Hourtick combines time tracking, task management and team chat in one workspace, and lets AI agents join in through a public MCP server or REST API. Agents can log time, update tasks and post progress next to the human team. It avoids screenshots and activity monitoring, and the free plan covers unlimited people.",
+    category: "team-management",
+    tags: ["mcp","ai agents","team chat","tasks","no monitoring"],
+    url: "https://hourtick.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "⏱️",
+    domain: "hourtick.com",
+    pros: [
+          "Free for unlimited users",
+          "AI agents can log time and tasks via MCP or API",
+          "Tasks, chat and time in one tool",
+          "No screenshots or employee surveillance"
+    ],
+    cons: [
+          "Free plan capped at 500 MB of storage per month",
+          "Young product with a small user base",
+          "Lacks the invoicing depth of billing-focused trackers"
+    ],
+    useCases: [
+          "Teams that want to see time spent by AI agents and people together",
+          "Small teams replacing separate chat and timer apps",
+          "Developers logging agent work from Claude Code or Cursor"
+    ],
+  },
 ];
