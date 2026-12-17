@@ -272,4 +272,33 @@ export const AI_VIDEO_TOOLS: AIVideoTool[] = [
           "Musician making a music video without a production crew"
     ],
   },
+  {
+    slug: "veemo-ai",
+    name: "Veemo AI",
+    tagline: "Text-to-video, image-to-video and AI images in one workspace",
+    description: "Veemo AI brings text-to-video, image-to-video, text-to-image and AI image editing into one online workspace for creators and marketing teams. It gives access to several leading third-party video and image models from one account. Access runs on paid subscriptions and credit packs.",
+    category: "text-to-video",
+    tags: ["text to video","image to video","multi-model","ai images","credits"],
+    url: "https://veemo.ai",
+    pricing: "paid",
+    featured: false,
+    logo: "🎬",
+    domain: "veemo.ai",
+    pros: [
+          "Video and image generation in one place",
+          "Access to multiple third-party models",
+          "Suits quick marketing and social content",
+          "Subscription or one-off credit packs"
+    ],
+    cons: [
+          "No meaningful free tier",
+          "Relies on third-party models rather than its own",
+          "Mixed user ratings across review sites"
+    ],
+    useCases: [
+          "Marketers producing short promo clips from text prompts",
+          "Animating product images for social ads",
+          "Creators comparing models without separate subscriptions"
+    ],
+  },
 ];
