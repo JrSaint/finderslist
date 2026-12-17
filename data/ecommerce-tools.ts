@@ -621,4 +621,33 @@ export const ECOMMERCE_TOOLS: EcommerceTool[] = [
           "Small retail buyers looking for authorized suppliers"
     ],
   },
+  {
+    slug: "productlair",
+    name: "ProductLair",
+    tagline: "Curated dropshipping product research and launch plans for Shopify sellers",
+    description: "ProductLair helps Shopify dropshippers decide which products to test, combining curated products, supplier costs, profit calculations, scoring and competitor analysis. Higher tiers add Shopify product copy, ad scripts and a four-week launch plan. It favors a smaller hand-picked catalog over the data overload of big ad-spy databases.",
+    category: "dropshipping",
+    tags: ["product research","shopify","dropshipping","winning products","launch plan"],
+    url: "https://productlair.com/",
+    pricing: "paid",
+    featured: false,
+    logo: "🦁",
+    domain: "productlair.com",
+    pros: [
+          "Curated picks instead of overwhelming ad-spy data",
+          "Profit, break-even ROAS and risk scoring",
+          "Launch plans with copy and ad scripts on higher tiers",
+          "Free calculators and public research pages"
+    ],
+    cons: [
+          "Smaller product catalog than large spy tools",
+          "Launch features locked to higher tiers",
+          "No research tool can guarantee a product will sell"
+    ],
+    useCases: [
+          "New dropshippers choosing a first product to test",
+          "Shopify sellers validating margins before running ads",
+          "Planning a structured four-week product launch"
+    ],
+  },
 ];
