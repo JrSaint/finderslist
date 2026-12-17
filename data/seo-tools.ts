@@ -595,4 +595,33 @@ export const SEO_TOOL_TOOLS: SeoToolTool[] = [
           "Developer spotting missing security headers"
     ],
   },
+  {
+    slug: "sitelemetry",
+    name: "Sitelemetry",
+    tagline: "Website audits for security, SEO, accessibility and performance, via web or MCP",
+    description: "Sitelemetry audits websites you own or are authorized to test, prioritizes findings and lets you re-run checks to verify fixes. It works through a web console or a remote MCP server, so AI assistants like Claude Code can run audits directly. The free plan includes limited security scans, while paid plans add technical SEO, AI visibility, accessibility and performance audits.",
+    category: "technical-seo",
+    tags: ["site audit","mcp","security scan","accessibility","ai visibility","performance"],
+    url: "https://sitelemetry.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "🛰️",
+    domain: "sitelemetry.com",
+    pros: [
+          "Remote MCP server lets AI assistants run audits",
+          "Covers security, SEO, accessibility and performance in one place",
+          "Evidence-based re-checks to verify repairs",
+          "Free tier for basic security scans"
+    ],
+    cons: [
+          "Free plan limited to 10 security scans a month",
+          "SEO and accessibility audits require a paid plan",
+          "Newer tool without the depth of established crawlers"
+    ],
+    useCases: [
+          "Agencies auditing client sites and proving fixes",
+          "Developers running site audits from Claude Code or Codex",
+          "Tracking AI search visibility alongside technical SEO"
+    ],
+  },
 ];
