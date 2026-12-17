@@ -464,4 +464,33 @@ export const APPOINTMENT_SCHEDULING_TOOLS: AppointmentSchedulingTool[] = [
           "Barbershop managing several chairs and product stock"
     ],
   },
+  {
+    slug: "talktomedi",
+    name: "TalkToMedi",
+    tagline: "Voice AI receptionist that handles patient calls and bookings for clinics",
+    description: "TalkToMedi's MEDI is a Canadian voice AI receptionist for family and specialty clinics that answers routine patient calls, takes appointment requests and hands off to staff using each clinic's rules. It runs on Canadian servers and integrates with common EMR and practice-management systems. Clinical decisions stay with staff, and booking depth depends on the clinic's system.",
+    category: "healthcare",
+    tags: ["ai receptionist","voice ai","clinics","canada","emr integration","phipa"],
+    url: "https://www.talktomedi.com/",
+    pricing: "paid",
+    featured: false,
+    logo: "📞",
+    domain: "talktomedi.com",
+    pros: [
+          "Handles high call volumes without extra front-desk staff",
+          "Built for Canadian clinics with Canadian data hosting",
+          "Works with existing EMR and practice systems",
+          "Follows clinic-specific rules and staff handoffs"
+    ],
+    cons: [
+          "Pricing not published; clinic-specific setup required",
+          "Focused on the Canadian market",
+          "Booking capability varies by EMR integration"
+    ],
+    useCases: [
+          "Family practices overwhelmed by appointment calls",
+          "Specialty clinics answering routine patient questions after hours",
+          "Reducing hold times and missed calls at the front desk"
+    ],
+  },
 ];
