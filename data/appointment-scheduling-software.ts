@@ -493,4 +493,33 @@ export const APPOINTMENT_SCHEDULING_TOOLS: AppointmentSchedulingTool[] = [
           "Reducing hold times and missed calls at the front desk"
     ],
   },
+  {
+    slug: "avie",
+    name: "Avie",
+    tagline: "WhatsApp AI receptionist for clinics, built for Brazilian Portuguese",
+    description: "Avie answers patients on WhatsApp around the clock in Brazilian Portuguese, checks real calendar availability and books, reschedules or cancels appointments. Clinic staff share an inbox and CRM where they can review drafts and take over conversations at any time. It integrates with Google Calendar and Feegow and adds reminders, follow-ups and a public booking page.",
+    category: "healthcare",
+    tags: ["whatsapp","ai receptionist","brazil","clinics","feegow","pt-br"],
+    url: "https://avie.me/",
+    pricing: "paid",
+    featured: false,
+    logo: "💬",
+    domain: "avie.me",
+    pros: [
+          "Native WhatsApp booking, the main channel in Brazil",
+          "Books against the clinic's real calendar",
+          "Staff can review or take over any conversation",
+          "Integrates with Google Calendar and Feegow"
+    ],
+    cons: [
+          "Brazilian Portuguese only",
+          "Pricing on request, with an implementation fee",
+          "No free plan or trial"
+    ],
+    useCases: [
+          "Brazilian clinics handling appointment requests on WhatsApp",
+          "Reducing no-shows with automated reminders",
+          "Practices that want after-hours booking without extra staff"
+    ],
+  },
 ];
