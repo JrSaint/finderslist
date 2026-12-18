@@ -927,4 +927,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Building a second brain from reading notes"
     ],
   },
+  {
+    slug: "lifewise-ai-family-hub",
+    name: "LifeWise",
+    tagline: "AI family hub for medicines, bills, shared money and family safety",
+    description: "LifeWise is a family organizer app that bundles 22 optional modules across care, money, daily life and home into one shared hub. Families can track medicine reminders and stock, doctor visits, shared expenses and bills (with OCR bill scanning), insurance and documents, plus consent-based location sharing with SOS and crash alerts. Safety features stay free, with paid tiers unlocking more modules.",
+    category: "ai-productivity",
+    tags: ["family organizer","bill tracking","medicine reminders","location sharing","household"],
+    url: "https://www.lifewiseee.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "👨‍👩‍👧",
+    domain: "lifewiseee.com",
+    pros: [
+          "Covers health, money and safety in one app",
+          "Bill Scan OCR speeds up bill entry",
+          "Safety features are free",
+          "Available on iOS and Android"
+    ],
+    cons: [
+          "Broad scope can feel overwhelming",
+          "No free trial of paid tiers",
+          "Primarily designed for Indian households"
+    ],
+    useCases: [
+          "Managing medications for elderly parents",
+          "Splitting and tracking shared household expenses",
+          "Keeping family members connected with SOS alerts"
+    ],
+  },
 ];
