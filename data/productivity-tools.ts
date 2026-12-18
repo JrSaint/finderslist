@@ -898,4 +898,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Reviewing a day's AI-assisted work in one timeline"
     ],
   },
+  {
+    slug: "pdfannotations",
+    name: "PDFAnnotations",
+    tagline: "Export PDF highlights and notes to Markdown, CSV, Notion or Obsidian in your browser",
+    description: "PDFAnnotations extracts highlights, comments and notes from PDFs and turns them into clean Markdown or CSV, with files processed locally in the browser. The Pro tier adds direct exports to Notion, Obsidian, Excel and JSON, plus filters, batch processing and workspace features. It's a handy bridge between reading PDFs and building a personal knowledge base.",
+    category: "note-taking",
+    tags: ["pdf","annotations","obsidian","notion","markdown"],
+    url: "https://pdfannotations.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🖍️",
+    domain: "pdfannotations.com",
+    pros: [
+          "Files never leave the browser",
+          "Free Markdown and CSV export",
+          "Pro exports straight to Notion and Obsidian",
+          "Batch processing for large reading lists"
+    ],
+    cons: [
+          "Advanced exports require Pro",
+          "Focused on extraction rather than annotating",
+          "Browser memory limits very large PDFs"
+    ],
+    useCases: [
+          "Moving research highlights into Obsidian or Notion",
+          "Exporting review comments from PDFs to a spreadsheet",
+          "Building a second brain from reading notes"
+    ],
+  },
 ];
