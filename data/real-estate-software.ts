@@ -177,4 +177,33 @@ export const REAL_ESTATE_TOOLS: RealEstateTool[] = [
           "Landlords who need organized document storage and tenant communication records in one place"
     ],
   },
+  {
+    slug: "fivura",
+    name: "Fivura",
+    tagline: "Cloud property management software for estate and letting agencies",
+    description: "Fivura is a cloud workspace for estate and letting agencies in the UK and Gulf, combining property and contact boards, email and WhatsApp conversations, viewings, offers, tenancies, rent invoicing and landlord statements. Maintenance tracking, document storage and built-in e-signatures sit alongside a branded client portal and an AI assistant that integrates with the agency website. Multi-branch, multi-currency and role-based access make it suited to growing agencies.",
+    category: "property-management",
+    tags: ["letting agents","estate agents","tenancy management","landlord statements","uk"],
+    url: "https://fivura.com/",
+    pricing: "paid",
+    featured: false,
+    logo: "🏘️",
+    domain: "fivura.com",
+    pros: [
+          "Sales, lettings and property management in one workspace",
+          "WhatsApp and email conversations tied to properties and contacts",
+          "Built-in e-signatures and branded client portal",
+          "Free setup and onboarding"
+    ],
+    cons: [
+          "Per-user pricing adds up for larger teams",
+          "Focused on UK and Gulf markets",
+          "Few independent user reviews so far"
+    ],
+    useCases: [
+          "Running a letting agency's tenancies, rent and landlord statements",
+          "Managing viewings and offers for an estate agency",
+          "Coordinating multi-branch agencies across currencies"
+    ],
+  },
 ];
