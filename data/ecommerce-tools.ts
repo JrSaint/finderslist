@@ -650,4 +650,33 @@ export const ECOMMERCE_TOOLS: EcommerceTool[] = [
           "Planning a structured four-week product launch"
     ],
   },
+  {
+    slug: "mcfly-analytics",
+    name: "Mcfly Analytics",
+    tagline: "Shopify LTV, cohorts and multi-year sales built from your own order data",
+    description: "Mcfly Analytics is an embedded Shopify app that reads your store's own orders, with no tracking pixel or ad connectors, so its numbers reconcile with Shopify. It reports customer LTV at 30/90/365 days by first-order month, cohort retention, multi-year daily sales comparisons, true return rates and a bot-filtered funnel. It deliberately skips profit/COGS and ad attribution, making it a focused retention and LTV tool rather than a full profit dashboard.",
+    category: "analytics",
+    tags: ["shopify","ltv","cohort analysis","retention","sales reporting"],
+    url: "https://mcflyanalytics.com",
+    pricing: "paid",
+    featured: false,
+    logo: "📈",
+    domain: "mcflyanalytics.com",
+    pros: [
+          "Numbers match Shopify because they come straight from order data",
+          "LTV at 30/90/365 days grouped by first-order month",
+          "Compare up to five years of daily sales side by side",
+          "Every feature included on every plan"
+    ],
+    cons: [
+          "No profit, COGS or ad attribution reporting",
+          "Shopify-only",
+          "New app with few reviews so far"
+    ],
+    useCases: [
+          "Tracking customer lifetime value by acquisition cohort",
+          "Comparing seasonal sales across multiple years",
+          "Monitoring true return rates and repeat purchase behavior"
+    ],
+  },
 ];
