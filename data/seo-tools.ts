@@ -624,4 +624,33 @@ export const SEO_TOOL_TOOLS: SeoToolTool[] = [
           "Tracking AI search visibility alongside technical SEO"
     ],
   },
+  {
+    slug: "arvow",
+    name: "Arvow",
+    tagline: "AI agents that help you rank on Google and get cited by AI search",
+    description: "Arvow, formerly Journalist AI, is an AI SEO platform for marketers and agencies that researches, writes, publishes and schedules on-brand content. Its agents also build contextual backlinks, flag and fix technical SEO issues, and track brand mentions inside LLM answers. Google Business Profile automation rounds it out for local SEO.",
+    category: "all-in-one",
+    tags: ["ai seo","content automation","backlinks","llm visibility","local seo"],
+    url: "https://arvow.com",
+    pricing: "paid",
+    featured: false,
+    logo: "🏹",
+    domain: "arvow.com",
+    pros: [
+          "Automates content research, writing and publishing",
+          "Tracks brand mentions in AI search answers",
+          "Includes backlink building and technical SEO fixes",
+          "Google Business Profile automation for local SEO"
+    ],
+    cons: [
+          "Pricing tiers vary and can climb for agencies",
+          "AI-written content still needs human editing",
+          "No permanent free plan"
+    ],
+    useCases: [
+          "Scaling blog content production for SEO",
+          "Monitoring visibility in ChatGPT and AI search",
+          "Agencies managing SEO for multiple clients"
+    ],
+  },
 ];
