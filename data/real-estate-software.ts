@@ -206,4 +206,33 @@ export const REAL_ESTATE_TOOLS: RealEstateTool[] = [
           "Coordinating multi-branch agencies across currencies"
     ],
   },
+  {
+    slug: "my-property-pages",
+    name: "My Property Pages",
+    tagline: "Single-property websites and WhatsApp lead capture for real estate agents",
+    description: "My Property Pages lets agents spin up a mobile-friendly page for each listing, with photos, details, brochures, video and an enquiry form, plus an agent profile that ties listings together. Pages are built to be shared in social ads, WhatsApp and bio links, and enquiries land in a leads inbox with push notifications and one-tap contact actions. The free plan covers two property pages, while paid tiers add follow-up tools, team access, CRM features and custom domains.",
+    category: "lead-generation",
+    tags: ["single property websites","lead capture","whatsapp","listing pages","agents"],
+    url: "https://mypropertypages.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🏡",
+    domain: "mypropertypages.com",
+    pros: [
+          "Free plan includes two property pages and an agent profile",
+          "Pages built for sharing on WhatsApp and social ads",
+          "Leads inbox with push notifications",
+          "Agency plan supports custom domains and owner reports"
+    ],
+    cons: [
+          "Not a full CRM or IDX website",
+          "Limited independent reviews",
+          "Free tier caps the number of listings"
+    ],
+    useCases: [
+          "Promoting individual listings through social and WhatsApp",
+          "Capturing buyer enquiries for each property",
+          "Giving solo agents a simple listings showcase"
+    ],
+  },
 ];
