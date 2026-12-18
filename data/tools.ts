@@ -2326,4 +2326,33 @@ export const TOOLS: Tool[] = [
           "Filling gaps with additional profile shots"
     ],
   },
+  {
+    slug: "recolorlife",
+    name: "RecolorLife",
+    tagline: "AI restoration and colorization for old family photographs",
+    description: "RecolorLife restores and colorizes old photos in the browser, repairing fading, scratches, blur and noise in scans or phone snaps of prints. You can preview results before paying, and high-resolution downloads use one-time credits instead of a subscription. It's a simple option for families digitizing albums without learning photo-editing software.",
+    category: "image",
+    tags: ["photo restoration","colorization","old photos","family history"],
+    url: "https://recolorlife.com",
+    pricing: "paid",
+    featured: false,
+    logo: "🖼️",
+    domain: "recolorlife.com",
+    pros: [
+          "Preview results before buying",
+          "One-time credits with no subscription",
+          "Handles fading, scratches and blur",
+          "Works from a phone photo of a print"
+    ],
+    cons: [
+          "Full-quality downloads require payment",
+          "Heavily damaged photos may still need manual retouching",
+          "Processes one photo at a time"
+    ],
+    useCases: [
+          "Colorizing black-and-white family photos",
+          "Repairing faded or scratched prints",
+          "Preparing restored photos for gifts or genealogy projects"
+    ],
+  },
 ];
