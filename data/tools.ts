@@ -2297,4 +2297,33 @@ export const TOOLS: Tool[] = [
           "Giving AI agents searchable access to spoken content"
     ],
   },
+  {
+    slug: "best-dating-photos",
+    name: "Best Dating Photos",
+    tagline: "AI feedback on dating profile photos, plus optional AI-generated shots",
+    description: "Best Dating Photos uses AI to review your dating profile pictures, recommending a lead photo, an ideal order and the photo types your profile is missing. The first review of up to three photos is free. If you want more variety, optional AI-generated dating photos are sold in one-time credit bundles rather than a subscription.",
+    category: "image",
+    tags: ["dating","profile photos","ai photo review","ai headshots"],
+    url: "https://bestdatingphotos.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "💘",
+    domain: "bestdatingphotos.com",
+    pros: [
+          "Free first review of up to three photos",
+          "Actionable advice on lead photo and ordering",
+          "No subscription, credits are one-time",
+          "Identifies gaps in your photo lineup"
+    ],
+    cons: [
+          "Generated photos may not match reality, which some apps discourage",
+          "Few independent reviews",
+          "Narrow single-purpose tool"
+    ],
+    useCases: [
+          "Choosing the best lead photo for a dating app",
+          "Reordering a profile for better first impressions",
+          "Filling gaps with additional profile shots"
+    ],
+  },
 ];
