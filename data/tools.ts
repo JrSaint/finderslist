@@ -2355,4 +2355,33 @@ export const TOOLS: Tool[] = [
           "Preparing restored photos for gifts or genealogy projects"
     ],
   },
+  {
+    slug: "earndraft",
+    name: "EarnDraft",
+    tagline: "AI ebook creator for guides, workbooks and lead magnets",
+    description: "EarnDraft is an AI ebook creator that turns an idea into an outline, chapters and a designed cover, with in-browser editing. You can create and preview a first book for free, while paid credits unlock PDF, EPUB and DOCX exports and hosted book and lead pages. Generated drafts need human fact-checking and editing, and authors upload finished books to stores themselves.",
+    category: "writing",
+    tags: ["ebook","ai writing","lead magnets","self-publishing","book cover"],
+    url: "https://www.earndraft.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "📘",
+    domain: "earndraft.com",
+    pros: [
+          "Free to create and preview a first book without a card",
+          "Generates outline, chapters and cover together",
+          "Exports to PDF, EPUB and DOCX on paid plans",
+          "One-time credit pack available alongside the subscription"
+    ],
+    cons: [
+          "Exports are locked behind paid credits",
+          "AI drafts need fact-checking and heavy editing",
+          "Does not publish or sell books for you"
+    ],
+    useCases: [
+          "Drafting a lead magnet ebook for an email list",
+          "Producing a workbook to accompany an online course",
+          "Getting a first draft of a short guide to edit and self-publish"
+    ],
+  },
 ];
