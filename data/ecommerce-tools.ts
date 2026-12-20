@@ -679,4 +679,33 @@ export const ECOMMERCE_TOOLS: EcommerceTool[] = [
           "Monitoring true return rates and repeat purchase behavior"
     ],
   },
+  {
+    slug: "bestprintondemand",
+    name: "BestPrintOnDemand",
+    tagline: "Compare print-on-demand suppliers by real print and shipping cost",
+    description: "BestPrintOnDemand is a free cost comparison for print-on-demand sellers, showing what Printful, Printify, Gelato and other suppliers charge to print and ship products in the US. Prices are sourced and dated, and a profit estimator factors in Etsy, Shopify, Amazon or eBay fees at your selling price. The site earns from disclosed supplier affiliate links and sells an optional paid launch kit, so treat its recommendations as a starting point and order samples yourself.",
+    category: "print-on-demand",
+    tags: ["print on demand","supplier comparison","pricing","profit calculator","etsy"],
+    url: "https://bestprintondemand.co/",
+    pricing: "free",
+    featured: false,
+    logo: "👕",
+    domain: "bestprintondemand.co",
+    pros: [
+          "Free like-for-like cost comparison across a dozen suppliers",
+          "Every price is sourced and dated",
+          "Profit estimator includes marketplace fees",
+          "Affiliate relationships are disclosed"
+    ],
+    cons: [
+          "US print and shipping costs only",
+          "Earns affiliate commission from the suppliers it compares",
+          "Compares cost, not print quality or delivery reliability"
+    ],
+    useCases: [
+          "Finding the cheapest supplier for a specific product",
+          "Estimating margin on Etsy or Shopify before listing",
+          "Shortlisting print-on-demand suppliers to sample"
+    ],
+  },
 ];
