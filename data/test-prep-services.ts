@@ -529,4 +529,33 @@ export const TEST_PREP_TOOLS: TestPrepTool[] = [
       "GRE quant student seeking data-driven study progression through analytics",
     ],
   },
+  {
+    slug: "grindsat",
+    name: "GrindSAT",
+    tagline: "Free SAT practice with topic filters, explanations and games",
+    description: "GrindSAT is a free practice site for SAT Math and Reading & Writing, built by an independent developer. You can filter questions by topic and difficulty, read explanations and practise through question-based games, with a built-in graphing calculator. It is not affiliated with College Board and offers no full-length adaptive tests or tutoring, so use it for drilling alongside official practice exams.",
+    category: "sat-act",
+    tags: ["sat","practice questions","free","test prep","study games"],
+    url: "https://www.grindsat.com/",
+    pricing: "free",
+    featured: false,
+    logo: "📝",
+    domain: "grindsat.com",
+    pros: [
+          "Completely free",
+          "Filter questions by topic and difficulty",
+          "Explanations for practice questions",
+          "Game modes make drilling less tedious"
+    ],
+    cons: [
+          "No full-length adaptive practice tests",
+          "No ACT coverage",
+          "Independent project with no instruction or tutoring"
+    ],
+    useCases: [
+          "Drilling a weak SAT Math topic",
+          "Squeezing in short practice sessions between classes",
+          "Supplementing official practice tests with extra questions"
+    ],
+  },
 ];
