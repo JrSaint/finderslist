@@ -2384,4 +2384,33 @@ export const TOOLS: Tool[] = [
           "Getting a first draft of a short guide to edit and self-publish"
     ],
   },
+  {
+    slug: "frameow",
+    name: "Frameow",
+    tagline: "AI cat portraits from your photos in curated art styles",
+    description: "Frameow is an AI portrait maker for cat owners: upload a photo of your cat, pick a curated art style and download a digital portrait. A free tier includes monthly credits, with a paid plan and one-time credit packs for heavier use. It delivers digital files only, so printing and framing are up to you, and the product is new enough that it has few customer reviews yet.",
+    category: "image",
+    tags: ["ai portraits","pets","image generation","cat art","gifts"],
+    url: "https://frameow.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🐱",
+    domain: "frameow.com",
+    pros: [
+          "Free monthly credits to try it",
+          "Curated styles need no prompt writing",
+          "One-time credit pack available without a subscription",
+          "Simple upload, pick and download flow"
+    ],
+    cons: [
+          "Cats only, with no other pets or people",
+          "Digital download only, no prints or framing",
+          "Free credits expire each cycle"
+    ],
+    useCases: [
+          "Making a stylised portrait of your cat as a gift",
+          "Creating pet artwork to print and frame yourself",
+          "Generating fun pet images for social media"
+    ],
+  },
 ];
