@@ -330,4 +330,33 @@ export const AI_VIDEO_TOOLS: AIVideoTool[] = [
           "Quick motion clips for creators without video skills"
     ],
   },
+  {
+    slug: "motioncasa",
+    name: "MotionCasa",
+    tagline: "Turn real-estate listing photos into short AI motion clips and reels",
+    description: "MotionCasa turns five to eight listing photos into short AI clips with camera motion, then assembles them into a reel with music and branding. You can preview motion for free and pay per listing with one-time packs rather than a subscription. AI motion can alter room geometry and details, so agents should review every clip for accuracy before publishing a listing.",
+    category: "social-media",
+    tags: ["real estate","image to video","listing videos","reels","ai video"],
+    url: "https://motioncasa.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🏠",
+    domain: "motioncasa.com",
+    pros: [
+          "Free motion preview before paying",
+          "One-time per-listing packs with no subscription",
+          "Built specifically for listing photos",
+          "Adds music and branding to the finished reel"
+    ],
+    cons: [
+          "AI motion can distort rooms and details",
+          "Free sample is watermarked and limited to 720p",
+          "Narrow focus on real-estate listings only"
+    ],
+    useCases: [
+          "Creating a listing reel from existing photos",
+          "Producing social clips for a new property without a videographer",
+          "Testing video marketing on a single listing before buying a pack"
+    ],
+  },
 ];
