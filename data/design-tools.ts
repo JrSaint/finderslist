@@ -901,4 +901,33 @@ export const DESIGN_TOOLS: DesignTool[] = [
           "Hobbyist converting a short clip into sprites"
     ],
   },
+  {
+    slug: "image-to-ascii",
+    name: "Image to ASCII",
+    tagline: "Turn images into ASCII art in your browser, free and without signup",
+    description: "Image to ASCII is a free browser-based converter that turns JPG, PNG, WebP and GIF images into character art. You can adjust character width, style, brightness and color, then copy the text or export TXT, PNG, SVG, HTML or ANSI. Images are processed locally in the browser and no account is needed, though it is a single-purpose utility rather than a full design tool.",
+    category: "graphic-design",
+    tags: ["ascii art","image converter","browser tool","text art","free"],
+    url: "https://imagetoascii.art/",
+    pricing: "free",
+    featured: false,
+    logo: "🔤",
+    domain: "imagetoascii.art",
+    pros: [
+          "Free with no account or signup",
+          "Images are processed locally in the browser",
+          "Exports TXT, PNG, SVG, HTML and ANSI",
+          "Controls for width, character style, brightness and color"
+    ],
+    cons: [
+          "Single-purpose utility",
+          "No batch conversion of multiple images",
+          "No video or animation output"
+    ],
+    useCases: [
+          "Creating ASCII art for a README or terminal banner",
+          "Making retro text-style graphics for social posts",
+          "Exporting character art as SVG for design work"
+    ],
+  },
 ];
