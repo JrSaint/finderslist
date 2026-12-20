@@ -1006,4 +1006,33 @@ export const CREATOR_TOOLS: CreatorTool[] = [
       "A course creator builds a sales funnel that warms up subscribers before a course launch",
     ],
   },
+  {
+    slug: "allsubconverter",
+    name: "AllSubConverter",
+    tagline: "Browser-based subtitle toolkit for converting, editing and syncing SRT, VTT and ASS",
+    description: "AllSubConverter is a browser-based subtitle toolkit for converting, editing, cleaning, syncing and quality-checking subtitle files across SRT, VTT, ASS, SSA, LRC and other formats. Core converters and editors are free and ad-free, while paid passes unlock larger batches and built-in AI translation, or you can bring your own API key. It handles subtitle files only and does not transcribe audio into new subtitles.",
+    category: "video-editing",
+    tags: ["subtitles","srt","vtt","captions","converter"],
+    url: "https://www.allsubconverter.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "💬",
+    domain: "allsubconverter.com",
+    pros: [
+          "Core converters and editors are free and ad-free",
+          "Supports SRT, VTT, ASS, SSA, LRC and more",
+          "Sync, cleanup and quality-check tools in one place",
+          "AI translation with a built-in option or your own API key"
+    ],
+    cons: [
+          "Larger batches and built-in AI need a paid pass",
+          "Does not transcribe audio into subtitles",
+          "Paid pass prices are not shown on the home page"
+    ],
+    useCases: [
+          "Converting subtitle files between SRT, VTT and ASS",
+          "Fixing subtitle timing that has drifted out of sync",
+          "Checking and cleaning captions before uploading a video"
+    ],
+  },
 ];
