@@ -708,4 +708,33 @@ export const ECOMMERCE_TOOLS: EcommerceTool[] = [
           "Shortlisting print-on-demand suppliers to sample"
     ],
   },
+  {
+    slug: "vinted-fee-calculator",
+    name: "Vinted Fee Calculator",
+    tagline: "Free fee and profit calculators for Vinted, Depop, Poshmark, Mercari and eBay sellers",
+    description: "Vinted Fee Calculator is a free set of marketplace fee calculators for resellers, covering Vinted across the UK, US, France, Germany and Spain plus Depop, Poshmark, Mercari, TikTok Shop, Whatnot and eBay UK. It shows seller payout and buyer total, compares profit across platforms and works backward to a break-even price. Fee schedules are dated and source-linked, though some figures rely on secondary reporting, so confirm against the marketplace before pricing high-value items.",
+    category: "analytics",
+    tags: ["fee calculator","reselling","vinted","profit calculator","marketplaces"],
+    url: "https://vintedfeecalculator.com/",
+    pricing: "free",
+    featured: false,
+    logo: "🧮",
+    domain: "vintedfeecalculator.com",
+    pros: [
+          "Completely free with no account needed",
+          "Covers seven resale marketplaces in one place",
+          "Cross-platform profit comparison and break-even calculator",
+          "Fee schedules are dated with source links"
+    ],
+    cons: [
+          "Some fee figures come from secondary sources rather than official pages",
+          "Calculators only, with no listing or inventory features",
+          "Independent site, so fee changes may lag the marketplaces"
+    ],
+    useCases: [
+          "Working out net payout before listing an item",
+          "Choosing which marketplace gives the best margin",
+          "Setting a minimum price that still breaks even"
+    ],
+  },
 ];
