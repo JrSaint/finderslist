@@ -956,4 +956,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Keeping family members connected with SOS alerts"
     ],
   },
+  {
+    slug: "keepscroll",
+    name: "KeepScroll",
+    tagline: "Save social posts and web links, then search your library with AI",
+    description: "KeepScroll is a mobile app that saves links from Instagram, TikTok, YouTube, X, Reddit and the web into one searchable library. AI analysis adds summaries, categories and transcripts where speech is accessible, so you can find a recipe or travel idea by a phrase you remember. Link saving is unlimited and free with a few AI analyses included, while chat across your library and further analyses require Pro; it stores links rather than downloading the videos.",
+    category: "note-taking",
+    tags: ["bookmarking","read later","ai search","social media","mobile app"],
+    url: "https://keepscroll.app",
+    pricing: "freemium",
+    featured: false,
+    logo: "🔖",
+    domain: "keepscroll.app",
+    pros: [
+          "Unlimited link saving on the free tier",
+          "Search saved posts by a remembered phrase",
+          "AI summaries, categories and transcripts",
+          "Personal and shared folders"
+    ],
+    cons: [
+          "Mobile only, with no desktop or web app",
+          "Only a few AI analyses are free",
+          "Saves links, so removed posts are no longer viewable"
+    ],
+    useCases: [
+          "Keeping recipes and travel ideas saved from social feeds",
+          "Collecting research links from several platforms in one place",
+          "Finding a video you saved weeks ago by what was said in it"
+    ],
+  },
 ];
