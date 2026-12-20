@@ -558,4 +558,33 @@ export const TEST_PREP_TOOLS: TestPrepTool[] = [
           "Supplementing official practice tests with extra questions"
     ],
   },
+  {
+    slug: "certsprint",
+    name: "CertSprint",
+    tagline: "Independent IT certification practice tests with explanations and diagnostics",
+    description: "CertSprint offers independent practice questions for IT certifications including CompTIA A+, Network+, Security+ and CySA+, Microsoft SC-200 and BTL1, with explanations and performance-based exercises. A free diagnostic of 20 questions per certification helps find study gaps before you pay for one-time access. It is not an official provider, its questions are not real exam items, and it makes no pass guarantee.",
+    category: "professional-certifications",
+    tags: ["it certification","comptia","practice tests","security+","exam prep"],
+    url: "https://getcertsprint.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🎓",
+    domain: "getcertsprint.com",
+    pros: [
+          "Free 20-question diagnostic per certification with no account",
+          "One-time pricing instead of a subscription",
+          "Includes performance-based question practice",
+          "Available in several languages"
+    ],
+    cons: [
+          "Covers only six certifications",
+          "Practice questions only, with no video courses or labs",
+          "Newer provider with no pass guarantee"
+    ],
+    useCases: [
+          "Finding weak areas before booking a CompTIA exam",
+          "Drilling Security+ or Network+ practice questions",
+          "Adding low-cost practice alongside an official study guide"
+    ],
+  },
 ];
