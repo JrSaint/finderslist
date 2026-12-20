@@ -250,4 +250,33 @@ export const ACCOUNTING_TOOLS: AccountingTool[] = [
     lastReviewed: "2026-06-19",
   },
   { slug: "vareto", name: "Vareto", tagline: "Collaborative FP&A platform connecting finance with business teams", description: "Vareto is a modern FP&A platform that enables collaborative planning between finance and business teams. It provides real-time dashboards, driver-based modeling, and scenario analysis with a spreadsheet-like interface finance teams love. Vareto connects to 200+ data sources and automates data aggregation for headcount planning, revenue forecasting, and expense management.", category: "financial-reporting", tags: ["fp&a", "collaborative planning", "headcount planning", "revenue forecasting", "financial modeling", "real-time"], url: "https://vareto.com", pricing: "paid", featured: false, logo: "📊", domain: "vareto.com", pros: ["Spreadsheet-like interface lets finance teams work without retraining", "Connects to 200+ data sources for automatic data aggregation", "Collaborative workflows let department leads input directly into plans", "Real-time dashboards update as underlying data changes", "Purpose-built headcount planning with loaded cost calculations"], cons: ["Newer platform — smaller customer base and community than established tools", "Enterprise pricing not suitable for small businesses", "Requires clean, structured data sources for maximum value", "Limited pre-built industry templates compared to mature FP&A tools"], useCases: ["VP of Finance running a collaborative annual planning process across 8 departments", "FP&A analyst connecting Salesforce, NetSuite, and BambooHR into one forecast model", "Finance team modeling three revenue scenarios for board presentation in real time"] },
+  {
+    slug: "arkrel",
+    name: "Arkrel",
+    tagline: "Turn statement PDFs into transactions you review merchant by merchant",
+    description: "Arkrel converts bank and credit card statement PDFs into transactions that self-employed users review merchant by merchant, then produces Schedule C category totals, a cash-basis P&L and accountant-ready exports. The first statement is free, with a one-time catch-up package per tax year or a monthly plan for ongoing books. It exports QuickBooks CSV, Xero CSV and OFX files rather than syncing directly, and it is a software tool, not a tax preparer.",
+    category: "bookkeeping",
+    tags: ["bookkeeping","bank statements","self-employed","schedule c","pdf to csv"],
+    url: "https://arkrel.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "🧾",
+    domain: "arkrel.com",
+    pros: [
+          "First statement is free with no card",
+          "Works from statement PDFs with no bank login",
+          "Schedule C totals and a cash-basis P&L",
+          "Read-only share link and CSV exports for accountants"
+    ],
+    cons: [
+          "Catch-up package is a large one-time cost per tax year",
+          "File exports only, with no direct QuickBooks or Xero sync",
+          "Does not file taxes or replace an accountant"
+    ],
+    useCases: [
+          "Catching up a year of neglected books before tax season",
+          "Turning PDF statements into categorised transactions",
+          "Handing an accountant clean Schedule C totals"
+    ],
+  },
 ];
