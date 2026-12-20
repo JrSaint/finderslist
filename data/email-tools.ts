@@ -454,4 +454,33 @@ export const EMAIL_TOOLS: EmailTool[] = [
     status: "active",
     lastReviewed: "2026-06-18",
   },
+  {
+    slug: "verimails",
+    name: "VeriMails",
+    tagline: "Email verification and finder with live SMTP checks and catch-all detection",
+    description: "VeriMails verifies email addresses with live SMTP mailbox checks and catch-all detection, and includes an email finder, bulk CSV list cleaning and a REST API. Pricing is pay-as-you-go credits that never expire, with 100 free credits and no card required to start. It is a newer entrant with a limited track record, so test accuracy on a sample of your own list before a large clean.",
+    category: "email-testing",
+    tags: ["email verification","list cleaning","email finder","deliverability","api"],
+    url: "https://verimails.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "✅",
+    domain: "verimails.com",
+    pros: [
+          "100 free verification credits with no credit card",
+          "Pay-as-you-go credits that never expire",
+          "Catch-all detection alongside live SMTP checks",
+          "Bulk CSV cleaning plus a REST API"
+    ],
+    cons: [
+          "Newer service with little independent accuracy benchmarking",
+          "No built-in sending or campaign features",
+          "Catch-all domains can still return uncertain results"
+    ],
+    useCases: [
+          "Cleaning a mailing list before a campaign to cut bounces",
+          "Verifying prospect emails before cold outreach",
+          "Validating signups in real time through the API"
+    ],
+  },
 ];
