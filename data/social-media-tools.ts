@@ -500,4 +500,33 @@ export const SOCIAL_MEDIA_TOOLS: SocialMediaTool[] = [
     status: "active",
     lastReviewed: "2026-06-18",
   },
+  {
+    slug: "redexa-social",
+    name: "Redexa Social",
+    tagline: "Local-first Windows app for reviewing YouTube performance and planning content",
+    description: "Redexa Social is a Windows desktop app that helps YouTube creators review their top-performing content, compare against a few public rival channels and decide what to test next. Access is read-only and analytics are calculated and stored locally, so it never publishes on your behalf. The free plan covers one account, paid plans raise account limits and reporting, and Instagram and TikTok support requires setting up your own developer app.",
+    category: "analytics-reporting",
+    tags: ["youtube analytics","desktop app","creator analytics","local-first","content planning"],
+    url: "https://redexa.getcertsprint.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "📊",
+    domain: "redexa.getcertsprint.com",
+    pros: [
+          "Free plan for one account",
+          "Analytics are calculated and stored locally",
+          "Read-only access that never posts for you",
+          "Compares against public rival channels"
+    ],
+    cons: [
+          "Windows only",
+          "Instagram and TikTok need your own developer app",
+          "Paid plan trials require a card"
+    ],
+    useCases: [
+          "Reviewing which YouTube videos performed best and why",
+          "Benchmarking a channel against a few competitors",
+          "Choosing the next content experiment from past data"
+    ],
+  },
 ];
