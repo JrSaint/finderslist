@@ -600,4 +600,33 @@ export const PROJECT_MANAGEMENT_TOOLS: ProjectManagementTool[] = [
       "Development team needing combined project management and issue tracking in one tool",
     ],
   },
+  {
+    slug: "tale",
+    name: "Tale",
+    tagline: "Open-source project workspace where teams and AI agents share the same board",
+    description: "Tale is an MIT-licensed project workspace where tasks can be assigned to a teammate or to an AI agent. Agents work in persistent sandboxes with their own runtime, model and tools, then hand back reports and deliverables for human review. The community edition is free to self-host, while a managed or enterprise deployment is sold separately, so budget for infrastructure and model costs either way.",
+    category: "all-in-one",
+    tags: ["open source","ai agents","self-hosted","task management","collaboration"],
+    url: "https://tale.dev",
+    pricing: "freemium",
+    featured: false,
+    logo: "📖",
+    domain: "tale.dev",
+    pros: [
+          "MIT-licensed and free to self-host",
+          "Tasks can be delegated to configurable AI agents",
+          "Bring your own model credentials",
+          "Human review step built into agent deliverables"
+    ],
+    cons: [
+          "Self-hosting requires infrastructure and setup effort",
+          "Enterprise tier carries a monthly base fee",
+          "Younger ecosystem than established PM suites"
+    ],
+    useCases: [
+          "Engineering teams delegating routine tasks to AI agents",
+          "Organizations needing a self-hosted project workspace",
+          "Teams experimenting with human-plus-agent workflows"
+    ],
+  },
 ];
