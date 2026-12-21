@@ -529,4 +529,33 @@ export const SOCIAL_MEDIA_TOOLS: SocialMediaTool[] = [
           "Choosing the next content experiment from past data"
     ],
   },
+  {
+    slug: "atlaslet",
+    name: "atlaslet",
+    tagline: "Link-in-bio pages, short links, QR codes and digital business cards in one account",
+    description: "atlaslet bundles the small link utilities creators and small businesses usually stitch together: a link-in-bio page builder, branded short links, customizable QR codes, and vCard-style digital business cards. Click and scan analytics, custom domains, and tracking pixels sit in the same dashboard. It is a young product, so expect a smaller ecosystem than Linktree or Bitly, but the free plan is usable and the paid tier is inexpensive.",
+    category: "content-creation",
+    tags: ["link in bio","short links","qr codes","digital business card","analytics"],
+    url: "https://atlaslet.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "🔗",
+    domain: "atlaslet.com",
+    pros: [
+          "Bio pages, short links, QR codes and business cards under one login",
+          "Free plan with no card required",
+          "Custom domains, pixels and UTM builder included",
+          "Can import an existing Linktree page"
+    ],
+    cons: [
+          "New product with little independent review coverage",
+          "No scheduling or publishing features",
+          "Free-Pro launch promotion is limited and may end"
+    ],
+    useCases: [
+          "Creators replacing separate bio-link and URL-shortener tools",
+          "Small businesses printing branded QR codes with scan tracking",
+          "Freelancers sharing a digital business card"
+    ],
+  },
 ];
