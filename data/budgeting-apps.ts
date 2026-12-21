@@ -360,4 +360,33 @@ export const BUDGETING_APP_TOOLS: BudgetingAppTool[] = [
           "Traveler logging expenses offline and exporting them later"
     ],
   },
+  {
+    slug: "cashflow-calendar",
+    name: "Cashflow Calendar",
+    tagline: "Plan income and bills by date and see your projected daily balance",
+    description: "Cashflow Calendar is a forward-looking planner rather than a spending tracker: you enter your balance, expected income and upcoming bills, and it projects your balance day by day on a calendar. It works without linking a bank account, supports recurring plans and CSV import and export, and syncs between the web and iOS. It suits people with uneven income who care more about timing than categories.",
+    category: "envelope-budgeting",
+    tags: ["cash flow","forecasting","bill planning","manual entry","freelancers"],
+    url: "https://cashflowcalendar.online/en/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🗓️",
+    domain: "cashflowcalendar.online",
+    pros: [
+          "Day-by-day balance projection on a calendar",
+          "No bank account connection required",
+          "CSV import and export on the free plan",
+          "Low-cost Pro with a lifetime option"
+    ],
+    cons: [
+          "Manual entry only; no automatic transaction sync",
+          "Forecasts are only as accurate as the amounts entered",
+          "No spending-category analysis or reports"
+    ],
+    useCases: [
+          "Freelancers planning around irregular payments",
+          "Timing bills around payday to avoid overdrafts",
+          "Modeling runway during a career break"
+    ],
+  },
 ];
