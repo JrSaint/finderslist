@@ -2500,4 +2500,33 @@ export const TOOLS: Tool[] = [
           "Interior designers producing quick concept layouts"
     ],
   },
+  {
+    slug: "describe-image",
+    name: "Describe Image",
+    tagline: "AI image descriptions, alt text, OCR and visual prompts from uploaded images",
+    description: "Describe Image turns uploaded images into editable text: plain descriptions, accessibility alt text, extracted OCR text, captions and prompts for image generators. It is aimed at content teams and accessibility writers who need a first draft quickly. A small free credit allowance lets you try it, with credit-based annual plans beyond that, and output should be reviewed before publishing.",
+    category: "image",
+    tags: ["alt text","image description","ocr","accessibility","image to prompt"],
+    url: "https://describeimage.io/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🖼️",
+    domain: "describeimage.io",
+    pros: [
+          "Several output types from a single upload",
+          "Useful first drafts for alt text at scale",
+          "Free credits to test before paying",
+          "Reverse-engineers prompts from reference images"
+    ],
+    cons: [
+          "Free allowance covers only a handful of images",
+          "Paid plans are sold as annual credit bundles",
+          "AI descriptions need human review for accuracy"
+    ],
+    useCases: [
+          "Writing alt text for a website image library",
+          "Extracting text from screenshots and scans",
+          "Turning a reference image into a generation prompt"
+    ],
+  },
 ];
