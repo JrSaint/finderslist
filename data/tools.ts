@@ -2471,4 +2471,33 @@ export const TOOLS: Tool[] = [
           "Quick animated logo for a pitch deck or website"
     ],
   },
+  {
+    slug: "floordrafter",
+    name: "FloorDrafter",
+    tagline: "Turn a text description or rough sketch into a 2D or 3D floor plan",
+    description: "FloorDrafter generates floor plans from a written description, a rough sketch or an uploaded plan, producing editable 2D or 3D layouts without CAD skills. It is aimed at homeowners, agents and designers who need a presentable plan quickly rather than construction-grade drawings. The first plan is free with a watermark, and paid plans run on monthly credits.",
+    category: "design",
+    tags: ["floor plans","interior design","real estate","text to design","3d"],
+    url: "https://floordrafter.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "📐",
+    domain: "floordrafter.com",
+    pros: [
+          "Works from plain text or a hand sketch",
+          "Both 2D and 3D output",
+          "No CAD experience required",
+          "First plan can be tried without an account"
+    ],
+    cons: [
+          "Free downloads are watermarked",
+          "Credit-based pricing limits plans per month",
+          "New product with little independent review coverage"
+    ],
+    useCases: [
+          "Real estate agents mocking up listing floor plans",
+          "Homeowners sketching a renovation idea",
+          "Interior designers producing quick concept layouts"
+    ],
+  },
 ];
