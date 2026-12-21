@@ -1060,4 +1060,33 @@ export const DEVELOPER_TOOLS: DeveloperTool[] = [
           "Catching accessibility regressions after site updates"
     ],
   },
+  {
+    slug: "easypanel",
+    name: "Easypanel",
+    tagline: "Self-hosted control panel for deploying apps and databases on your own server",
+    description: "Easypanel is a self-hosted deployment platform that gives a Heroku-style web interface to a server you control. It deploys Docker images, Compose projects and Git repositories, manages databases, and handles SSL certificates, logs, monitoring and backups. One-click templates cover popular self-hosted apps, and a free plan is enough for a few projects before per-server paid plans kick in.",
+    category: "ci-cd",
+    tags: ["self-hosted","docker","deployment","paas","server management"],
+    url: "https://easypanel.io",
+    pricing: "freemium",
+    featured: false,
+    logo: "🚢",
+    domain: "easypanel.io",
+    pros: [
+          "Free plan that never expires for small setups",
+          "Git, Docker image and Compose deployments from one interface",
+          "Automatic SSL, backups and resource monitoring built in",
+          "Large library of one-click app templates"
+    ],
+    cons: [
+          "Proprietary software rather than open source",
+          "You still manage and pay for the underlying server",
+          "Free plan limits the number of projects"
+    ],
+    useCases: [
+          "Developers hosting side projects on a single VPS",
+          "Small teams replacing a managed PaaS to cut hosting costs",
+          "Self-hosting tools like n8n or WordPress with one-click templates"
+    ],
+  },
 ];
