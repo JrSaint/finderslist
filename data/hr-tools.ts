@@ -684,4 +684,33 @@ export const HR_TOOLS: HRTool[] = [
     status: "acquired",
     lastReviewed: "2026-06-12",
   },
+  {
+    slug: "wiredtype",
+    name: "WiredType",
+    tagline: "Free scenario-based DISC personality test with paid reports and team mapping",
+    description: "WiredType is a DISC-style personality assessment built around five short scenarios that place you in one of 25 types, with a free result and optional paid reports that go deeper. A team product maps how a group works together, priced per seat with volume discounts. As with any DISC tool, treat results as a conversation starter for communication and collaboration rather than a hiring filter.",
+    category: "performance",
+    tags: ["disc","personality test","team dynamics","assessments","communication"],
+    url: "https://wiredtype.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "🧩",
+    domain: "wiredtype.com",
+    pros: [
+          "Free test takes only a few minutes",
+          "Side-by-side comparison of two people's results",
+          "One-time report pricing rather than a subscription",
+          "Team seats get cheaper as headcount grows"
+    ],
+    cons: [
+          "DISC has limited scientific validity for hiring decisions",
+          "Detailed profiles sit behind paid reports",
+          "No HRIS or ATS integrations"
+    ],
+    useCases: [
+          "Team-building workshops and offsites",
+          "Managers learning how reports prefer to communicate",
+          "Individuals exploring their working style"
+    ],
+  },
 ];
