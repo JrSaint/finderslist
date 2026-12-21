@@ -2442,4 +2442,33 @@ export const TOOLS: Tool[] = [
           "Generating outfit ideas from clothes you own"
     ],
   },
+  {
+    slug: "morphlogo",
+    name: "MorphLogo",
+    tagline: "Upload a static logo and get an AI-generated animation in about a minute",
+    description: "MorphLogo is a single-purpose AI tool that animates an existing logo: upload a PNG, JPG, WebP or SVG, pick a motion style, and export a short clip as MP4, WebM or GIF. It removes the need for After Effects or keyframing for simple intros and stingers. Signup credits only produce a watermarked preview, so real use requires a credit pack or subscription.",
+    category: "video-audio",
+    tags: ["logo animation","motion graphics","branding","video intro","ai video"],
+    url: "https://morphlogo.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "✨",
+    domain: "morphlogo.com",
+    pros: [
+          "Animates your actual logo file rather than redrawing it",
+          "No motion design skills needed",
+          "Fast turnaround per render",
+          "One-time credit packs as well as a subscription"
+    ],
+    cons: [
+          "Free credits yield watermarked previews only",
+          "Limited control compared with manual animation",
+          "New product with little independent review coverage"
+    ],
+    useCases: [
+          "Creating a YouTube or podcast intro sting",
+          "Adding motion to a brand logo for social posts",
+          "Quick animated logo for a pitch deck or website"
+    ],
+  },
 ];
