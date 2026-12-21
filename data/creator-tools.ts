@@ -1035,4 +1035,33 @@ export const CREATOR_TOOLS: CreatorTool[] = [
           "Checking and cleaning captions before uploading a video"
     ],
   },
+  {
+    slug: "everstroke",
+    name: "Everstroke",
+    tagline: "Draw your signature once and export it as an animated reveal",
+    description: "Everstroke turns a signature you draw into a self-writing animation, exported as MP4 for short-form video, GIF for email signatures, or SVG, Lottie and WebM for websites. You can draw with a finger, mouse, trackpad or stylus, and choose from several visual styles. It is a narrow tool that does one thing, which makes it a quick alternative to building a write-on effect in a video editor.",
+    category: "video-editing",
+    tags: ["signature animation","video overlay","lottie","gif","branding"],
+    url: "https://everstroke.ink",
+    pricing: "free",
+    featured: false,
+    logo: "✍️",
+    domain: "everstroke.ink",
+    pros: [
+          "Exports to video, GIF, SVG, Lottie and WebM",
+          "Draw with finger, mouse, trackpad or stylus",
+          "Free to draw and preview",
+          "No editing software or keyframing needed"
+    ],
+    cons: [
+          "Single-purpose tool with a narrow use case",
+          "Solo-maker project with little independent coverage",
+          "Limited set of animation styles"
+    ],
+    useCases: [
+          "Signature sign-off at the end of Reels or Shorts",
+          "Animated signature for an email footer",
+          "Handwritten reveal on a personal website"
+    ],
+  },
 ];
