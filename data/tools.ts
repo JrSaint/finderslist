@@ -2529,4 +2529,33 @@ export const TOOLS: Tool[] = [
           "Turning a reference image into a generation prompt"
     ],
   },
+  {
+    slug: "visual-prompt-compiler",
+    name: "Visual Prompt Compiler",
+    tagline: "Free browser-local tool that turns visual briefs into structured image-model prompts",
+    description: "Visual Prompt Compiler takes a character or product brief and compiles it into model-ready prompts, JSON and reference instructions for specific image models, highlighting where the models differ. It runs entirely in the browser and does not generate images or call any model API itself. That makes it a narrow but handy helper for people who want consistent prompts across models.",
+    category: "image",
+    tags: ["prompt engineering","image generation","prompt builder","free tool","browser-based"],
+    url: "https://visualpromptcompiler.com/",
+    pricing: "free",
+    featured: false,
+    logo: "🧾",
+    domain: "visualpromptcompiler.com",
+    pros: [
+          "Free with no account required",
+          "Runs locally in the browser",
+          "Outputs structured prompts and JSON",
+          "Explains differences between supported models"
+    ],
+    cons: [
+          "Does not generate images itself",
+          "Supports only a small set of image models",
+          "Single-purpose utility with limited depth"
+    ],
+    useCases: [
+          "Keeping a character consistent across image generations",
+          "Preparing product-shot prompts from a written brief",
+          "Comparing how one brief should be phrased for different models"
+    ],
+  },
 ];
