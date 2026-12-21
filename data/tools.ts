@@ -2413,4 +2413,33 @@ export const TOOLS: Tool[] = [
           "Generating fun pet images for social media"
     ],
   },
+  {
+    slug: "aidrobe",
+    name: "Aidrobe",
+    tagline: "AI wardrobe organizer and virtual try-on app for iPhone",
+    description: "Aidrobe is an iPhone app that combines a digital wardrobe with AI virtual try-on, letting you see clothes rendered on your own photo and explore outfit ideas. It also surfaces clothing to discover, including promoted brand offers. Some try-ons are free, with further use sold through in-app plans and credits whose prices are only shown inside the app.",
+    category: "image",
+    tags: ["virtual try-on","fashion","wardrobe","ios app","outfit planning"],
+    url: "https://aidrobe.app/",
+    pricing: "freemium",
+    featured: false,
+    logo: "👗",
+    domain: "aidrobe.app",
+    pros: [
+          "Try-on renders use your own photo",
+          "Wardrobe organizer and try-on in one app",
+          "Some free try-ons available without paying",
+          "Helps preview outfits before buying"
+    ],
+    cons: [
+          "iPhone only; no Android or web version",
+          "Pricing is not published outside the app",
+          "Includes promoted brand offers"
+    ],
+    useCases: [
+          "Previewing how a garment looks before ordering online",
+          "Cataloguing an existing wardrobe",
+          "Generating outfit ideas from clothes you own"
+    ],
+  },
 ];
