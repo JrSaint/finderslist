@@ -985,4 +985,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Finding a video you saved weeks ago by what was said in it"
     ],
   },
+  {
+    slug: "showpro",
+    name: "ShowPro",
+    tagline: "Private browser tools for Apple files, PDFs, images and developer chores",
+    description: "ShowPro is a large collection of browser-based utilities aimed at the small file chores that eat time: HEIC conversion, Apple Contacts to CSV, screenshot stitching, wallpaper resizing, PDF layout fixes and assorted developer helpers. File-processing tools are designed to run locally in the browser where supported. The free tier caps daily file sessions, with monthly, annual and lifetime Pro options removing the limit.",
+    category: "automation",
+    tags: ["file conversion","heic","pdf tools","browser utilities","apple"],
+    url: "https://showprosoftware.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🧰",
+    domain: "showprosoftware.com",
+    pros: [
+          "Wide range of utilities in one place",
+          "Strong coverage of Apple-specific file formats",
+          "Local in-browser processing where supported",
+          "Lifetime purchase option alongside subscriptions"
+    ],
+    cons: [
+          "Free tier limits file sessions per day",
+          "Individual tools are basic compared with dedicated apps",
+          "Not a true workflow automation platform"
+    ],
+    useCases: [
+          "Converting iPhone HEIC photos for sharing",
+          "Exporting Apple Contacts to a spreadsheet",
+          "Quick PDF and image fixes without installing software"
+    ],
+  },
 ];
