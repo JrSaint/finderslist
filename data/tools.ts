@@ -2558,4 +2558,33 @@ export const TOOLS: Tool[] = [
           "Comparing how one brief should be phrased for different models"
     ],
   },
+  {
+    slug: "mangatranslate",
+    name: "MangaTranslate",
+    tagline: "AI translation for manga, manhwa and comic images with an online editor and API",
+    description: "MangaTranslate processes batches of comic images and PDFs with OCR, machine translation, automatic text replacement and typesetting. An online editor lets translators and studios fix dialogue, fonts and text placement after the automatic pass, and an API is available for teams that want to build it into their own pipeline. Daily free credits cover light use, with paid plans for volume work.",
+    category: "image",
+    tags: ["manga translation","manhwa","ocr","image translation","typesetting","api"],
+    url: "https://www.mangatranslate.com/manhwa-translator/",
+    pricing: "freemium",
+    featured: false,
+    logo: "📖",
+    domain: "mangatranslate.com",
+    pros: [
+          "Batch processing for images and PDFs",
+          "Automatic text removal and typesetting",
+          "Online editor for manual corrections",
+          "API for studio and developer workflows"
+    ],
+    cons: [
+          "Machine translation still needs human review for nuance",
+          "Few independent user reviews so far",
+          "Higher-volume jobs require a paid plan"
+    ],
+    useCases: [
+          "Reading raw manga or manhwa in another language",
+          "Speeding up first-pass localization for scanlation or studio teams",
+          "Integrating comic translation into an app through the API"
+    ],
+  },
 ];
