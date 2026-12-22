@@ -646,4 +646,33 @@ export const SUPPORT_TOOLS: SupportTool[] = [
     ],
     useCases: ["Small to mid-size eCommerce support", "WooCommerce support teams", "Budget Gorgias alternative"],
   },
+  {
+    slug: "mixdesk",
+    name: "Mixdesk",
+    tagline: "Shared inbox with AI agents for messaging apps, web chat and email",
+    description: "Mixdesk pulls WhatsApp, Instagram, Messenger, TikTok, LINE, Telegram, web chat and email into one shared workspace for support and sales teams. AI agents trained on your business knowledge handle routine questions and lead qualification, then hand conversations to human teammates through configurable workflows. It is aimed at teams serving customers across several messaging channels and languages rather than email-only help desks.",
+    category: "live-chat",
+    tags: ["shared inbox","ai agent","omnichannel","whatsapp","live chat","customer support"],
+    url: "https://mixdesk.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "💬",
+    domain: "mixdesk.com",
+    pros: [
+          "Unifies many messaging channels in one inbox",
+          "AI agents with human handoff workflows",
+          "Multilingual replies and auto-translation",
+          "Covers both support and sales conversations"
+    ],
+    cons: [
+          "AI features and usage limits vary by plan",
+          "Newer product with a limited review track record",
+          "Less suited to ticket-heavy email-only support"
+    ],
+    useCases: [
+          "Managing WhatsApp and social DMs from one inbox",
+          "Automating routine support questions with AI agents",
+          "Qualifying inbound leads before routing to sales"
+    ],
+  },
 ];
