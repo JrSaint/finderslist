@@ -1278,4 +1278,33 @@ export const MARKETING_TOOLS: MarketingTool[] = [
       "Publish a blog or portfolio with a world-class visual design",
     ],
   },
+  {
+    slug: "poptin",
+    name: "Poptin",
+    tagline: "Popups, embedded forms and email automation for lead capture and conversion",
+    description: "Poptin is a lead-capture platform built around website popups and embedded forms, with exit-intent triggers, targeting rules and an autoresponder for follow-up. The free plan covers a single domain with 1,000 visitors a month, which is enough to test it on a small site before paying. A documented REST API for contacts makes it easier to wire into custom workflows than most popup builders.",
+    category: "landing-pages",
+    tags: ["popups","lead generation","forms","exit intent","email automation","conversion"],
+    url: "https://www.poptin.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🎯",
+    domain: "poptin.com",
+    pros: [
+          "Free plan with unlimited popups on one domain",
+          "Exit-intent and behavioral triggers included",
+          "Drag-and-drop editor needs no coding",
+          "REST API and many native integrations"
+    ],
+    cons: [
+          "Free plan capped at 1,000 visitors per month",
+          "A/B testing and higher limits require paid plans",
+          "Email features are lighter than dedicated email platforms"
+    ],
+    useCases: [
+          "Capturing email subscribers with exit-intent popups",
+          "Reducing cart abandonment on small ecommerce stores",
+          "Embedding lead forms that feed a CRM or email tool"
+    ],
+  },
 ];
