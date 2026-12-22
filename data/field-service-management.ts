@@ -602,4 +602,33 @@ export const FIELD_SERVICE_TOOLS: FieldServiceTool[] = [
           "Spanish business preparing for Verifactu invoicing"
     ],
   },
+  {
+    slug: "callback-hvac",
+    name: "CallBack HVAC",
+    tagline: "Consent-based missed-call text follow-up and outcome tracking for HVAC contractors",
+    description: "CallBack HVAC is a narrow tool for one problem: service calls that go unanswered. After a missed call the caller can request a single follow-up text, and office staff work replies from a dashboard with a callback queue, two-way SMS and CSV exports. It runs alongside an existing phone setup rather than replacing it, and it is an early-stage product launched in 2026.",
+    category: "hvac-plumbing",
+    tags: ["hvac","missed call text back","sms follow-up","call tracking","contractors","lead recovery"],
+    url: "https://callbackhvac.com/",
+    pricing: "paid",
+    featured: false,
+    logo: "📞",
+    domain: "callbackhvac.com",
+    pros: [
+          "Purpose-built for HVAC missed-call recovery",
+          "Consent-based texting with two-way replies",
+          "Works alongside the existing phone system",
+          "Staff dashboard with outcome tracking and CSV export"
+    ],
+    cons: [
+          "Very new product with few independent reviews",
+          "Live messaging depends on sender approval and phone-provider setup",
+          "Not a full field service management suite"
+    ],
+    useCases: [
+          "Recovering after-hours and overflow service calls",
+          "Tracking what happened to every missed call",
+          "Giving office staff a callback queue without changing phone providers"
+    ],
+  },
 ];
