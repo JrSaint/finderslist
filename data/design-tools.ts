@@ -930,4 +930,33 @@ export const DESIGN_TOOLS: DesignTool[] = [
           "Exporting character art as SVG for design work"
     ],
   },
+  {
+    slug: "roblox-gui-maker",
+    name: "Roblox GUI Maker",
+    tagline: "Browser-based Roblox UI builder that exports editable Luau ScreenGui code",
+    description: "Roblox GUI Maker is a browser tool for designing Roblox interfaces such as shops, HUDs, menus and inventory panels. You start from a template or a prompt, preview the layout online, then copy Luau ScreenGui code into Roblox Studio. It is an independent project not affiliated with Roblox Corporation, and it suits developers who want a faster starting point than building every frame by hand in Studio.",
+    category: "ui-design",
+    tags: ["roblox","game ui","gui builder","luau","screengui","templates"],
+    url: "https://gameuimaker.com/",
+    pricing: "free",
+    featured: false,
+    logo: "🎮",
+    domain: "gameuimaker.com",
+    pros: [
+          "Exports editable Luau code for Roblox Studio",
+          "Ready-made templates for shops, HUDs and inventories",
+          "Live preview in the browser",
+          "No install required"
+    ],
+    cons: [
+          "Only useful for Roblox projects",
+          "Not affiliated with or supported by Roblox",
+          "Generated layouts still need tuning inside Studio"
+    ],
+    useCases: [
+          "Prototyping a Roblox shop or HUD quickly",
+          "Learning how ScreenGui hierarchies are structured",
+          "Generating starter UI code for a new game"
+    ],
+  },
 ];
