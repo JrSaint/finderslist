@@ -2587,4 +2587,33 @@ export const TOOLS: Tool[] = [
           "Integrating comic translation into an app through the API"
     ],
   },
+  {
+    slug: "fomrix",
+    name: "Fomrix",
+    tagline: "AI image- and text-to-3D generation with free browser 3D viewers and converters",
+    description: "Fomrix generates GLB 3D assets from a text prompt or a single reference image, aimed at props, character concepts, product visualization and starting meshes for printing. Alongside the paid generator it offers free browser utilities for viewing STL, GLB and OBJ files, converting GLB to STL and cleaning up meshes. Generation runs on credits after a short newcomer trial, and output usually needs inspection and cleanup before production use.",
+    category: "design",
+    tags: ["3d generation","image to 3d","text to 3d","glb","stl","3d printing"],
+    url: "https://fomrix.com/",
+    pricing: "paid",
+    featured: false,
+    logo: "🧊",
+    domain: "fomrix.com",
+    pros: [
+          "Generates 3D assets from text or one image",
+          "Free in-browser viewers and format converters",
+          "Low-poly mode and optional PBR materials",
+          "Exports GLB, STL and OBJ"
+    ],
+    cons: [
+          "Generation requires an account and credits",
+          "Welcome credits expire after seven days",
+          "Meshes often need cleanup before printing or production"
+    ],
+    useCases: [
+          "Prototyping props and character concepts quickly",
+          "Creating web-ready GLB assets for product visualization",
+          "Converting and inspecting 3D files in the browser"
+    ],
+  },
 ];
