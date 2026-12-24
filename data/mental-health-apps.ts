@@ -629,4 +629,33 @@ export const MENTAL_HEALTH_TOOLS: MentalHealthTool[] = [
           "A quick breathing exercise during a craving"
     ],
   },
+  {
+    slug: "pulsewave",
+    name: "PulseWave",
+    tagline: "A 30-second breathing reset between tasks, in your browser or on your phone",
+    description: "PulseWave is a guided breathing tool built around a 30-second reset: open the page, follow the circle through three slow cycles, and get back to work. The web version needs no signup or install. The iPhone and Android app adds longer guided sessions, ambient sounds, and a journal, with an optional Premium tier.",
+    category: "meditation-mindfulness",
+    tags: ["breathing exercises","stress relief","micro-break","mindfulness"],
+    url: "https://www.highroadsoftware.com/apps/pulsewave/reset/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🌊",
+    domain: "highroadsoftware.com",
+    pros: [
+          "Web reset works instantly with no signup or install",
+          "Takes only 30 seconds, so it fits between tasks",
+          "Mobile app adds longer sessions, sounds, and a journal",
+          "Available on both iPhone and Android"
+    ],
+    cons: [
+          "Web version is a single short exercise",
+          "Much smaller content library than major meditation apps",
+          "Longer sessions and extras sit behind Premium"
+    ],
+    useCases: [
+          "A quick reset between meetings or tasks",
+          "Calming down before a stressful call",
+          "Building a short daily breathing habit"
+    ],
+  },
 ];
