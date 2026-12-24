@@ -2645,4 +2645,33 @@ export const TOOLS: Tool[] = [
           "Adding face-geometry analysis to an app through the API"
     ],
   },
+  {
+    slug: "kdpbook-io",
+    name: "kdpbook.io",
+    tagline: "AI book studio that builds print-ready Amazon KDP files from a chat",
+    description: "kdpbook.io plans, writes, illustrates, and typesets a book from a chat prompt or an imported manuscript, then produces the exact files Amazon KDP asks for: interior PDF, full-wrap cover sized to the page count, Kindle EPUB, and a listing sheet. A page editor with live preview, AI rewrites, image redraws, and a continuous KDP preflight lets you fix issues before export. It is independent of Amazon, and its free spine, cover-size, and royalty calculators work without an account.",
+    category: "writing",
+    tags: ["amazon kdp","self-publishing","book generator","children's books","ebook"],
+    url: "https://kdpbook.io/",
+    pricing: "freemium",
+    featured: false,
+    logo: "📚",
+    domain: "kdpbook.io",
+    pros: [
+          "Outputs KDP-ready interior, cover, and EPUB files in one workflow",
+          "Consistent illustrated characters across pages",
+          "Built-in KDP preflight and 3D book preview",
+          "Free KDP calculators with no account needed"
+    ],
+    cons: [
+          "Clean, commercially licensed exports require a paid plan from $25/mo",
+          "Credit-based usage limits longer or heavily illustrated books",
+          "AI-generated books must be disclosed to Amazon and still need human editing"
+    ],
+    useCases: [
+          "Producing illustrated children's picture books for KDP",
+          "Creating coloring, activity, and low-content books",
+          "Formatting an existing manuscript into print and Kindle files"
+    ],
+  },
 ];
