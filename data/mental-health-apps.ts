@@ -600,4 +600,33 @@ export const MENTAL_HEALTH_TOOLS: MentalHealthTool[] = [
           "Caregivers monitoring a family member's health routine"
     ],
   },
+  {
+    slug: "i-am-drugfree",
+    name: "I Am DrugFree",
+    tagline: "Private sobriety tracking, reflection and breathing tools for iPhone",
+    description: "I Am DrugFree is an iPhone app that tracks sober time and milestones and pairs them with a private journal, craving and trigger logs, and guided breathing. Core features work without an account or public profile, which suits people who want to keep recovery private. An optional AI coach is available online, and the developer is clear that the app is a habit-support tool rather than medical care or a detox program.",
+    category: "substance-recovery",
+    tags: ["sobriety tracker","recovery","journaling","breathing exercises","iphone"],
+    url: "https://drugfree.app",
+    pricing: "freemium",
+    featured: false,
+    logo: "🌱",
+    domain: "drugfree.app",
+    pros: [
+          "Core tracking works with no account or public profile",
+          "Logs cravings and triggers alongside notes on what helped",
+          "Home screen widgets and milestones for daily motivation",
+          "Guided breathing built in for difficult moments"
+    ],
+    cons: [
+          "iPhone only",
+          "No peer community or professional support",
+          "Some features require in-app purchases"
+    ],
+    useCases: [
+          "Tracking sober days and milestones privately",
+          "Journaling cravings and triggers to spot patterns",
+          "A quick breathing exercise during a craving"
+    ],
+  },
 ];
