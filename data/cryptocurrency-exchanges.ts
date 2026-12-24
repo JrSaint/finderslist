@@ -314,4 +314,33 @@ export const CRYPTO_EXCHANGE_TOOLS: CryptoExchangeTool[] = [
     useCases: ["DeFi user connecting to Uniswap, Aave, and other Ethereum protocols","NFT collector interacting with OpenSea and other NFT marketplaces","Web3 developer testing dApps with a widely compatible wallet"],
     lastReviewed: "2026-12-20",
   },
+  {
+    slug: "finchtrade",
+    name: "FinchTrade",
+    tagline: "Swiss institutional OTC crypto-to-fiat execution and liquidity",
+    description: "FinchTrade is a Zug-based OTC desk that gives payment providers, exchanges, and other corporate clients crypto-to-fiat execution, stablecoin conversion, and settlement in major currencies. It works on a request-for-quote model through an interface or API, aggregating liquidity from exchanges and other OTC desks. The service is for institutional and professional clients only and is not available to retail traders.",
+    category: "trading-platforms",
+    tags: ["otc","institutional","liquidity provider","stablecoins","crypto-to-fiat"],
+    url: "https://finchtrade.com/",
+    pricing: "paid",
+    featured: false,
+    logo: "🏛️",
+    domain: "finchtrade.com",
+    pros: [
+          "Swiss-regulated provider operating under VQF supervision",
+          "Fiat settlement in EUR, USD, GBP, and CHF",
+          "API connectivity for automated quoting and execution",
+          "ISO/IEC 27001 and 27701 certified"
+    ],
+    cons: [
+          "Not available to retail clients",
+          "No public pricing — onboarding and quotes by request",
+          "Availability depends on client jurisdiction"
+    ],
+    useCases: [
+          "Payment providers converting stablecoin flows to fiat",
+          "Exchanges and brokers sourcing OTC liquidity",
+          "Corporate treasuries executing large crypto trades off-exchange"
+    ],
+  },
 ];
