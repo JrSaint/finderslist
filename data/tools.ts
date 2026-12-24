@@ -2703,4 +2703,33 @@ export const TOOLS: Tool[] = [
           "Testing new market segments with personalized cold email"
     ],
   },
+  {
+    slug: "neverapply",
+    name: "NeverApply",
+    tagline: "AI job-search agent that tailors your resume and applies for you",
+    description: "NeverApply is an AI agent for job seekers that matches you to open roles, rewrites your resume for each posting, and submits applications across ATS portals and company career sites on your behalf. Searching is free, and paid plans unlock automated applying at volume. It is aimed at people running a high-volume search who want the repetitive form-filling handled for them.",
+    category: "productivity",
+    tags: ["job search","auto apply","resume tailoring","ai agent","career"],
+    url: "https://neverapply.co",
+    pricing: "freemium",
+    featured: false,
+    logo: "💼",
+    domain: "neverapply.co",
+    pros: [
+          "Applies across ATS portals and custom career sites automatically",
+          "Tailors the resume to each individual posting",
+          "Job matching and search are free to use",
+          "Weekly and monthly plans suit short job searches"
+    ],
+    cons: [
+          "Auto-applied applications get less personal review than hand-written ones",
+          "Automated applying at volume requires a paid plan",
+          "Some employers discourage or filter mass-applied submissions"
+    ],
+    useCases: [
+          "Running a high-volume job search alongside a full-time job",
+          "Generating a tailored resume for each role",
+          "Covering many company career sites without filling in each form"
+    ],
+  },
 ];
