@@ -2616,4 +2616,33 @@ export const TOOLS: Tool[] = [
           "Converting and inspecting 3D files in the browser"
     ],
   },
+  {
+    slug: "ilook-ai-face-analysis",
+    name: "iLook AI Face Analysis",
+    tagline: "Free AI face analysis for face shape, symmetry, and proportions",
+    description: "iLook analyzes a photo you provide and returns a plain-language report on visible facial geometry: face shape, symmetry signals, proportions, and Golden Ratio context. It is positioned as a non-medical presentation tool and says it does not identify people or build biometric profiles. Developers can also reach the same analysis through REST, OpenAPI, MCP, and A2A endpoints.",
+    category: "image",
+    tags: ["face analysis","face shape","symmetry","golden ratio","mcp"],
+    url: "https://www.ilook.fit/",
+    pricing: "free",
+    featured: false,
+    logo: "🪞",
+    domain: "ilook.fit",
+    pros: [
+          "Free face-shape assessment in the browser",
+          "Clear, structured report rather than a bare score",
+          "States it does not identify people or create biometric profiles",
+          "REST, OpenAPI, MCP, and A2A access for developers"
+    ],
+    cons: [
+          "Requires uploading a face photo",
+          "Scores and Golden Ratio comparisons are subjective, not scientific",
+          "Results depend heavily on photo angle and lighting"
+    ],
+    useCases: [
+          "Finding your face shape for hairstyle or eyewear choices",
+          "Exploring facial symmetry and proportions out of curiosity",
+          "Adding face-geometry analysis to an app through the API"
+    ],
+  },
 ];
