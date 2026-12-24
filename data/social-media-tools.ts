@@ -645,4 +645,33 @@ export const SOCIAL_MEDIA_TOOLS: SocialMediaTool[] = [
           "Spotting rising tracks for music marketing research"
     ],
   },
+  {
+    slug: "posteahora",
+    name: "PosteAhora",
+    tagline: "One composer and calendar for 14+ social networks, with AI agent scheduling",
+    description: "PosteAhora is a social media scheduler with a single composer and calendar covering Instagram, TikTok, YouTube, X, LinkedIn, Threads, Bluesky, and more, publishing through official platform APIs. Its distinguishing feature is agent support: connect Claude, ChatGPT, or another MCP-compatible assistant and ask it to draft, upload, and schedule a week of posts from chat. Developers also get a REST API, CLI, and n8n, Make, and Zapier integrations.",
+    category: "scheduling-publishing",
+    tags: ["social scheduling","mcp","ai agents","content calendar","multi-platform"],
+    url: "https://posteahora.com",
+    pricing: "paid",
+    featured: false,
+    logo: "🗓️",
+    domain: "posteahora.com",
+    pros: [
+          "Covers 14+ networks including Bluesky, Mastodon, and Threads",
+          "MCP server lets AI assistants draft and schedule posts from chat",
+          "Publishes through official platform APIs rather than browser automation",
+          "Flat per-plan pricing by channel count instead of per-user fees"
+    ],
+    cons: [
+          "No free plan — only a 7-day trial",
+          "Analytics are lighter than established suites",
+          "Newer product with a smaller user base"
+    ],
+    useCases: [
+          "Scheduling a week of cross-platform posts from an AI assistant",
+          "Agencies managing many client channels on a flat plan",
+          "Automating publishing through the API, n8n, or Zapier"
+    ],
+  },
 ];
