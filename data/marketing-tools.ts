@@ -1307,4 +1307,33 @@ export const MARKETING_TOOLS: MarketingTool[] = [
           "Embedding lead forms that feed a CRM or email tool"
     ],
   },
+  {
+    slug: "ads-lighthouse",
+    name: "Ads Lighthouse",
+    tagline: "Monitor paid ads appearing on your brand searches across Google and Bing",
+    description: "Ads Lighthouse runs scheduled checks on your brand keywords in Google and Bing and saves every paid ad it sees, with the query, location, device, advertiser, ad copy, and destination. PPC and brand teams use it to spot competitors and affiliates bidding on their name, review advertiser history, and get alerts when someone new shows up. A hosted MCP server also exposes saved observations to compatible AI assistants.",
+    category: "advertising",
+    tags: ["brand bidding","ppc monitoring","google ads","bing ads","affiliate compliance"],
+    url: "https://adslighthouse.com/",
+    pricing: "paid",
+    featured: false,
+    logo: "🔦",
+    domain: "adslighthouse.com",
+    pros: [
+          "Captures full ad copy, advertiser, and landing URL for each observed brand-search ad",
+          "Checks can be scheduled by keyword, location, and device",
+          "Alerts for new or returning advertisers and affiliate markers",
+          "Hosted MCP server lets AI assistants query saved ad observations"
+    ],
+    cons: [
+          "No free plan — only a seven-day trial",
+          "Covers Google and Bing text ads only",
+          "Newer product with limited independent reviews"
+    ],
+    useCases: [
+          "Detecting competitors bidding on your brand keywords",
+          "Auditing affiliates for trademark-bidding violations",
+          "Building evidence for trademark complaints to ad platforms"
+    ],
+  },
 ];
