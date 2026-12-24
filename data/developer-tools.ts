@@ -1118,4 +1118,33 @@ export const DEVELOPER_TOOLS: DeveloperTool[] = [
           "Feeding odds data to AI assistants through MCP"
     ],
   },
+  {
+    slug: "reqode",
+    name: "Reqode",
+    tagline: "Requirements management that gives AI coding agents full feature context",
+    description: "Reqode is a requirements management platform for teams that build software with AI coding agents. It keeps a connected, branch-aware model of requirements, data, UI and API specs, architecture rules, code, and tests, so an agent can be handed the context for a whole feature rather than a single prompt. MCP servers feed that context to coding and QA agents, and teams review changes, findings, and test evidence before release.",
+    category: "issue-tracking",
+    tags: ["requirements management","ai coding agents","specifications","mcp","test design"],
+    url: "https://reqode.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🧩",
+    domain: "reqode.com",
+    pros: [
+          "Links requirements, specs, architecture rules, code, and tests in one model",
+          "Branch-aware, so specs evolve alongside the codebase",
+          "MCP servers supply scoped context to coding and QA agents",
+          "Available in the cloud or self-hosted"
+    ],
+    cons: [
+          "Requires discipline to keep specifications current",
+          "Heavier process than a simple ticket tracker",
+          "New product with limited independent reviews"
+    ],
+    useCases: [
+          "Giving a coding agent the full context for a multi-file feature",
+          "Reviewing AI-written code against specs and architecture rules",
+          "Maintaining traceability from requirement to test evidence"
+    ],
+  },
 ];
