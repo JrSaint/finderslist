@@ -1176,4 +1176,33 @@ export const DEVELOPER_TOOLS: DeveloperTool[] = [
           "Publishing and monetizing an API"
     ],
   },
+  {
+    slug: "noveum",
+    name: "Noveum",
+    tagline: "Trace, test, and improve AI agents with real interaction data",
+    description: "Noveum is an observability and evaluation platform for AI agents. Python and TypeScript SDKs capture traces from chat, voice, and workflow agents, and those real interactions can be turned into evaluation datasets for comparing quality, latency, and cost before a change ships. A hosted MCP server lets compatible AI assistants query traces and evaluations directly.",
+    category: "monitoring",
+    tags: ["llm observability","agent tracing","evals","ai testing","mcp"],
+    url: "https://noveum.ai",
+    pricing: "freemium",
+    featured: false,
+    logo: "🔭",
+    domain: "noveum.ai",
+    pros: [
+          "Tracing SDKs for both Python and TypeScript",
+          "Turns production interactions into evaluation datasets",
+          "Compares models on quality, latency, and cost",
+          "Free tier to get started"
+    ],
+    cons: [
+          "SOC 2 Type II is still in progress",
+          "Paid plan pricing is largely sales-led",
+          "Younger product than established LLM observability tools"
+    ],
+    useCases: [
+          "Debugging a misbehaving AI agent from its traces",
+          "Regression-testing prompt or model changes before release",
+          "Tracking cost and latency across model providers"
+    ],
+  },
 ];
