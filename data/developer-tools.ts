@@ -1147,4 +1147,33 @@ export const DEVELOPER_TOOLS: DeveloperTool[] = [
           "Maintaining traceability from requirement to test evidence"
     ],
   },
+  {
+    slug: "api-market",
+    name: "API.market",
+    tagline: "API marketplace and hosted MCP gateway for AI agents",
+    description: "API.market is a marketplace where developers subscribe to third-party APIs and AI models under one account and one bill. Its hosted MCP gateway lets AI agents search the catalog, discover operations, call APIs, and check usage over a single connection. Pricing is set per API, and most listings include a block of free calls before pay-as-you-go charges begin.",
+    category: "api-tools",
+    tags: ["api marketplace","mcp gateway","ai agents","api monetization"],
+    url: "https://api.market",
+    pricing: "freemium",
+    featured: false,
+    logo: "🛒",
+    domain: "api.market",
+    pros: [
+          "One account and one bill across many third-party APIs",
+          "Hosted MCP gateway lets agents find and call APIs directly",
+          "Most APIs include free units to test before paying",
+          "Sellers can list and monetize their own APIs"
+    ],
+    cons: [
+          "Quality and reliability vary by API provider",
+          "Usage charges differ per API and can be hard to predict",
+          "Smaller catalog than long-established marketplaces"
+    ],
+    useCases: [
+          "Giving an AI agent access to many APIs through one MCP connection",
+          "Trying image, video, and data APIs without separate signups",
+          "Publishing and monetizing an API"
+    ],
+  },
 ];
