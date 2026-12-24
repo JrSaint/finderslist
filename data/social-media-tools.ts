@@ -616,4 +616,33 @@ export const SOCIAL_MEDIA_TOOLS: SocialMediaTool[] = [
           "Quick meme and reaction GIFs with custom captions"
     ],
   },
+  {
+    slug: "trending-tiktok-songs",
+    name: "Trending TikTok Songs",
+    tagline: "Free TikTok song charts by country",
+    description: "Trending TikTok Songs publishes ranked charts of the most-used sounds on TikTok across nine countries, with usage counts, chart movement, and links to the original sounds. It is a quick, no-signup way for creators and social media managers to see which tracks are gaining traction before choosing audio for a post. The site is independent and not affiliated with TikTok.",
+    category: "social-listening",
+    tags: ["tiktok","trending sounds","music charts","trend research"],
+    url: "https://trendingtiktoksongs.com/",
+    pricing: "free",
+    featured: false,
+    logo: "🎵",
+    domain: "trendingtiktoksongs.com",
+    pros: [
+          "Completely free with no account required",
+          "Country-level charts with usage counts and chart movement",
+          "Direct links to the original TikTok sounds",
+          "Searchable by song and artist"
+    ],
+    cons: [
+          "Covers only nine countries",
+          "No export, alerts, or historical analytics",
+          "Independent site, so data is not official TikTok reporting"
+    ],
+    useCases: [
+          "Picking trending audio for TikTok and Reels posts",
+          "Comparing viral songs across different markets",
+          "Spotting rising tracks for music marketing research"
+    ],
+  },
 ];
