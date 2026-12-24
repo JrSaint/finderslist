@@ -587,4 +587,33 @@ export const SOCIAL_MEDIA_TOOLS: SocialMediaTool[] = [
           "Building client reports on TikTok performance"
     ],
   },
+  {
+    slug: "typing-words-gif",
+    name: "Typing Words GIF",
+    tagline: "Create animated typing-text GIFs online for free",
+    description: "Typing Words GIF is a browser-based maker for typing and scrolling text animations that export as GIFs. You set the words, speed, cursor, fonts, and colors, and the file renders locally with no watermark and no account. It also bundles a few related utilities, including meme text, GIF editing and compression, and MP4-to-GIF conversion.",
+    category: "content-creation",
+    tags: ["gif maker","text animation","typing effect","meme text"],
+    url: "https://typingwordsgif.com/",
+    pricing: "free",
+    featured: false,
+    logo: "⌨️",
+    domain: "typingwordsgif.com",
+    pros: [
+          "Free with no account and no watermark",
+          "Adjustable speed, cursor, fonts, colors, and transparent backgrounds",
+          "Exports locally in the browser",
+          "Includes GIF editing, compression, and MP4-to-GIF tools"
+    ],
+    cons: [
+          "GIF output only — no video or Lottie export",
+          "Limited to text-based animations",
+          "Small independent tool with little documentation"
+    ],
+    useCases: [
+          "Animated text for social posts and stories",
+          "Typing-effect headers for READMEs and landing pages",
+          "Quick meme and reaction GIFs with custom captions"
+    ],
+  },
 ];
