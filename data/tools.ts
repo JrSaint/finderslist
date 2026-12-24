@@ -2674,4 +2674,33 @@ export const TOOLS: Tool[] = [
           "Formatting an existing manuscript into print and Kindle files"
     ],
   },
+  {
+    slug: "deeplead",
+    name: "Deeplead",
+    tagline: "AI lead generation and cold email software for personalized outreach",
+    description: "Deeplead reads your website to work out who you sell to, then researches matching prospects, finds verified work emails, and drafts an individual cold email for each one. Campaigns send from pre-warmed inboxes and follow up automatically until a prospect replies. It is aimed at founders and small sales teams who want outbound running without assembling a separate data, writing, and sending stack.",
+    category: "marketing",
+    tags: ["cold email","lead generation","sales outreach","ai sdr","prospecting"],
+    url: "https://deeplead.io",
+    pricing: "paid",
+    featured: false,
+    logo: "🎯",
+    domain: "deeplead.io",
+    pros: [
+          "Combines prospect research, email finding, writing, and sending in one tool",
+          "Emails are written per prospect rather than from a merge-tag template",
+          "Pre-warmed inboxes included",
+          "Follow-ups stop automatically when a prospect replies"
+    ],
+    cons: [
+          "No free plan — only a short trial before the $37/mo plan",
+          "Monthly credits cap volume at roughly 1,000 emails",
+          "Young product with few independent reviews"
+    ],
+    useCases: [
+          "Solo founders launching their first outbound campaign",
+          "Small agencies prospecting for new clients",
+          "Testing new market segments with personalized cold email"
+    ],
+  },
 ];
