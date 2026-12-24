@@ -1089,4 +1089,33 @@ export const DEVELOPER_TOOLS: DeveloperTool[] = [
           "Self-hosting tools like n8n or WordPress with one-click templates"
     ],
   },
+  {
+    slug: "parlayapi",
+    name: "ParlayAPI",
+    tagline: "Sports odds API with Python and MCP clients",
+    description: "ParlayAPI is a credit-based data API that delivers live sports odds, player props, and historical odds from dozens of sportsbooks and prediction markets. Developers can pull data over REST, a Python client, or an MCP server for AI assistants, and the free tier includes 1,000 credits a month with no credit card. It is a data service only — it does not place bets, and access does not include public redistribution rights.",
+    category: "api-tools",
+    tags: ["sports odds","data api","mcp","python sdk","player props"],
+    url: "https://parlay-api.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "🎲",
+    domain: "parlay-api.com",
+    pros: [
+          "Recurring free tier of 1,000 credits per month with no card",
+          "REST API, Python client, and MCP server available",
+          "Covers live odds, player props, and historical odds",
+          "Low-cost paid plans starting around $5 per month"
+    ],
+    cons: [
+          "Coverage varies by sport, sportsbook, and market",
+          "No public redistribution or display rights included",
+          "Newer provider with little independent accuracy benchmarking"
+    ],
+    useCases: [
+          "Building private odds-comparison and research dashboards",
+          "Backtesting models against historical odds",
+          "Feeding odds data to AI assistants through MCP"
+    ],
+  },
 ];
