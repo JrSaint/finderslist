@@ -558,4 +558,33 @@ export const SOCIAL_MEDIA_TOOLS: SocialMediaTool[] = [
           "Freelancers sharing a digital business card"
     ],
   },
+  {
+    slug: "opstt",
+    name: "Opstt",
+    tagline: "TikTok viewer and analytics for any public account or video",
+    description: "Opstt looks up public TikTok accounts and videos and returns follower stats, engagement rates, and AI-generated summaries of what the numbers mean. Marketers, creators, and agencies can track accounts over time, export data, and build shareable reports. Lookups run on credits: new accounts get a free allowance, with paid plans for heavier use.",
+    category: "analytics-reporting",
+    tags: ["tiktok analytics","engagement rate","influencer vetting","competitor tracking"],
+    url: "https://opstt.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "📈",
+    domain: "opstt.com",
+    pros: [
+          "Works on any public TikTok account without connecting your own",
+          "Engagement-rate calculations and AI-written reads of the data",
+          "Account tracking over time with shareable reports",
+          "Data export for agencies and marketers"
+    ],
+    cons: [
+          "Lookups consume credits, so free use is limited",
+          "TikTok only — no other networks",
+          "Public data only; no private or owned-account insights"
+    ],
+    useCases: [
+          "Vetting influencers before a brand deal",
+          "Benchmarking competitor TikTok accounts",
+          "Building client reports on TikTok performance"
+    ],
+  },
 ];
