@@ -121,4 +121,33 @@ export const INVOICING_TOOLS: InvoicingTool[] = [
           "Exporter drafting a pro forma document"
     ],
   },
+  {
+    slug: "invoicesnap",
+    name: "InvoiceSnap",
+    tagline: "Simple, low-cost invoicing for freelancers and small agencies",
+    description: "InvoiceSnap is a deliberately focused invoicing app for freelancers, consultants, and small agencies who want to send a professional invoice quickly without adopting a full accounting or CRM suite. The Pro plan covers unlimited branded invoices, while Business adds emailing clients, a client log, projects and time tracking, and exports. The free tier is a single watermarked invoice, so it works as a preview rather than an ongoing plan.",
+    category: "invoicing-software",
+    tags: ["invoicing","freelancers","small business","time tracking","canada"],
+    url: "https://invoicesnap.ca",
+    pricing: "freemium",
+    featured: false,
+    logo: "🧾",
+    domain: "invoicesnap.ca",
+    pros: [
+          "Very low pricing at $4.99/mo for unlimited branded invoices",
+          "Focused, uncluttered workflow for creating invoices fast",
+          "Business plan adds projects, time tracking, and exports",
+          "No credit card needed to start"
+    ],
+    cons: [
+          "Free tier is limited to one watermarked invoice",
+          "No built-in online payment collection",
+          "No accounting, contracts, or CRM features"
+    ],
+    useCases: [
+          "Freelancers sending a handful of invoices each month",
+          "Consultants billing tracked project time",
+          "Small agencies wanting branded invoices without an accounting suite"
+    ],
+  },
 ];
