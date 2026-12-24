@@ -279,4 +279,33 @@ export const ACCOUNTING_TOOLS: AccountingTool[] = [
           "Handing an accountant clean Schedule C totals"
     ],
   },
+  {
+    slug: "fiscus-ai",
+    name: "FISCUS AI",
+    tagline: "AI-supported accounting and finance workspace for Turkish SMEs",
+    description: "FISCUS AI is a Turkish-language finance platform that brings bookkeeping, invoices, receivables, expenses, stock, bank reconciliation, and reporting into one workspace for small businesses and their accountants. AI helps classify and match transactions, but its suggestions stay separate from approved records, with human review and audit trails on critical actions. It supports Turkish e-invoice and e-archive workflows, with live submission depending on plan and provider availability.",
+    category: "small-business",
+    tags: ["turkey","e-invoice","bookkeeping","bank reconciliation","ai accounting"],
+    url: "https://fiscusai.org/",
+    pricing: "paid",
+    featured: false,
+    logo: "🧮",
+    domain: "fiscusai.org",
+    pros: [
+          "Built around Turkish e-invoice and e-archive requirements",
+          "AI suggestions are kept separate from approved accounting records",
+          "Covers invoicing, expenses, stock, and reconciliation in one place",
+          "14-day free trial"
+    ],
+    cons: [
+          "Turkish-language product aimed only at the Turkish market",
+          "Live e-invoice sending and bank connections depend on plan and provider approval",
+          "Pricing is not shown up front"
+    ],
+    useCases: [
+          "Turkish SMEs consolidating bookkeeping and e-invoicing",
+          "Accountants managing several small-business clients",
+          "Speeding up bank reconciliation with AI matching"
+    ],
+  },
 ];
