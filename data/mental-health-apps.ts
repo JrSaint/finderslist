@@ -571,4 +571,33 @@ export const MENTAL_HEALTH_TOOLS: MentalHealthTool[] = [
           "Couple using duo mode to share how each day felt"
     ],
   },
+  {
+    slug: "careclinic",
+    name: "CareClinic",
+    tagline: "Health journal for symptoms, medications, mood, and sleep",
+    description: "CareClinic is a health tracking app for logging symptoms, medications, mood, sleep, and vitals in one place so patterns become visible over time. Reminders keep medication routines on track, and reports can be shared with a clinician to make appointments more productive. It suits people managing chronic conditions or mental health alongside physical health, as well as caregivers tracking on someone else's behalf.",
+    category: "mood-tracking",
+    tags: ["symptom tracker","medication reminders","mood journal","chronic illness","caregivers"],
+    url: "https://careclinic.io",
+    pricing: "freemium",
+    featured: false,
+    logo: "🩺",
+    domain: "careclinic.io",
+    pros: [
+          "Tracks mood alongside symptoms, medications, sleep, and vitals",
+          "Medication reminders and adherence logging",
+          "Shareable reports for healthcare appointments",
+          "Free tier available on iOS, Android, and web"
+    ],
+    cons: [
+          "Deeper analytics and correlations sit behind a paid plan",
+          "Broad feature set can feel overwhelming for simple mood logging",
+          "Not a substitute for therapy or clinical care"
+    ],
+    useCases: [
+          "Tracking mood and medication side effects together",
+          "Preparing symptom histories for doctor or therapist visits",
+          "Caregivers monitoring a family member's health routine"
+    ],
+  },
 ];
