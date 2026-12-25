@@ -1014,4 +1014,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Quick PDF and image fixes without installing software"
     ],
   },
+  {
+    slug: "credtally",
+    name: "CredTally",
+    tagline: "License renewals, CE records and credential documents in one workspace",
+    description: "CredTally is a browser-based record organizer for licensed professionals. You enter license dates and continuing-education requirements, log completed courses, store supporting documents and get reminders before credentials expire. The free plan is limited to one license; Pro at $9 a month adds unlimited licenses and CE entries, earlier reminders and PDF exports. It does not provide CE courses, verify official credential status or file renewals for you.",
+    category: "note-taking",
+    tags: ["license tracking","continuing education","credentials","reminders","document vault","compliance"],
+    url: "https://www.credtally.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "🪪",
+    domain: "credtally.com",
+    pros: [
+          "Licenses, CE hours and supporting documents in one place",
+          "Reminders ahead of renewal deadlines",
+          "PDF exports for audits on the Pro plan",
+          "Free plan and demo to evaluate before paying"
+    ],
+    cons: [
+          "All data is user-entered — no sync with licensing boards",
+          "Free plan covers only a single license",
+          "Does not verify credential status or file renewals"
+    ],
+    useCases: [
+          "Nurse tracking CE hours across a multi-state license",
+          "Engineer or accountant keeping audit-ready proof of completed courses",
+          "Small practice getting an overview of when team members' licenses expire"
+    ],
+  },
 ];
