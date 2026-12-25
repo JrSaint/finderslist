@@ -308,4 +308,33 @@ export const ACCOUNTING_TOOLS: AccountingTool[] = [
           "Speeding up bank reconciliation with AI matching"
     ],
   },
+  {
+    slug: "qfxtoqbo",
+    name: "QFXtoQBO",
+    tagline: "Convert QFX, OFX and CSV bank files to QuickBooks QBO privately in your browser",
+    description: "QFXtoQBO converts QFX, OFX and CSV bank transaction files into QuickBooks Web Connect (.qbo) files, processing everything locally in the browser so financial data is not uploaded. You can preview transactions and map CSV columns before exporting. Guests get 5 exports a month, a free account raises that to 20, and an optional $9 30-day Pro pass is available; it is an independent tool not affiliated with Intuit.",
+    category: "bookkeeping",
+    tags: ["qbo converter","quickbooks","bank import","qfx","ofx","csv"],
+    url: "https://qfxtoqbo.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🔁",
+    domain: "qfxtoqbo.com",
+    pros: [
+          "Conversion runs locally in the browser — file contents are not uploaded",
+          "Transaction preview and CSV column mapping before export",
+          "Usable without an account for up to 5 exports a month",
+          "Low-cost short-term Pro pass instead of a subscription"
+    ],
+    cons: [
+          "Limited to single-account, posted USD transactions",
+          "QuickBooks import compatibility depends on edition and institution identifiers",
+          "Single-purpose utility with no bookkeeping features of its own"
+    ],
+    useCases: [
+          "Bookkeeper importing statements from a bank that QuickBooks does not connect to",
+          "Small business owner converting a CSV export into a QBO file for catch-up bookkeeping",
+          "Accountant handling client bank files without uploading them to a third-party server"
+    ],
+  },
 ];
