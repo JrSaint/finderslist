@@ -557,4 +557,33 @@ export const SUPPLY_CHAIN_TOOLS: SupplyChainTool[] = [
           "Trader looking up a country's official deforestation risk classification"
     ],
   },
+  {
+    slug: "cargoformula",
+    name: "CargoFormula",
+    tagline: "Free calculators for CBM, freight weight, pallets and container loading",
+    description: "CargoFormula is a free collection of web calculators for shippers, freight forwarders and warehouse teams. It covers shipment volume (CBM), volumetric and chargeable weight, pallet capacity and container loading, including a 3D load planner, with the inputs and assumptions spelled out. There is no signup, which makes it a quick sanity-check tool rather than a full transport management system.",
+    category: "logistics",
+    tags: ["cbm calculator","freight","container loading","pallets","chargeable weight","free"],
+    url: "https://cargoformula.com/",
+    pricing: "free",
+    featured: false,
+    logo: "📦",
+    domain: "cargoformula.com",
+    pros: [
+          "Completely free with no account required",
+          "Covers CBM, chargeable weight, pallet and container calculations in one place",
+          "Inputs and assumptions are stated clearly for each calculator",
+          "3D load planner helps visualize container fill"
+    ],
+    cons: [
+          "Standalone calculators — no shipment tracking, booking or carrier integration",
+          "Results are estimates and should be confirmed with the carrier or forwarder",
+          "No saved projects or team features"
+    ],
+    useCases: [
+          "Freight forwarder checking chargeable weight before quoting a shipment",
+          "Importer estimating how many cartons fit in a 20ft or 40ft container",
+          "Warehouse team planning pallet counts for an outbound load"
+    ],
+  },
 ];
