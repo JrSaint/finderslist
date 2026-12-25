@@ -530,4 +530,33 @@ export const VACATION_RENTAL_TOOLS: VacationRentalTool[] = [
       "Mobile-first booker who prefers managing travel entirely through an app",
     ],
   },
+  {
+    slug: "frictionless-guest-app",
+    name: "Frictionless Guest App",
+    tagline: "Digital concierge app for B&Bs, inns and lodging providers",
+    description: "Frictionless Guest App is a digital concierge for B&Bs, inns and independent lodging providers rather than a booking marketplace. Hosts publish property details, check-in and check-out information, Wi-Fi, parking, house rules and local recommendations in one browser-based guide that guests open on their phones without installing an app. Hosts can update content at any time, which cuts down on repetitive guest questions; plans start from about $19 a month.",
+    category: "home-sharing",
+    tags: ["digital guidebook","guest experience","b&b","inns","host tools","concierge"],
+    url: "https://frictionlessguest.com/",
+    pricing: "paid",
+    featured: false,
+    logo: "🛎️",
+    domain: "frictionlessguest.com",
+    pros: [
+          "Guests access everything in the browser with no app download",
+          "Property info and local recommendations in one place",
+          "Hosts can update content whenever details change",
+          "Month-to-month pricing with no contract"
+    ],
+    cons: [
+          "Not a booking or channel-management platform",
+          "No free plan — getting started requires a demo",
+          "Aimed at small independent properties rather than large hotels"
+    ],
+    useCases: [
+          "B&B owner replacing a printed welcome binder with a digital guide",
+          "Inn reducing front-desk questions about Wi-Fi, parking and check-out",
+          "Vacation rental host sharing curated local restaurant and activity picks"
+    ],
+  },
 ];
