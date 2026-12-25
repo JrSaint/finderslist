@@ -359,4 +359,33 @@ export const AI_VIDEO_TOOLS: AIVideoTool[] = [
           "Testing video marketing on a single listing before buying a pack"
     ],
   },
+  {
+    slug: "aiforasmr",
+    name: "AIforASMR",
+    tagline: "Create calming AI ASMR videos online",
+    description: "AIforASMR is an AI video generator built around calm, loopable ASMR content. You describe a scene or upload a reference image and it renders a soothing clip with a matching sound preset, with templates for common ASMR formats. It runs in the browser on a credit-based model, so no camera, microphone or editing skills are needed.",
+    category: "text-to-video",
+    tags: ["asmr","ai video","text to video","image to video","relaxation content","creators"],
+    url: "https://aiforasmr.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🎧",
+    domain: "aiforasmr.com",
+    pros: [
+          "Purpose-built templates and sound presets for ASMR",
+          "Works from a text prompt or a reference image",
+          "No recording equipment or editing needed",
+          "Browser-based with nothing to install"
+    ],
+    cons: [
+          "Narrow focus on ASMR-style clips",
+          "Credit-based pricing makes heavy use add up",
+          "AI audio lacks the nuance of real recorded ASMR"
+    ],
+    useCases: [
+          "Creator producing loopable ASMR clips for YouTube Shorts or TikTok",
+          "Wellness brand making calming background visuals",
+          "Testing ASMR concepts before investing in recording gear"
+    ],
+  },
 ];
