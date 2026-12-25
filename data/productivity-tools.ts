@@ -1043,4 +1043,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Small practice getting an overview of when team members' licenses expire"
     ],
   },
+  {
+    slug: "swifly",
+    name: "Swifly",
+    tagline: "AI dictation and voice typing for macOS, Windows and iPhone",
+    description: "Swifly is an AI dictation app that turns speech into text for emails, messages, documents and AI prompts across macOS, Windows and iPhone. Magic Polish and Rewrite tidy up wording, translation prepares text for another language, and a personal dictionary and reusable snippets handle names, jargon and repeated phrases. There is a free Basic plan alongside paid plans; dictation is processed in the cloud and needs an internet connection.",
+    category: "ai-productivity",
+    tags: ["dictation","voice typing","speech to text","ai writing","macos","windows","iphone"],
+    url: "https://www.swifly.me/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🎙️",
+    domain: "swifly.me",
+    pros: [
+          "Works across macOS, Windows and iPhone",
+          "Polish and rewrite features clean up spoken drafts",
+          "Personal dictionary for names and specialist terms",
+          "Free Basic plan to get started"
+    ],
+    cons: [
+          "Cloud processing means it needs an internet connection",
+          "Feature availability varies by platform",
+          "Paid plan pricing is not shown on the homepage"
+    ],
+    useCases: [
+          "Writing emails and chat replies by voice instead of typing",
+          "Dictating long prompts for AI assistants",
+          "Drafting text in one language and translating it for a colleague"
+    ],
+  },
 ];
