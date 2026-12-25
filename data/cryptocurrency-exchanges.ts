@@ -343,4 +343,33 @@ export const CRYPTO_EXCHANGE_TOOLS: CryptoExchangeTool[] = [
           "Corporate treasuries executing large crypto trades off-exchange"
     ],
   },
+  {
+    slug: "dexgc",
+    name: "DexGC",
+    tagline: "Compare perpetual funding rates and estimate holding costs and liquidation prices",
+    description: "DexGC is a free dashboard for crypto derivatives traders that compares perpetual-futures funding rates across multiple exchanges and shows realised funding history. Built-in calculators estimate the cost of holding a position and its liquidation price. It is an informational research tool, not an exchange, and does not execute trades or give investment advice.",
+    category: "trading-platforms",
+    tags: ["funding rates","perpetual futures","crypto derivatives","liquidation calculator","comparison","free"],
+    url: "https://dexgc.com/en/",
+    pricing: "free",
+    featured: false,
+    logo: "📉",
+    domain: "dexgc.com",
+    pros: [
+          "Side-by-side funding rates across several exchanges",
+          "Realised funding history, not just the current rate",
+          "Holding-cost and liquidation-price calculators included",
+          "Free to use"
+    ],
+    cons: [
+          "Research tool only — no trading or account connection",
+          "Covers a limited set of exchanges",
+          "Perpetual futures are high-risk and unavailable to retail users in some jurisdictions"
+    ],
+    useCases: [
+          "Trader choosing the cheapest venue to hold a perpetual position",
+          "Estimating funding cost of a multi-week hedge before opening it",
+          "Checking a liquidation price at a given leverage before placing an order"
+    ],
+  },
 ];
