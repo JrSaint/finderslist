@@ -522,4 +522,33 @@ export const APPOINTMENT_SCHEDULING_TOOLS: AppointmentSchedulingTool[] = [
           "Practices that want after-hours booking without extra staff"
     ],
   },
+  {
+    slug: "nolizi-calendar",
+    name: "Nolizi Calendar",
+    tagline: "Free appointment scheduling with booking links and an owner-authenticated API",
+    description: "Nolizi Calendar is a hosted scheduling service for individuals and teams that is currently free while in beta. Hosts set their availability and share a booking page, and guests pick a time without creating an account. Its distinguishing feature is an owner-authenticated REST API and hosted MCP endpoint that let your own AI agents check availability and create or cancel bookings; note that Google sign-in may still show an unverified-app warning while verification is pending.",
+    category: "general-purpose",
+    tags: ["scheduling","booking links","api","mcp","ai agents","free","beta"],
+    url: "https://calendar.nolizi.com/",
+    pricing: "free",
+    featured: false,
+    logo: "📆",
+    domain: "calendar.nolizi.com",
+    pros: [
+          "Free during beta with no per-seat charge",
+          "Guests book without creating an account",
+          "REST API and MCP endpoint for agent-driven booking",
+          "Connects to Google and Microsoft calendars"
+    ],
+    cons: [
+          "Beta product — features and pricing may change",
+          "Google connection may show an unverified-app warning for now",
+          "Advanced event configurations are not available through the API"
+    ],
+    useCases: [
+          "Consultant sharing a simple booking link with clients",
+          "Developer letting an AI assistant schedule meetings on their behalf",
+          "Small team wanting a free Calendly-style booking page"
+    ],
+  },
 ];
