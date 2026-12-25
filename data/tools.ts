@@ -2848,4 +2848,33 @@ export const TOOLS: Tool[] = [
           "Comparing how one idea looks in different styles or placements"
     ],
   },
+  {
+    slug: "cherryshot",
+    name: "CherryShot",
+    tagline: "Turn one phone photo of a product into campaign-style photos and video ads",
+    description: "CherryShot is an AI product-photography studio for e-commerce brands. Upload a single phone photo of a product, pick an aesthetic, and it stages model, pose, lighting and scene to return a cohesive set of campaign images, plus short video ads from the same upload. It also offers an API, an MCP server, white-label options for agencies and a Shopify integration, with paid plans starting around $10 a month after a handful of free shots.",
+    category: "image",
+    tags: ["product photography","ai images","ecommerce","video ads","shopify","api"],
+    url: "https://cherryshot.ai",
+    pricing: "freemium",
+    featured: false,
+    logo: "🍒",
+    domain: "cherryshot.ai",
+    pros: [
+          "Generates a matched set of lifestyle images from one phone photo",
+          "Video ads produced from the same product upload",
+          "API, MCP server and Shopify integration for automated workflows",
+          "Free starter shots with no card required"
+    ],
+    cons: [
+          "Free allowance is only a few shots before a paid plan is needed",
+          "AI-staged models and scenes still need a human check for product accuracy",
+          "Young product with a short track record compared with established studios"
+    ],
+    useCases: [
+          "DTC brand refreshing Meta and TikTok ad creative without booking a shoot",
+          "Shopify merchant producing lifestyle images for a new product launch",
+          "Agency generating white-label product visuals for multiple clients"
+    ],
+  },
 ];
