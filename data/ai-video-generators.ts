@@ -388,4 +388,33 @@ export const AI_VIDEO_TOOLS: AIVideoTool[] = [
           "Testing ASMR concepts before investing in recording gear"
     ],
   },
+  {
+    slug: "shortshort",
+    name: "shortshort",
+    tagline: "Long video in, vertical shorts out",
+    description: "shortshort turns one long video you own — a talk, podcast episode, course or webinar — into vertical 9:16 shorts. It transcribes the video, picks 15 to 90 second passages that start and end on complete sentences, reframes them by tracking the speaker's face, and adds word-by-word captions in several styles before exporting 1080 x 1920 MP4s. Pricing is per minute of source video with plans from 12 EUR a month, and a free manual captions editor is available for single clips.",
+    category: "social-media",
+    tags: ["video repurposing","shorts","captions","vertical video","podcast clips","reframing"],
+    url: "https://www.shortshort.io",
+    pricing: "paid",
+    featured: false,
+    logo: "✂️",
+    domain: "shortshort.io",
+    pros: [
+          "Clips open and close on complete sentences",
+          "Face-tracking reframe keeps slides and wide shots full-frame",
+          "Each short exported with and without captions",
+          "Pricing by source minute rather than per short"
+    ],
+    cons: [
+          "No import from a YouTube link — you must upload the file",
+          "Only 9:16 output, with no dubbing, translation or B-roll",
+          "No team seats or public API"
+    ],
+    useCases: [
+          "Podcaster cutting an episode into captioned clips for Reels and Shorts",
+          "Course creator turning a webinar recording into promotional shorts",
+          "Speaker repurposing a conference talk for social media"
+    ],
+  },
 ];
