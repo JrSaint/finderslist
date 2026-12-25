@@ -2790,4 +2790,33 @@ export const TOOLS: Tool[] = [
           "Memorializing a pet from a favorite photo"
     ],
   },
+  {
+    slug: "cuekite",
+    name: "CueKite",
+    tagline: "Find what's worth building next",
+    description: "CueKite helps founders, builders and small teams decide what to build next. You describe yourself or your team in a Profile, set up a Watcher for the kinds of opportunities you want, and CueKite matches Ideas to that context and turns a chosen one into a practical Plan. The emphasis is on current evidence, fit, constraints and cost; a free plan covers one watcher and one idea a week, with paid plans from $9 a month.",
+    category: "research",
+    tags: ["startup ideas","market research","idea validation","founders","opportunity discovery"],
+    url: "https://cuekite.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🪁",
+    domain: "cuekite.com",
+    pros: [
+          "Ideas are matched to your own skills, constraints and budget",
+          "Watchers keep surfacing opportunities without manual searching",
+          "Turns a chosen idea into a concrete plan",
+          "Free tier to try it, with low-cost paid plans"
+    ],
+    cons: [
+          "Free plan is limited to one watcher and one idea per week",
+          "Idea quality depends on how well the profile and watcher are described",
+          "Does not replace talking to customers to validate demand"
+    ],
+    useCases: [
+          "Solo founder looking for a side project that fits their skills",
+          "Small team scanning a niche for product opportunities each week",
+          "Builder comparing several directions on fit and cost before committing"
+    ],
+  },
 ];
