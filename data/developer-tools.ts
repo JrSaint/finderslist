@@ -1205,4 +1205,33 @@ export const DEVELOPER_TOOLS: DeveloperTool[] = [
           "Tracking cost and latency across model providers"
     ],
   },
+  {
+    slug: "deviceknock",
+    name: "DeviceKnock",
+    tagline: "Simple network device monitoring with email alerts for IT teams",
+    description: "DeviceKnock is a lightweight network monitor for IT technicians at small and mid-sized businesses. It pings the devices you choose and sends an email alert when one goes offline, with a shared dashboard that team members access through individual accounts. Monitoring up to 5 devices is free, and a $49.99 one-time upgrade removes the device limit — no subscription.",
+    category: "monitoring",
+    tags: ["network monitoring","ping monitor","email alerts","it operations","uptime","one-time purchase"],
+    url: "https://deviceknock.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "📡",
+    domain: "deviceknock.com",
+    pros: [
+          "Free for up to 5 devices",
+          "One-time $49.99 upgrade for unlimited devices instead of a subscription",
+          "Email alerts the moment a monitored device stops responding",
+          "Team dashboard with individual accounts"
+    ],
+    cons: [
+          "Ping-based checks only — no SNMP, traffic or performance metrics",
+          "Alerts are email-only, with no SMS or chat integrations advertised",
+          "New product with a small user base and limited documentation"
+    ],
+    useCases: [
+          "Small IT team watching switches, printers and access points at one office",
+          "Managed service technician getting an email when a client's router drops",
+          "Office manager keeping an eye on a handful of critical devices for free"
+    ],
+  },
 ];
