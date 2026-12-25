@@ -2761,4 +2761,33 @@ export const TOOLS: Tool[] = [
           "Maternity content creator producing themed visuals quickly"
     ],
   },
+  {
+    slug: "pawcinema",
+    name: "PawCinema",
+    tagline: "Turn a cat or dog photo into personalized digital pet portrait artwork",
+    description: "PawCinema is an AI pet-portrait service for cat and dog owners. You upload a photo of your pet, pick from a range of art styles such as watercolor and oil painting, and download a digital still portrait. A limited free trial is available, and further portraits use prepaid credits that do not expire rather than a subscription; no physical prints are shipped.",
+    category: "image",
+    tags: ["pet portraits","ai art","image generator","dogs","cats","credits"],
+    url: "https://pawcinema.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🐾",
+    domain: "pawcinema.com",
+    pros: [
+          "Dozens of art styles to choose from",
+          "Prepaid credits with no subscription",
+          "Limited free trial to test results first",
+          "Simple upload-and-pick workflow"
+    ],
+    cons: [
+          "Digital downloads only — no printed products",
+          "Limited to cats and dogs",
+          "Results depend on the quality of the source photo"
+    ],
+    useCases: [
+          "Creating a stylized portrait of a pet as a gift",
+          "Making artwork to print locally or use as a phone wallpaper",
+          "Memorializing a pet from a favorite photo"
+    ],
+  },
 ];
