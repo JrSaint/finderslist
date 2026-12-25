@@ -303,4 +303,33 @@ export const BACKGROUND_CHECK_TOOLS: BackgroundCheckTool[] = [
     cons: ["Newer entrant — less established track record than Sterling or HireRight", "Pricing requires a sales conversation for enterprise volumes", "Some regional databases may have coverage gaps", "Advanced integrations may require technical setup support"],
     useCases: ["International company hiring across US, UK, and Australia with one screening vendor", "HR team wanting AI-powered fast results without sacrificing thoroughness", "Organization implementing continuous criminal monitoring for existing employees"],
   },
+  {
+    slug: "searchbug",
+    name: "Searchbug",
+    tagline: "Professional people search, phone verification, and data API services",
+    description: "Searchbug provides people search, phone validation, address and business lookups, and batch data-append services for businesses and professionals. Its tools and APIs are used for lead generation, skip tracing, identity verification and contact-data enrichment. Pricing is pay-as-you-go and volume-based with no contracts, and some searches are restricted to users with a permissible purpose.",
+    category: "identity",
+    tags: ["people search","phone validation","data append","skip tracing","identity verification","api"],
+    url: "https://www.searchbug.com/",
+    pricing: "paid",
+    featured: false,
+    logo: "🔎",
+    domain: "searchbug.com",
+    pros: [
+          "Wide range of people, phone, address and business lookups in one account",
+          "APIs and batch processing for high-volume verification",
+          "Pay-as-you-go pricing with no contracts",
+          "Long-running provider with established data sources"
+    ],
+    cons: [
+          "Prices are not shown up front on the homepage",
+          "Not a consumer reporting agency for standard employment or tenant screening",
+          "Sensitive searches require a verified permissible purpose"
+    ],
+    useCases: [
+          "Sales team validating and enriching phone numbers before outreach",
+          "Collections or legal professional locating a current address for a subject",
+          "Developer adding phone or identity verification to a signup flow via API"
+    ],
+  },
 ];
