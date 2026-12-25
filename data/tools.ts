@@ -2819,4 +2819,33 @@ export const TOOLS: Tool[] = [
           "Builder comparing several directions on fit and cost before committing"
     ],
   },
+  {
+    slug: "ai-tattoo-generator",
+    name: "AI Tattoo Generator",
+    tagline: "Free AI tattoo concepts to refine with an artist",
+    description: "AI Tattoo Generator turns a written tattoo idea into a visual concept. You describe the design, choose a style, body placement and ink preference, and download the result to take to a tattoo artist. Free accounts can generate up to three designs a day, subject to shared capacity; it is a design-exploration tool, not a tattoo studio.",
+    category: "image",
+    tags: ["tattoo design","ai image generator","text to image","concept art","free"],
+    url: "https://aitattoogenerator.com/",
+    pricing: "free",
+    featured: false,
+    logo: "🖋️",
+    domain: "aitattoogenerator.com",
+    pros: [
+          "Free to use with up to three designs per day",
+          "Style, placement and ink options tailored to tattoos",
+          "Downloadable concepts to share with an artist",
+          "Simple prompt-based workflow with no design skills needed"
+    ],
+    cons: [
+          "Requires a free account to generate",
+          "Daily limit and shared capacity can restrict heavy use",
+          "Output is a concept, not a stencil-ready design"
+    ],
+    useCases: [
+          "Exploring style directions before booking a tattoo consultation",
+          "Giving a tattoo artist a visual reference for a custom piece",
+          "Comparing how one idea looks in different styles or placements"
+    ],
+  },
 ];
