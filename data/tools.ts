@@ -2732,4 +2732,33 @@ export const TOOLS: Tool[] = [
           "Covering many company career sites without filling in each form"
     ],
   },
+  {
+    slug: "pregnancy-ai",
+    name: "Pregnancy AI",
+    tagline: "AI maternity portraits, edits, videos, and future baby previews",
+    description: "Pregnancy AI is a browser-based tool for expecting families and maternity creators. It generates maternity portraits in more than 40 styles from uploaded photos, offers AI photo editing and short AI videos, and produces a for-fun preview of a future baby's face. Visitors can try it free without a card before buying additional generation credits.",
+    category: "image",
+    tags: ["maternity photos","ai portraits","image generator","ai video","baby preview"],
+    url: "https://pregnancyai.ai",
+    pricing: "freemium",
+    featured: false,
+    logo: "🤰",
+    domain: "pregnancyai.ai",
+    pros: [
+          "More than 40 maternity portrait styles",
+          "Portraits, edits and short videos in one workflow",
+          "Free to try with no card required",
+          "Runs in the browser with no install"
+    ],
+    cons: [
+          "Baby-face previews are entertainment, not a real prediction",
+          "Requires uploading personal photos to a cloud service",
+          "Additional generations require paid credits"
+    ],
+    useCases: [
+          "Creating maternity portraits without booking a photo shoot",
+          "Making a pregnancy announcement image or short video for social media",
+          "Maternity content creator producing themed visuals quickly"
+    ],
+  },
 ];
