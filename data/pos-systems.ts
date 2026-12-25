@@ -540,4 +540,33 @@ export const POS_SYSTEM_TOOLS: POSSystemTool[] = [
       "Business needing both in-person POS and online store without paying separate subscriptions",
     ],
   },
+  {
+    slug: "jaaz",
+    name: "Jaaz",
+    tagline: "Digital menus, reservations, waitlists, and loyalty tools for local businesses",
+    description: "Jaaz gives restaurants, cafés and other local businesses a set of front-of-house tools run from a phone or iPad: digital menus, reservations, live waitlists and pagers, loyalty cards and smart QR links. Customers use a link or QR code without installing an app, and the product supports Arabic and English. The digital menu is free, with reservations and loyalty sold as low-cost monthly add-ons priced in Saudi riyals.",
+    category: "restaurant",
+    tags: ["digital menu","reservations","waitlist","loyalty","qr code","arabic"],
+    url: "https://jaaz.io",
+    pricing: "freemium",
+    featured: false,
+    logo: "🍽️",
+    domain: "jaaz.io",
+    pros: [
+          "Free digital menu with QR access and no customer app install",
+          "Reservations, waitlist and loyalty available as separate add-ons",
+          "Runs from a phone or iPad with no extra hardware",
+          "Arabic and English support"
+    ],
+    cons: [
+          "Not a full POS — no payment processing or order ticketing",
+          "Pricing and focus are geared to the Saudi and Gulf market",
+          "Paid modules are priced per feature and per branch"
+    ],
+    useCases: [
+          "Café replacing printed menus with a QR digital menu",
+          "Busy restaurant managing walk-in waitlists and table reservations from an iPad",
+          "Local shop launching a digital loyalty card without building an app"
+    ],
+  },
 ];
