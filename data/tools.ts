@@ -2877,4 +2877,33 @@ export const TOOLS: Tool[] = [
           "Agency generating white-label product visuals for multiple clients"
     ],
   },
+  {
+    slug: "ai-image-cleaner",
+    name: "AI Image Cleaner",
+    tagline: "Brush over unwanted objects, people, text or watermarks and let AI fill the background",
+    description: "AI Image Cleaner is a browser-based photo cleanup tool built on AI inpainting. You upload a JPEG or PNG, brush over the object, person or text you want gone, and the tool fills the area to match the background, with a before/after preview before download. A few free cleans are available without an account, and signing in adds starter credits before paid credits are needed.",
+    category: "image",
+    tags: ["object removal","inpainting","photo editing","watermark removal","browser-based"],
+    url: "https://ai-image-cleaner.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "🧽",
+    domain: "ai-image-cleaner.com",
+    pros: [
+          "No software install — runs entirely in the browser",
+          "Simple brush-and-clean workflow with before/after preview",
+          "Free cleans available without creating an account",
+          "Large images are resized automatically for reliable processing"
+    ],
+    cons: [
+          "Free usage is limited to a small number of cleans",
+          "Single-purpose tool without broader photo editing features",
+          "Newer product with few independent reviews"
+    ],
+    useCases: [
+          "Removing photobombers or clutter from travel photos",
+          "Cleaning stray text or objects from product images",
+          "Quick one-off retouching without opening a desktop editor"
+    ],
+  },
 ];
