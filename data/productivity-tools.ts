@@ -1072,4 +1072,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Drafting text in one language and translating it for a colleague"
     ],
   },
+  {
+    slug: "icyzip",
+    name: "IcyZip",
+    tagline: "Live handoff of text, links and one file between two browsers, no account needed",
+    description: "IcyZip is a free web app for moving text, links and a single file of up to 25 MiB between two devices. You pair two browsers with a QR code or link and text appears on the other side as you type, with contents end-to-end encrypted in the browser. It is deliberately a live handoff tool: both tabs must stay open and online, and it does not store, sync or transfer files offline.",
+    category: "communication",
+    tags: ["file transfer","cross-device","end-to-end encryption","qr pairing","no account","browser-based"],
+    url: "https://icyzip.com/",
+    pricing: "free",
+    featured: false,
+    logo: "🧊",
+    domain: "icyzip.com",
+    pros: [
+          "No account or app install on either device",
+          "Text and file contents are end-to-end encrypted in the browser",
+          "QR code pairing makes phone-to-laptop handoff quick",
+          "Optional verification code to confirm the paired device"
+    ],
+    cons: [
+          "Both browsers must stay open and online during the handoff",
+          "Limited to one file at a time, up to 25 MiB",
+          "No storage, sync or offline transfer"
+    ],
+    useCases: [
+          "Sending a link or snippet of text from a phone to a laptop",
+          "Moving a single document to a shared or borrowed computer without signing in",
+          "Passing a one-time code or note between devices privately"
+    ],
+  },
 ];
