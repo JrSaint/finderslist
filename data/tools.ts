@@ -2935,4 +2935,33 @@ export const TOOLS: Tool[] = [
           "Giving a coding or chat assistant context from your recent work"
     ],
   },
+  {
+    slug: "stylegen-ai",
+    name: "StyleGen AI",
+    tagline: "Try hairstyles, haircuts and hair colors on your own photo with AI",
+    description: "StyleGen AI is a browser-based hairstyle simulator. You upload a clear portrait and preview different haircuts, styles and hair colors on your own face, with libraries covering women's, men's and kids' looks. It is a quick way to gather inspiration before a salon visit, though results are a visual approximation rather than a guarantee of how a cut will turn out.",
+    category: "image",
+    tags: ["hairstyle","virtual try-on","hair color","photo editing","beauty"],
+    url: "https://stylegen.ai",
+    pricing: "freemium",
+    featured: false,
+    logo: "💇",
+    domain: "stylegen.ai",
+    pros: [
+          "Large library of hairstyles plus a range of hair colors",
+          "Separate categories for women's, men's and kids' styles",
+          "Works in the browser from a single uploaded portrait",
+          "Free tier to test results before paying"
+    ],
+    cons: [
+          "Results depend heavily on the quality and angle of the uploaded photo",
+          "Previews approximate a look and may not match real hair texture",
+          "Requires uploading a personal photo to a third-party service"
+    ],
+    useCases: [
+          "Previewing a new haircut before a salon appointment",
+          "Comparing hair colors side by side on your own photo",
+          "Showing a stylist a reference image of the look you want"
+    ],
+  },
 ];
