@@ -674,4 +674,33 @@ export const SOCIAL_MEDIA_TOOLS: SocialMediaTool[] = [
           "Automating publishing through the API, n8n, or Zapier"
     ],
   },
+  {
+    slug: "repostit",
+    name: "Repostit",
+    tagline: "Publish finished short-form videos to TikTok, Reels, Shorts and Facebook from one workflow",
+    description: "Repostit is a distribution tool for short-form video. Creators and marketing teams connect their accounts through each platform's official sign-in and publish a finished video to TikTok, Instagram Reels, YouTube Shorts and Facebook Reels from one place, including automatic reposting of new uploads. It focuses on publishing rather than editing, so it is not an AI clip generator or video editor.",
+    category: "scheduling-publishing",
+    tags: ["cross-posting","short-form video","tiktok","instagram reels","youtube shorts","repurposing"],
+    url: "https://repostit.io/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🔁",
+    domain: "repostit.io",
+    pros: [
+          "One workflow for TikTok, Instagram Reels, YouTube Shorts and Facebook Reels",
+          "Accounts connect through each platform's official sign-in",
+          "Can automatically repost new videos from a connected account",
+          "Free tier to test the publishing workflow"
+    ],
+    cons: [
+          "No editing or clip-generation features",
+          "Newer product with few independent user reviews",
+          "Narrower scope than full social media management suites"
+    ],
+    useCases: [
+          "TikTok-first creator republishing each video to Reels and Shorts",
+          "Small marketing team distributing one finished clip to every channel",
+          "Agency keeping client short-form posting consistent across platforms"
+    ],
+  },
 ];
