@@ -631,4 +631,33 @@ export const FIELD_SERVICE_TOOLS: FieldServiceTool[] = [
           "Giving office staff a callback queue without changing phone providers"
     ],
   },
+  {
+    slug: "avenblu",
+    name: "AvenBlu",
+    tagline: "Pool care platform linking homeowners' water testing with pool service professionals",
+    description: "AvenBlu is a pool care platform with two sides. Homeowners get water-test interpretation, chemistry guidance, maintenance planning and a local pool-pro finder, while pool service businesses get listings, customer management, scheduling, service workflows and Pool Passport service records. It is narrower than a general field service suite, but purpose-built for recurring pool maintenance.",
+    category: "work-order",
+    tags: ["pool service","water chemistry","service records","scheduling","homeowners","local providers"],
+    url: "https://avenblu.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "🏊",
+    domain: "avenblu.com",
+    pros: [
+          "Purpose-built for pool care and pool service workflows",
+          "Water-test interpretation and chemistry guidance for homeowners",
+          "Pool Passport records keep a service history per pool",
+          "Free tier available"
+    ],
+    cons: [
+          "Limited to the pool industry",
+          "Lighter on dispatch, routing and invoicing than established field service platforms",
+          "Newer product with few independent reviews"
+    ],
+    useCases: [
+          "Pool service company documenting visits and water readings per customer",
+          "Homeowner interpreting test results before adjusting chemicals",
+          "Pool owner finding and tracking a local service professional"
+    ],
+  },
 ];
