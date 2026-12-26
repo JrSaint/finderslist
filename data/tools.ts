@@ -2906,4 +2906,33 @@ export const TOOLS: Tool[] = [
           "Quick one-off retouching without opening a desktop editor"
     ],
   },
+  {
+    slug: "screenpipe",
+    name: "Screenpipe",
+    tagline: "Searchable memory of your screen and audio history that gives AI assistants context",
+    description: "Screenpipe continuously captures screen text and audio on your computer and turns it into a searchable, local-first history. You can look up something you saw earlier, generate meeting notes and work summaries, or expose that context to AI assistants through a local REST API and MCP server. Raw captures stay on-device by default, though optional cloud AI, transcription and sync features can send data off the machine.",
+    category: "productivity",
+    tags: ["screen memory","local-first","mcp","meeting notes","source-available","ai context"],
+    url: "https://screenpipe.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "📼",
+    domain: "screenpipe.com",
+    pros: [
+          "Captured history is stored locally by default",
+          "MCP server and REST API let assistants like Claude and Cursor query your history",
+          "Covers all apps continuously rather than only meetings",
+          "Source-available with public code and documentation on GitHub"
+    ],
+    cons: [
+          "Continuous recording uses significant disk space",
+          "Cloud AI, transcription and sync options send context off-device when enabled",
+          "Setup and tuning are better suited to technical users"
+    ],
+    useCases: [
+          "Finding a page, message or document you saw earlier but did not save",
+          "Generating meeting notes and daily work summaries automatically",
+          "Giving a coding or chat assistant context from your recent work"
+    ],
+  },
 ];
