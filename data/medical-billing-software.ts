@@ -308,4 +308,33 @@ export const MEDICAL_BILLING_TOOLS: MedicalBillingTool[] = [
       "Billing service bureau handling multiple provider groups that needs automated payment posting and denial management",
     ],
   },
+  {
+    slug: "qlynic",
+    name: "Qlynic",
+    tagline: "AI-native EMR and clinic command center with native Alberta AHCIP billing",
+    description: "Qlynic is a web-based EMR and practice management system from Calgary-based Arxeon Inc. that ties booking, digital intake, charting, billing, and the patient portal to one shared patient record. It was built first for Alberta family medicine and walk-in clinics, with native AHCIP claim submission, assessment review, resubmission, and remittance handling through Arxeon's direct H-Link accreditation. An optional AI scribe drafts notes and suggests Alberta billing codes for clinician review.",
+    category: "practice-management",
+    tags: ["emr","ahcip-billing","alberta","ai-scribe","practice-management"],
+    url: "https://www.qlynic.com/",
+    pricing: "paid",
+    featured: false,
+    logo: "🩺",
+    domain: "qlynic.com",
+    pros: [
+          "Native AHCIP billing through a direct H-Link submitter, with no third-party gateway",
+          "Scheduling, intake, charting, billing, and patient portal share one patient record",
+          "Transparent per-doctor pricing with no setup fee",
+          "Optional AI scribe that drafts notes and suggests billing codes"
+    ],
+    cons: [
+          "Billing workflows are built for Alberta, so the main advantage is limited elsewhere",
+          "New product with no independent user reviews yet",
+          "No free plan or free trial; AI scribe and other add-ons cost extra"
+    ],
+    useCases: [
+          "Alberta family practices and walk-in clinics replacing separate EMR and billing tools",
+          "Clinics that want to submit and reconcile AHCIP claims from the encounter record",
+          "Multi-provider clinics managing branch scheduling, reminders, and telehealth in one system"
+    ],
+  },
 ];
