@@ -235,4 +235,33 @@ export const AI_AGENTS_TOOLS: AIAgentsTool[] = [
           "Building autonomous n8n workflow systems to streamline internal business processes and reporting"
     ],
   },
+  {
+    slug: "dash",
+    name: "Dash",
+    tagline: "AI teammate for Slack and Microsoft Teams that does operational work with approval",
+    description: "Dash is a managed AI teammate from the makers of Process Street that lives in Slack and Microsoft Teams and can also be reached by text or email. It connects to a team's business tools to pull numbers, draft messages, build reports, and update systems, keeping shared team context across requests. Dash asks for human approval before taking consequential actions, which makes it a lower-risk way to hand routine operations work to an agent.",
+    category: "autonomous-agents",
+    tags: ["ai-teammate","slack","microsoft-teams","human-in-the-loop","operations"],
+    url: "https://dashpup.ai/",
+    pricing: "paid",
+    featured: false,
+    logo: "🐶",
+    domain: "dashpup.ai",
+    pros: [
+          "Works inside Slack and Microsoft Teams, so there is no new app for the team to learn",
+          "Requests approval before consequential actions instead of acting unchecked",
+          "Shared team context means everyone works with the same agent and history",
+          "Simple per-workspace pricing with free starting credits"
+    ],
+    cons: [
+          "New product launched in late 2026 with little independent review so far",
+          "Integration counts are reported inconsistently across the vendor's own pages",
+          "Per-workspace subscription plus usage credits can be hard to forecast"
+    ],
+    useCases: [
+          "Operations teams delegating recurring reports and data pulls from chat",
+          "Small teams wanting one shared AI assistant instead of individual chatbots",
+          "Managers who want agent help but need sign-off on any system changes"
+    ],
+  },
 ];
