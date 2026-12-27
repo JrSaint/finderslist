@@ -2964,4 +2964,33 @@ export const TOOLS: Tool[] = [
           "Showing a stylist a reference image of the look you want"
     ],
   },
+  {
+    slug: "floorplanbot",
+    name: "FloorPlanBot",
+    tagline: "AI floor plan concepts from a text brief, with editing, templates, and converters",
+    description: "FloorPlanBot generates top-down floor plan concepts from a written description of rooms and lets you refine them, edit an uploaded plan, or change a selected area with AI. Results export as PNG, PDF, or DXF, and free schematic templates and measurement converters work without signing in. The site is clear that outputs are concept drawings that need professional review before any construction.",
+    category: "design",
+    tags: ["floor-plans","home-design","renovation","ai-design","text-to-image"],
+    url: "https://floorplanbot.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "📐",
+    domain: "floorplanbot.com",
+    pros: [
+          "Turns a plain-text room brief into a layout concept in seconds",
+          "Can edit uploaded plans and regenerate only a selected area",
+          "Exports to PNG, PDF, and DXF",
+          "Free templates and measurement converters need no account"
+    ],
+    cons: [
+          "Outputs are concept drawings, not construction-ready plans",
+          "AI features require Google sign-in and consume credits",
+          "Free allowance is small, so iteration quickly needs a paid pack or plan"
+    ],
+    useCases: [
+          "Homeowners exploring layout options before hiring an architect",
+          "Renovators sketching alternative room arrangements for a contractor",
+          "Real estate agents and designers producing quick concept visuals"
+    ],
+  },
 ];
