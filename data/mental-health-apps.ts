@@ -658,4 +658,33 @@ export const MENTAL_HEALTH_TOOLS: MentalHealthTool[] = [
           "Building a short daily breathing habit"
     ],
   },
+  {
+    slug: "sanctum-meditation",
+    name: "Sanctum",
+    tagline: "iPhone meditation timer with 8D spatial audio, walking paths, and journaling",
+    description: "Sanctum is an iPhone app for a self-directed meditation practice, built around a session timer with bells and presets, 8D and frequency-based audio, and seven walking meditation paths. It adds journaling and activity stats so you can track a practice over time. It is a self-guided wellness tool from Inner Path Coaching, not therapy or medical treatment, and is free to download with optional one-time in-app purchases.",
+    category: "meditation-mindfulness",
+    tags: ["meditation-timer","spatial-audio","walking-meditation","journaling","iphone"],
+    url: "https://apps.apple.com/us/app/sanctum-meditation-8d-audio/id6774767198",
+    pricing: "freemium",
+    featured: false,
+    logo: "🧘",
+    domain: "apps.apple.com",
+    pros: [
+          "No ads or subscriptions; paid content is a one-time purchase",
+          "Walking meditation paths alongside seated timer sessions",
+          "Spatial 8D audio and bells designed for headphone listening",
+          "Built-in journaling and activity stats"
+    ],
+    cons: [
+          "iPhone only, with no Android or web version",
+          "Very new app with only a handful of ratings",
+          "Self-guided timer rather than a library of instructor-led courses"
+    ],
+    useCases: [
+          "Experienced meditators who want a timer rather than guided courses",
+          "People who prefer walking meditation to sitting practice",
+          "Users pairing a daily session with a short reflective journal entry"
+    ],
+  },
 ];
