@@ -988,4 +988,33 @@ export const DESIGN_TOOLS: DesignTool[] = [
           "Creating a rough 3D model to refine in CAD"
     ],
   },
+  {
+    slug: "split-image",
+    name: "Split Image",
+    tagline: "Slice images into grids, rows or columns in your browser",
+    description: "Split Image cuts a picture into grids, tiles, rows or columns and exports the pieces as separate files. The splitter runs in the browser with no signup or watermark, and grid templates go up to 10 by 10. Extra AI features such as upscaling and background removal use credits, with one free run a day for signed-in users.",
+    category: "graphic-design",
+    tags: ["image splitter","grid maker","instagram grid","image slicing","browser-based"],
+    url: "https://splitimage.im",
+    pricing: "freemium",
+    featured: false,
+    logo: "🔪",
+    domain: "splitimage.im",
+    pros: [
+          "Core splitter is free with no signup",
+          "No watermark on exported tiles",
+          "Grid templates up to 10 by 10",
+          "Exports PNG, JPG and WebP"
+    ],
+    cons: [
+          "AI extras require credits or a subscription",
+          "Free version shows ads",
+          "Single-purpose tool rather than a full editor"
+    ],
+    useCases: [
+          "Creating an Instagram grid post",
+          "Cutting a long screenshot into sections",
+          "Splitting a poster into printable tiles"
+    ],
+  },
 ];
