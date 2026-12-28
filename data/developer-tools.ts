@@ -1263,4 +1263,33 @@ export const DEVELOPER_TOOLS: DeveloperTool[] = [
           "Sharing a quick test player with a colleague"
     ],
   },
+  {
+    slug: "codex-quota-overlay",
+    name: "Codex Quota Overlay",
+    tagline: "Open-source Windows overlay showing remaining Codex Desktop quota",
+    description: "Codex Quota Overlay is a free, MIT-licensed companion for developers who use Codex Desktop on Windows. It shows remaining quota and reset time beside the active Codex window and hides when you switch to another app. A local dashboard adds pace and history views, with stored history turned off by default. It is a community project that is not affiliated with OpenAI.",
+    category: "monitoring",
+    tags: ["codex","quota tracking","windows","open source","developer utility"],
+    url: "https://github.com/cpys/codex-quota-overlay",
+    pricing: "free",
+    featured: false,
+    logo: "📉",
+    domain: "github.com",
+    pros: [
+          "Free and MIT licensed",
+          "Click-through overlay stays out of the way",
+          "Reads quota locally",
+          "History is optional and off by default"
+    ],
+    cons: [
+          "Current release is Windows only",
+          "Very small community project",
+          "Depends on Codex Desktop and could break when it changes"
+    ],
+    useCases: [
+          "Pacing Codex use through the day",
+          "Checking when a quota resets before a long task",
+          "Reviewing local usage patterns"
+    ],
+  },
 ];
