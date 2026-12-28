@@ -1205,4 +1205,33 @@ export const CRM_TOOLS: CRMTool[] = [
           "Practice owner staying in touch with past clients"
     ],
   },
+  {
+    slug: "deal-flow-for-mautic",
+    name: "Deal Flow for Mautic",
+    tagline: "Deal pipelines and buying-committee roles inside self-hosted Mautic",
+    description: "Deal Flow is a commercial plugin that adds sales pipeline management to self-hosted Mautic. It brings deal records, kanban pipelines, buying-committee roles, tasks, notes and reporting into the same system as your campaigns, with a REST API, webhooks and two-way stage sync. It costs $99 as a one-time purchase with a year of updates.",
+    category: "pipeline",
+    tags: ["mautic","sales pipeline","self-hosted","kanban","revenue operations","plugin"],
+    url: "https://dealflowplugin.com",
+    pricing: "paid",
+    featured: false,
+    logo: "🧩",
+    domain: "dealflowplugin.com",
+    pros: [
+          "One-time $99 price with unlimited users",
+          "Keeps deals and campaigns in one system",
+          "Tracks several contacts and roles per deal",
+          "REST API and webhooks included"
+    ],
+    cons: [
+          "Only useful if you self-host Mautic",
+          "Licensed per Mautic instance",
+          "Updates are included for one year"
+    ],
+    useCases: [
+          "Mautic team adding deal tracking without a separate CRM",
+          "B2B seller mapping a buying committee",
+          "Agency giving a client pipeline visibility"
+    ],
+  },
 ];
