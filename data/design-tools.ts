@@ -1104,4 +1104,33 @@ export const DESIGN_TOOLS: DesignTool[] = [
           "Agency creative gathering visual direction"
     ],
   },
+  {
+    slug: "ai-photo-editor",
+    name: "AI Photo Editor",
+    tagline: "Edit a photo in your browser by describing the change",
+    description: "AI Photo Editor is a browser tool that changes a photo from a written prompt, such as a new background, a lifestyle scene or a cleanup. You can try one edit without signing up, and further use runs on one-time credit packs from $9.99 for 150 credits. It is an independent product and is not connected to Adobe or Fotor.",
+    category: "graphic-design",
+    tags: ["ai photo editor","prompt editing","background change","photo cleanup","browser-based"],
+    url: "https://aiphotoreditor.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🖼️",
+    domain: "aiphotoreditor.com",
+    pros: [
+          "Edit by describing the result",
+          "Free try without signup",
+          "One-time credit packs rather than a subscription",
+          "Runs in the browser"
+    ],
+    cons: [
+          "Very small free allowance",
+          "Site gives mixed information about daily free credits",
+          "Less precise than manual editing tools"
+    ],
+    useCases: [
+          "Placing a product in a lifestyle scene",
+          "Changing a photo background quickly",
+          "Cleaning up a picture for a social post"
+    ],
+  },
 ];
