@@ -1046,4 +1046,33 @@ export const DESIGN_TOOLS: DesignTool[] = [
           "Converting a folder of images privately"
     ],
   },
+  {
+    slug: "cursive-generator",
+    name: "Cursive Generator",
+    tagline: "Free cursive text, signature images and printable handwriting worksheets",
+    description: "Cursive Generator turns names and short phrases into copyable cursive-style text or transparent PNGs drawn with real script fonts. It also includes a signature preview, letter guides from A to Z and a printable practice worksheet maker. It is free without signup, and the text you enter stays in the browser.",
+    category: "graphic-design",
+    tags: ["cursive","script fonts","signature","handwriting worksheets","free tool"],
+    url: "https://cursivegenerator.work/",
+    pricing: "free",
+    featured: false,
+    logo: "✒️",
+    domain: "cursivegenerator.work",
+    pros: [
+          "Free with no signup or watermark",
+          "Around 200 real-font PNG exports",
+          "Printable handwriting worksheets",
+          "Entered text stays in the browser"
+    ],
+    cons: [
+          "Copyable Unicode styles can be hard for screen readers",
+          "Signature images are decorative, not verified e-signatures",
+          "No vector export mentioned"
+    ],
+    useCases: [
+          "Making a script-style name graphic",
+          "Printing cursive practice sheets for a child",
+          "Previewing signature styles"
+    ],
+  },
 ];
