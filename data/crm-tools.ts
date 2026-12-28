@@ -1176,4 +1176,33 @@ export const CRM_TOOLS: CRMTool[] = [
           "Forecasting personal quota over the next six months"
     ],
   },
+  {
+    slug: "nurturearc-crm",
+    name: "NurtureARC CRM",
+    tagline: "Client relationships and workshop follow-through for coaches and consultants",
+    description: "NurtureARC is a lightweight CRM for independent coaches and consultants that keeps client history, commitments, alumni and referrals in one workspace. Its Workshops feature handles free webinars run on your own meeting link, covering registration, confirmations, reminders, attendance and a reviewed follow-up. Founding access costs $19 a month or $190 a year for one user, limited to the first 25 paying customers.",
+    category: "crm",
+    tags: ["coaching crm","consultants","workshops","client management","referrals"],
+    url: "https://nurturearccrm.com/",
+    pricing: "paid",
+    featured: false,
+    logo: "🌱",
+    domain: "nurturearccrm.com",
+    pros: [
+          "Built around coaching and consulting relationships",
+          "Workshop registration, reminders and follow-up included",
+          "Tracks alumni and referrals as well as active clients",
+          "Simple pricing for a solo practice"
+    ],
+    cons: [
+          "Meeting hosting and paid-event checkout are not included",
+          "Monthly caps on registrations and workshop emails",
+          "Founding price is limited and covers a single user"
+    ],
+    useCases: [
+          "Solo coach tracking client commitments and next steps",
+          "Consultant running free webinars to win clients",
+          "Practice owner staying in touch with past clients"
+    ],
+  },
 ];
