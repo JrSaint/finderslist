@@ -3138,4 +3138,33 @@ export const TOOLS: Tool[] = [
           "Checking whether a series is worth translating in full"
     ],
   },
+  {
+    slug: "tunedgift",
+    name: "TunedGift",
+    tagline: "Personalized AI song gifts with a preview before you pay",
+    description: "TunedGift turns a memory into a personalized AI-generated song for birthdays, anniversaries, weddings and similar occasions. You choose the recipient and occasion, shape the lyrics and style, and listen to a one-minute preview before deciding to buy. Finished songs start at $34.99, and no musical skill is needed.",
+    category: "video-audio",
+    tags: ["ai music","song gifts","personalized gifts","lyrics","occasions"],
+    url: "https://tunedgift.com",
+    pricing: "paid",
+    featured: false,
+    logo: "🎁",
+    domain: "tunedgift.com",
+    pros: [
+          "Free preview before paying",
+          "You can shape the lyrics and style",
+          "One-off purchase rather than a subscription",
+          "No musical skills required"
+    ],
+    cons: [
+          "Costs more than making a song in a general AI music tool",
+          "AI vocals can lack the nuance of a human singer",
+          "Narrow focus on gifts"
+    ],
+    useCases: [
+          "Anniversary gift built around a shared memory",
+          "Birthday song for a family member",
+          "Personal touch for a wedding or retirement party"
+    ],
+  },
 ];
