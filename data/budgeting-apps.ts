@@ -389,4 +389,33 @@ export const BUDGETING_APP_TOOLS: BudgetingAppTool[] = [
           "Modeling runway during a career break"
     ],
   },
+  {
+    slug: "flytivy-personal-finance",
+    name: "Flytivy Personal Finance",
+    tagline: "Windows app for budgets, expenses, savings goals and cash-flow planning",
+    description: "Flytivy Personal Finance is a Windows desktop app that brings income and expense tracking, recurring items, budgets, savings goals and cash-flow projections into one place. It works locally from the start, with an optional account for extra features. The Microsoft Store download is free, and advanced features require a paid plan.",
+    category: "automated-tracking",
+    tags: ["windows app","budget planner","expense tracker","cash flow","savings goals","local-first"],
+    url: "https://powercm-software.com/flytivypersonalfinance/",
+    pricing: "freemium",
+    featured: false,
+    logo: "💵",
+    domain: "powercm-software.com",
+    pros: [
+          "Works locally without an account",
+          "Cash-flow projections alongside budgets",
+          "Tracks subscriptions and recurring items",
+          "Free download from the Microsoft Store"
+    ],
+    cons: [
+          "Windows only",
+          "Paid plan prices are not shown on the website",
+          "Few independent reviews"
+    ],
+    useCases: [
+          "Windows user moving a budget out of a spreadsheet",
+          "Household planning cash flow for the months ahead",
+          "Saver tracking progress toward several goals"
+    ],
+  },
 ];
