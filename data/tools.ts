@@ -3196,4 +3196,33 @@ export const TOOLS: Tool[] = [
           "Tidying product images for a listing"
     ],
   },
+  {
+    slug: "doc-translator",
+    name: "Doc Translator",
+    tagline: "Translate documents into 150+ languages while keeping their layout",
+    description: "Doc Translator uses AI to translate whole files while trying to preserve layout, fonts and structure. It supports PDF, Word, PowerPoint, Excel, EPUB, images and subtitles across more than 150 languages. You can try it without signing up, and paid plans run from $4.90 to $19.90 a month on annual billing.",
+    category: "productivity",
+    tags: ["document translation","pdf translation","multilingual","office files","subtitles"],
+    url: "https://www.doctranslator.io/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🌐",
+    domain: "doctranslator.io",
+    pros: [
+          "Handles many file types, including EPUB and subtitles",
+          "Keeps most of the original layout",
+          "Free trial without signup",
+          "Low starting price"
+    ],
+    cons: [
+          "Lowest prices require annual billing",
+          "Complex layouts can shift after translation",
+          "Legal or medical documents still need a human translator"
+    ],
+    useCases: [
+          "Translating a PDF report for a colleague",
+          "Localizing a slide deck quickly",
+          "Reading a foreign-language manual"
+    ],
+  },
 ];
