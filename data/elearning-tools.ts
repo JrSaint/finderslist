@@ -631,4 +631,33 @@ export const ELEARNING_TOOLS: ElearningTool[] = [
           "Tutors creating targeted practice from errors"
     ],
   },
+  {
+    slug: "train-n-back",
+    name: "Train N-Back",
+    tagline: "Free visual, auditory and dual n-back practice in your browser",
+    description: "Train N-Back is a free browser tool for practicing n-back working memory tasks in visual, auditory or dual mode. You choose a level, respond with keys or on-screen buttons, and review your accuracy, with session history kept in your browser. The site is candid that research on whether the practice carries over to other skills is mixed.",
+    category: "microlearning",
+    tags: ["n-back","working memory","brain training","practice","free tool"],
+    url: "https://trainnback.com/",
+    pricing: "free",
+    featured: false,
+    logo: "🧠",
+    domain: "trainnback.com",
+    pros: [
+          "Free with no account required",
+          "Visual, auditory and dual modes",
+          "Automatic level adjustment",
+          "Session history stays in your browser"
+    ],
+    cons: [
+          "Evidence of benefits beyond the task itself is mixed",
+          "History is lost if browser data is cleared",
+          "Single type of exercise"
+    ],
+    useCases: [
+          "Practicing n-back tasks in short daily sessions",
+          "Psychology student trying the task first-hand",
+          "Tracking accuracy across difficulty levels"
+    ],
+  },
 ];
