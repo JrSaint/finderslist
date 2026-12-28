@@ -533,4 +533,33 @@ export const AI_VIDEO_TOOLS: AIVideoTool[] = [
           "Creator keeping a consistent look across a channel"
     ],
   },
+  {
+    slug: "magic-hour",
+    name: "Magic Hour",
+    tagline: "AI video, image and audio creation in the browser or through an API",
+    description: "Magic Hour is an AI creation platform with more than 100 tools for video, images and audio, including text-to-video, image-to-video, lip sync, talking photos and voiceovers. Developers can use the same features through an API and a hosted MCP server. New accounts get free credits, and paid plans start at $19 a month, or $12 a month billed yearly.",
+    category: "text-to-video",
+    tags: ["ai video","image to video","lip sync","talking photo","api","mcp"],
+    url: "https://magichour.ai/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🌅",
+    domain: "magichour.ai",
+    pros: [
+          "Wide range of video, image and audio tools",
+          "Free credits at signup and each day",
+          "Credits do not expire",
+          "API and MCP server for developers"
+    ],
+    cons: [
+          "Free videos may carry a watermark",
+          "Large toolset can take time to explore",
+          "Face swap and likeness tools need consent from the people shown"
+    ],
+    useCases: [
+          "Creator animating a still image for social media",
+          "Marketer producing short video variations",
+          "Developer adding video generation to an app"
+    ],
+  },
 ];
