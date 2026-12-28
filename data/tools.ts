@@ -3051,4 +3051,33 @@ export const TOOLS: Tool[] = [
           "Searching and questioning a library of recordings"
     ],
   },
+  {
+    slug: "my-season-hue",
+    name: "My Season Hue",
+    tagline: "AI color analysis that suggests two season palettes and lets you compare them",
+    description: "My Season Hue helps people explore personal color palettes from one to three portraits. It explains temperature, value, chroma and contrast, then suggests two of twelve seasonal palettes with guidance on comparing them instead of claiming one exact answer. A separate virtual draping tool keeps the portrait in the browser, and an optional $29.99 report is based on a questionnaire.",
+    category: "image",
+    tags: ["color analysis","seasonal color","personal style","virtual draping","beauty"],
+    url: "https://myseasonhue.com/ai-color-analysis",
+    pricing: "freemium",
+    featured: false,
+    logo: "🎨",
+    domain: "myseasonhue.com",
+    pros: [
+          "Free photo-based analysis",
+          "Shows two candidates and explains the uncertainty",
+          "Virtual draping keeps the photo in the browser",
+          "Clear disclosure of how photos are processed"
+    ],
+    cons: [
+          "AI analysis requires Google sign-in",
+          "Analyzed photos are processed by Alibaba Cloud in Beijing",
+          "Lighting and camera color can skew results"
+    ],
+    useCases: [
+          "Narrowing down flattering clothing colors",
+          "Comparing two likely palettes before paying for a consultation",
+          "Exploring makeup or hair color directions"
+    ],
+  },
 ];
