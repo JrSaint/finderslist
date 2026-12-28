@@ -417,4 +417,33 @@ export const AI_VIDEO_TOOLS: AIVideoTool[] = [
           "Speaker repurposing a conference talk for social media"
     ],
   },
+  {
+    slug: "astrea",
+    name: "Astrea",
+    tagline: "Turn product ideas and assets into short AI-generated advertising videos",
+    description: "Astrea is an AI video studio built around product advertising. You supply a brief and product assets, it develops a script, and then renders video candidates to choose from. It is aimed at ecommerce brands and growth teams that need short-form ad creative, with rendering paid for in credits.",
+    category: "text-to-video",
+    tags: ["product ads","ai video","ecommerce","ad creative","image to video"],
+    url: "https://astrea.studio/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🌠",
+    domain: "astrea.studio",
+    pros: [
+          "Workflow runs from brief to script to video",
+          "Uses your own product assets as references",
+          "Focused on advertising rather than generic clips",
+          "Produces candidates to compare before choosing"
+    ],
+    cons: [
+          "Credit-based rendering makes heavy iteration harder to budget",
+          "Homepage demo is illustrative rather than a real campaign result",
+          "Newer product with few independent reviews"
+    ],
+    useCases: [
+          "Ecommerce brand drafting short product ads for paid social",
+          "Marketer testing several ad concepts before a shoot",
+          "Small team turning existing product images into video"
+    ],
+  },
 ];
