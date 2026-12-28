@@ -483,4 +483,33 @@ export const EMAIL_TOOLS: EmailTool[] = [
           "Validating signups in real time through the API"
     ],
   },
+  {
+    slug: "sendhq",
+    name: "SendHQ",
+    tagline: "Email API for transactional sending, inbound mail and AI agent workflows",
+    description: "SendHQ is an email API for product teams that covers verified-domain sending, inbound email and delivery events under scoped API keys. Its distinguishing feature is agent support: AI agents can have their own inboxes and sending identities with permission controls, and an MCP server exposes the API to assistants. Third-party listings put the starting price at $9 a month.",
+    category: "transactional-email",
+    tags: ["email api","transactional email","inbound email","ai agents","mcp"],
+    url: "https://sendhq.cc",
+    pricing: "paid",
+    featured: false,
+    logo: "📨",
+    domain: "sendhq.cc",
+    pros: [
+          "Handles both sending and inbound email",
+          "Separate inboxes and identities for AI agents",
+          "Scoped API keys limit what each integration can do",
+          "MCP server and OpenAPI documentation"
+    ],
+    cons: [
+          "Newer service with a short deliverability track record",
+          "Few independent reviews",
+          "Smaller ecosystem than Resend, Postmark or Mailgun"
+    ],
+    useCases: [
+          "Sending receipts and password resets from an app",
+          "Giving an AI support agent its own monitored inbox",
+          "Tracking delivery events for product emails"
+    ],
+  },
 ];
