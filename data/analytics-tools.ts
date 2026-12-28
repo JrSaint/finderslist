@@ -537,4 +537,33 @@ export const ANALYTICS_TOOLS: AnalyticsTool[] = [
     ],
     useCases: ["CRO (conversion rate optimization)", "UX research", "Landing page optimization", "Sales page analysis"],
   },
+  {
+    slug: "ai-for-database",
+    name: "AI for Database",
+    tagline: "Ask your database questions in plain language, build dashboards and run workflows",
+    description: "AI for Database connects to operational databases such as PostgreSQL, MySQL, MongoDB and SQL Server and turns plain-language questions into queries. Results can feed dashboards that refresh on a schedule, or workflows that send alerts and reports. It suits teams that need answers from production data without waiting for an analyst, ideally through a read-only database user.",
+    category: "bi-dashboards",
+    tags: ["natural language","database","dashboards","text to sql","workflow automation","mcp"],
+    url: "https://aifordatabase.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🗄️",
+    domain: "aifordatabase.com",
+    pros: [
+          "Plain-language questions across several database types",
+          "Dashboards backed by live query results",
+          "Scheduled workflows and alerts",
+          "REST API and MCP server available"
+    ],
+    cons: [
+          "Generated queries need checking before important decisions",
+          "Requires granting access to an operational database",
+          "Smaller track record than established BI platforms"
+    ],
+    useCases: [
+          "Operations team answering ad hoc questions without SQL",
+          "Founder building a live metrics dashboard",
+          "Sending scheduled alerts when database values change"
+    ],
+  },
 ];
