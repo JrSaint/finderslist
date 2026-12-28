@@ -880,4 +880,33 @@ export const SECURITY_TOOLS: SecurityTool[] = [
     status: "active",
     lastReviewed: "2026-06-05",
   },
+  {
+    slug: "hol-guard",
+    name: "HOL Guard",
+    tagline: "Open-source runtime security for AI coding agents",
+    description: "HOL Guard sits between AI coding agents and your machine and can block or ask before risky actions such as dangerous shell commands, reading secrets or installing packages. It works with Claude Code, Codex, Cursor, GitHub Copilot CLI and others. The local version is free and open source, while optional cloud plans from $8 a month add shared policies and visibility across devices.",
+    category: "endpoint-security",
+    tags: ["ai agents","runtime security","open source","coding agents","mcp","developer security"],
+    url: "https://hol.org/guard",
+    pricing: "freemium",
+    featured: false,
+    logo: "🛡️",
+    domain: "hol.org",
+    pros: [
+          "Local version is free and open source",
+          "Supports many popular coding agents",
+          "Four protection levels to suit your risk tolerance",
+          "Cloud account is optional"
+    ],
+    cons: [
+          "Coverage varies by agent",
+          "Not a complete defense against prompt injection, as the project itself says",
+          "Only protects while it is running"
+    ],
+    useCases: [
+          "Developer running coding agents on a work laptop",
+          "Team setting shared approval rules for agents",
+          "Blocking agents from reading secrets or force-pushing"
+    ],
+  },
 ];
