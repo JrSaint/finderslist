@@ -446,4 +446,33 @@ export const AI_VIDEO_TOOLS: AIVideoTool[] = [
           "Small team turning existing product images into video"
     ],
   },
+  {
+    slug: "kineo",
+    name: "Kineo",
+    tagline: "Turn scripts into narrated, captioned AI videos for Shorts, TikTok and Reels",
+    description: "Kineo turns a topic or script into a short video with narration, visuals, captions and music. It is aimed at creators who publish regularly to YouTube Shorts, TikTok and Instagram Reels and want one workflow rather than separate voice, footage and caption tools. A 30-credit trial needs no card but is watermarked, and paid plans start at $9.90 a month for 60 credits.",
+    category: "social-media",
+    tags: ["script to video","youtube shorts","tiktok","captions","ai narration"],
+    url: "https://www.usekineo.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🎥",
+    domain: "usekineo.com",
+    pros: [
+          "Narration, visuals, captions and music in one workflow",
+          "30 trial credits with no card required",
+          "Starts from a topic or a finished script",
+          "Low entry price at $9.90 a month"
+    ],
+    cons: [
+          "Trial videos carry a watermark",
+          "Monthly credits limit output volume",
+          "Automated visuals still need a check against the script"
+    ],
+    useCases: [
+          "Creator publishing regular faceless Shorts",
+          "Turning a written script into a captioned Reel",
+          "Testing short video ideas before filming"
+    ],
+  },
 ];
