@@ -959,4 +959,33 @@ export const DESIGN_TOOLS: DesignTool[] = [
           "Generating starter UI code for a new game"
     ],
   },
+  {
+    slug: "image-to-stl",
+    name: "Image to STL",
+    tagline: "Turn images into 3D-printable reliefs, lithophanes and AI-generated models",
+    description: "Image to STL converts pictures into 3D files for printing and modeling. Free browser tools create heightmap reliefs and lithophanes and convert 3MF files to STL, while a separate AI generator builds a full 3D model from a photo. The AI generator runs on credits, with a small welcome allowance and paid plans from $19.90 a month after a discounted first month.",
+    category: "graphic-design",
+    tags: ["3d printing","stl","image to 3d","lithophane","heightmap"],
+    url: "https://imagetostl.im",
+    pricing: "freemium",
+    featured: false,
+    logo: "🧱",
+    domain: "imagetostl.im",
+    pros: [
+          "Relief and lithophane tools are free",
+          "Handles 3MF to STL conversion",
+          "AI option builds a model from one photo",
+          "No desktop software needed"
+    ],
+    cons: [
+          "AI generation needs credits after one basic model",
+          "AI models export as GLB or OBJ and need converting for most slicers",
+          "Generated meshes may need cleanup before printing"
+    ],
+    useCases: [
+          "Making a lithophane from a family photo",
+          "Printing a logo as a raised relief",
+          "Creating a rough 3D model to refine in CAD"
+    ],
+  },
 ];
