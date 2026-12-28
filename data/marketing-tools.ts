@@ -1336,4 +1336,33 @@ export const MARKETING_TOOLS: MarketingTool[] = [
           "Building evidence for trademark complaints to ad platforms"
     ],
   },
+  {
+    slug: "callatlas",
+    name: "CallAtlas",
+    tagline: "Call tracking and attribution that ties inbound calls to marketing campaigns",
+    description: "CallAtlas tracks, routes and attributes inbound phone calls for advertisers, agencies and pay-per-call networks. Unique tracking numbers and dynamic number insertion connect each call to the campaign, channel or keyword behind it, alongside call recording and performance reporting. It suits businesses where the phone is a main source of leads and form-based analytics miss much of the picture.",
+    category: "analytics",
+    tags: ["call tracking","attribution","pay-per-call","dynamic number insertion","lead tracking"],
+    url: "https://callatlas.io/",
+    pricing: "paid",
+    featured: false,
+    logo: "📞",
+    domain: "callatlas.io",
+    pros: [
+          "Attributes calls to campaigns, channels and keywords",
+          "Dynamic number insertion and smart call routing",
+          "Call recording and reporting in the same platform",
+          "Suits agencies and pay-per-call networks"
+    ],
+    cons: [
+          "No free plan found",
+          "Focused on calls rather than every lead type",
+          "Fewer independent reviews than larger rivals such as CallRail"
+    ],
+    useCases: [
+          "Agency proving which ads generate phone leads",
+          "Service business measuring call quality by channel",
+          "Pay-per-call network routing and tracking inbound calls"
+    ],
+  },
 ];
