@@ -1075,4 +1075,33 @@ export const DESIGN_TOOLS: DesignTool[] = [
           "Previewing signature styles"
     ],
   },
+  {
+    slug: "framethrower",
+    name: "FrameThrower",
+    tagline: "AI-searchable film still library for references, moodboards and lookbooks",
+    description: "FrameThrower is a library of film and animation stills for filmmakers and advertising creatives. You can search by text, image, color or script and explore lighting, composition and shot size, then organize references into lookbooks and export PDF boards. There is a free plan, and an API and MCP server connect the library to other creative tools.",
+    category: "asset-management",
+    tags: ["film stills","cinematography","moodboards","lookbooks","visual search","mcp"],
+    url: "https://framethrower.ai",
+    pricing: "freemium",
+    featured: false,
+    logo: "🎞️",
+    domain: "framethrower.ai",
+    pros: [
+          "Search by text, image, color or script",
+          "Lookbooks and PDF boards for pitches",
+          "Free plan with no card required",
+          "API and MCP server for creative workflows"
+    ],
+    cons: [
+          "Stills are references and are not licensed for reuse",
+          "Full features require a paid plan",
+          "Few independent reviews of search quality"
+    ],
+    useCases: [
+          "Director building a lookbook for a pitch",
+          "Cinematographer researching lighting references",
+          "Agency creative gathering visual direction"
+    ],
+  },
 ];
