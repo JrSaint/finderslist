@@ -1101,4 +1101,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Passing a one-time code or note between devices privately"
     ],
   },
+  {
+    slug: "sub-superscript",
+    name: "Sub & Superscript",
+    tagline: "Convert text to copy-ready Unicode superscript, subscript, tiny text and small caps",
+    description: "Sub & Superscript is a free browser tool that turns ordinary text into Unicode superscript, subscript, tiny text and small caps you can paste where rich formatting is not available. It suits students, writers and designers who need notation such as x² or H₂O in plain-text fields. It also tells you when a character has no Unicode equivalent rather than silently swapping it.",
+    category: "note-taking",
+    tags: ["unicode","superscript","subscript","text converter","small caps","free tool"],
+    url: "https://subsuperscript.com/",
+    pricing: "free",
+    featured: false,
+    logo: "🔡",
+    domain: "subsuperscript.com",
+    pros: [
+          "Free with no account required",
+          "Converts instantly with a copy button",
+          "Flags characters that Unicode does not support",
+          "Dedicated modes for formulas and tiny text"
+    ],
+    cons: [
+          "Unicode lacks subscript forms for many letters",
+          "Special characters can be misread by screen readers and search",
+          "Single-purpose utility"
+    ],
+    useCases: [
+          "Pasting exponents or chemical formulas into plain-text fields",
+          "Adding small text to social media bios and posts",
+          "Writing footnote markers where formatting is stripped"
+    ],
+  },
 ];
