@@ -660,4 +660,33 @@ export const ELEARNING_TOOLS: ElearningTool[] = [
           "Tracking accuracy across difficulty levels"
     ],
   },
+  {
+    slug: "nursevi",
+    name: "Nursevi",
+    tagline: "Care-plan builder that helps nursing students explain their reasoning",
+    description: "Nursevi helps nursing students and nurses turn case details into an editable care plan. It links cues and priorities to goals, interventions, rationales and evaluation, so each step can be explained and checked. AI suggestions need to be verified against the patient context and approved references, and the site says it does not replace professional judgment.",
+    category: "microlearning",
+    tags: ["nursing","care plans","nursing students","clinical reasoning","study tool"],
+    url: "https://nursevi.soliceapp.ai/",
+    pricing: "paid",
+    featured: false,
+    logo: "🩺",
+    domain: "nursevi.soliceapp.ai",
+    pros: [
+          "Shows the reasoning behind each intervention",
+          "Plans stay editable",
+          "Prompts users to verify AI suggestions",
+          "Free checklist and tools on the site"
+    ],
+    cons: [
+          "Pricing is not shown on the website",
+          "The app is for iPhone",
+          "Not a substitute for clinical judgment or local policy"
+    ],
+    useCases: [
+          "Nursing student drafting a care-plan assignment",
+          "Reviewing how interventions link to goals",
+          "Preparing to explain a plan to an instructor"
+    ],
+  },
 ];
