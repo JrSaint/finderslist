@@ -703,4 +703,33 @@ export const SOCIAL_MEDIA_TOOLS: SocialMediaTool[] = [
           "Agency keeping client short-form posting consistent across platforms"
     ],
   },
+  {
+    slug: "socialecho",
+    name: "SocialEcho",
+    tagline: "Schedule posts, manage replies and track analytics across social networks",
+    description: "SocialEcho is a social media management workspace that brings publishing, a unified inbox, social listening and analytics together across networks including TikTok, YouTube, Instagram, Facebook, X and Pinterest. AI helps with content and replies, and posting goes through official platform APIs. The free plan covers one account, with paid plans from about $15 a month on yearly billing.",
+    category: "scheduling-publishing",
+    tags: ["social media management","scheduling","unified inbox","social listening","analytics","ai content"],
+    url: "https://www.socialecho.net/",
+    pricing: "freemium",
+    featured: false,
+    logo: "📣",
+    domain: "socialecho.net",
+    pros: [
+          "Publishing, inbox and analytics in one workspace",
+          "Free plan for a single account",
+          "Uses official platform APIs",
+          "Paid plans cost less than many larger suites"
+    ],
+    cons: [
+          "Very few independent reviews",
+          "Published prices differ between sources, so confirm before buying",
+          "Free plan is limited to one social account"
+    ],
+    useCases: [
+          "Small team managing several brand accounts",
+          "Seller answering comments from one inbox",
+          "Marketer tracking competitors alongside their own posts"
+    ],
+  },
 ];
