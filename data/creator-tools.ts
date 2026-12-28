@@ -1064,4 +1064,33 @@ export const CREATOR_TOOLS: CreatorTool[] = [
           "Handwritten reveal on a personal website"
     ],
   },
+  {
+    slug: "berryviral",
+    name: "BerryViral",
+    tagline: "AI feedback and redesigns for YouTube thumbnails and titles",
+    description: "BerryViral scores YouTube thumbnails and titles for clickability and suggests specific fixes to color, lighting and text. It can apply that feedback to produce a revised thumbnail, or generate thumbnail concepts and titles from an uploaded video. New accounts get three free credits, and subscriptions start at $15 a month.",
+    category: "creator-platforms",
+    tags: ["youtube","thumbnails","click-through rate","video titles","ai feedback"],
+    url: "https://berryviral.com/",
+    pricing: "paid",
+    featured: false,
+    logo: "🍓",
+    domain: "berryviral.com",
+    pros: [
+          "Specific feedback rather than only a score",
+          "Can apply its own suggestions to a thumbnail",
+          "Generates concepts and titles from a video",
+          "Free credits to test it"
+    ],
+    cons: [
+          "Scores are predictions, not live A/B test results",
+          "Accuracy claims are not backed by published data",
+          "Monthly plan limits the number of reviews"
+    ],
+    useCases: [
+          "Checking a thumbnail before publishing",
+          "Improving older videos with weak click-through",
+          "Generating starting ideas for a new upload"
+    ],
+  },
 ];
