@@ -1217,4 +1217,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Mac user who finds Stage Manager too limited"
     ],
   },
+  {
+    slug: "snapling",
+    name: "Snapling",
+    tagline: "Mac screenshot tool with OCR, GIF recording and searchable capture history",
+    description: "Snapling is a macOS screenshot utility covering region, window and scrolling capture, GIF recording and on-device text recognition. It also keeps clipboard history and a searchable library of past captures, with translation and a background canvas for presentation. The free tier limits the capture library to 50 items, and Pro is a one-time $29 license for three devices.",
+    category: "automation",
+    tags: ["screenshots","mac","ocr","gif recorder","scrolling capture","clipboard history"],
+    url: "https://getsnapling.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "📸",
+    domain: "getsnapling.com",
+    pros: [
+          "One-time Pro license covers three devices",
+          "Text recognition runs locally",
+          "Scrolling capture and GIF recording included",
+          "Searchable history of past captures"
+    ],
+    cons: [
+          "Mac only",
+          "Free capture library is capped at 50 items",
+          "New product with few independent reviews"
+    ],
+    useCases: [
+          "Support agent capturing and annotating steps",
+          "Writer copying text out of an image",
+          "Designer finding a screenshot taken weeks ago"
+    ],
+  },
 ];
