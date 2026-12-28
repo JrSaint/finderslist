@@ -3022,4 +3022,33 @@ export const TOOLS: Tool[] = [
           "Testing how one script sounds in different languages"
     ],
   },
+  {
+    slug: "pepys",
+    name: "Pepys",
+    tagline: "Pay-as-you-go audio and video transcription with search, chat, API and MCP access",
+    description: "Pepys turns audio and video into speaker-labelled, timestamped transcripts with automatic detection across more than 99 languages. You can search transcripts, ask questions in chat, summarize, translate and export. Pricing is pay-as-you-go from $0.85 per hour with credits that do not expire, and a REST API and MCP server connect it to developer workflows and AI assistants.",
+    category: "video-audio",
+    tags: ["transcription","speech to text","mcp","api","pay-as-you-go","meeting notes"],
+    url: "https://pepys.co/",
+    pricing: "freemium",
+    featured: false,
+    logo: "📝",
+    domain: "pepys.co",
+    pros: [
+          "No subscription, and credits never expire",
+          "60 free minutes with no card required",
+          "Speaker labels and timestamps included",
+          "REST API and MCP server for automation"
+    ],
+    cons: [
+          "Accuracy varies with audio quality and language",
+          "Audio must be uploaded to a cloud service",
+          "Newer product with few independent reviews"
+    ],
+    useCases: [
+          "Transcribing occasional interviews without a monthly plan",
+          "Letting an AI assistant transcribe files through MCP",
+          "Searching and questioning a library of recordings"
+    ],
+  },
 ];
