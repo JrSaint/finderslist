@@ -766,4 +766,33 @@ export const ECOMMERCE_TOOLS: EcommerceTool[] = [
           "Store owner testing products without holding stock"
     ],
   },
+  {
+    slug: "cartrevival",
+    name: "CartRevival",
+    tagline: "Free abandoned cart recovery for WooCommerce by email and WhatsApp",
+    description: "CartRevival is an open-source WooCommerce plugin that shows carts as they fill and follows up on the ones left behind. The free core includes a three-step recovery email series, exit-intent and early-capture popups, and a WhatsApp reminder. An optional Pro add-on, at $6 a month or $99.99 for life, extends the WhatsApp sequence.",
+    category: "analytics",
+    tags: ["woocommerce","abandoned cart","wordpress plugin","email recovery","whatsapp","open source"],
+    url: "https://cartrevival.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "🛒",
+    domain: "cartrevival.com",
+    pros: [
+          "Free core with no cart limits",
+          "Three-step recovery emails included",
+          "Open source and listed on WordPress.org",
+          "Lifetime option for the Pro add-on"
+    ],
+    cons: [
+          "Small user base, with about 40 active installs",
+          "Free WhatsApp use is limited to one reminder",
+          "WooCommerce only"
+    ],
+    useCases: [
+          "Small WooCommerce store recovering lost sales",
+          "Shop owner seeing live carts in the dashboard",
+          "Merchant adding WhatsApp follow-up to email"
+    ],
+  },
 ];
