@@ -1159,4 +1159,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Extracting Arabic or English text from a scan"
     ],
   },
+  {
+    slug: "whiteboard-endless-ai",
+    name: "Whiteboard by Endless AI",
+    tagline: "Cross-platform whiteboard for teaching, coaching and PDF annotation",
+    description: "Whiteboard by Endless AI is a visual workspace for teachers, tutors, coaches and students. You can write by hand or type, work on pages or an infinite canvas, and import PDFs and images to annotate, with sports tactics boards included for coaches. It runs on iPhone, iPad, Android, Mac, Windows and Linux, and is free to download with optional paid features.",
+    category: "note-taking",
+    tags: ["whiteboard","pdf annotation","teaching","tutoring","infinite canvas","sports tactics"],
+    url: "https://endlessai.org/en-US/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🖊️",
+    domain: "endlessai.org",
+    pros: [
+          "Runs on mobile, tablet and desktop, including Linux",
+          "Imports and annotates PDFs and images",
+          "Page-based or infinite canvas modes",
+          "Tactics boards for sports coaching"
+    ],
+    cons: [
+          "Prices for paid features are not shown on the website",
+          "Paid features vary by platform",
+          "Less suited to large-team collaboration than Miro or FigJam"
+    ],
+    useCases: [
+          "Tutor working through math problems with a student",
+          "Teacher annotating a PDF worksheet on a projector",
+          "Coach drawing plays before a match"
+    ],
+  },
 ];
