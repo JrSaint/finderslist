@@ -3109,4 +3109,33 @@ export const TOOLS: Tool[] = [
           "Testing which text format suits you"
     ],
   },
+  {
+    slug: "ai-manga-translator",
+    name: "AI Manga Translator",
+    tagline: "Translate manga pages and PDFs while keeping the original layout",
+    description: "AI Manga Translator reads the text on uploaded manga pages, translates it and places the result back into the speech bubbles. It accepts JPG, PNG, WebP and PDF files. New accounts get 10 free credits, enough for one page, and further pages use credits from a subscription or pack, with failed jobs refunded.",
+    category: "image",
+    tags: ["manga translation","ocr","comics","image translation","pdf"],
+    url: "https://aimangatranslator.app/",
+    pricing: "freemium",
+    featured: false,
+    logo: "💬",
+    domain: "aimangatranslator.app",
+    pros: [
+          "Places translated text back into speech bubbles",
+          "Handles images and PDFs",
+          "Credits refunded when a job fails",
+          "No card required for the free credits"
+    ],
+    cons: [
+          "Free credits cover only one page",
+          "Machine translation can miss tone and wordplay",
+          "Per-page credits add up for full volumes"
+    ],
+    useCases: [
+          "Reading an untranslated manga page",
+          "Producing a first-pass translation to edit",
+          "Checking whether a series is worth translating in full"
+    ],
+  },
 ];
