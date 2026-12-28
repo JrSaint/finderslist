@@ -1275,4 +1275,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Bilingual team working in Spanish and English"
     ],
   },
+  {
+    slug: "flytivy-ai-planner",
+    name: "Flytivy AI Planner",
+    tagline: "Windows planner that turns tasks and deadlines into a daily or weekly schedule",
+    description: "Flytivy AI Planner is a Windows app that builds a day or week plan from your tasks, priorities and deadlines, and reworks it when things change. It includes a Gantt timeline, focus mode and an AI coach. Manual tasks, calendar views and alarms are free, while AI credits are free only for the first two months, with Pro at $7.99 a month.",
+    category: "ai-productivity",
+    tags: ["ai planner","windows app","scheduling","gantt","task management"],
+    url: "https://powercm-software.com/flytivyplanner/",
+    pricing: "freemium",
+    featured: false,
+    logo: "📆",
+    domain: "powercm-software.com",
+    pros: [
+          "Replans the day when priorities change",
+          "Manual planning features do not use credits",
+          "Gantt timeline for deadlines",
+          "Available from the Microsoft Store"
+    ],
+    cons: [
+          "Free AI credits stop after two months",
+          "Windows only",
+          "Google Calendar sync requires the top plan"
+    ],
+    useCases: [
+          "Freelancer planning a week around deadlines",
+          "Office worker reshuffling a day after a meeting runs over",
+          "Windows user wanting a desktop alternative to web planners"
+    ],
+  },
 ];
