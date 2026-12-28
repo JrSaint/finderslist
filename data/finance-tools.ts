@@ -665,4 +665,33 @@ export const FINANCE_TOOLS: FinanceTool[] = [
     priceCurrency: "USD",
     lastReviewed: "2026-06-11",
   },
+  {
+    slug: "briefrate",
+    name: "BriefRate",
+    tagline: "Free calculator that turns hourly estimates into fixed project prices",
+    description: "BriefRate is a free pricing calculator from Hollin Labs for freelancers who quote fixed-price projects. It converts an hourly estimate into a project price and adds a deliberate buffer for revisions and unclear scope. The calculator needs no signup, and an optional $9 kit adds a scope generator, templates and a checklist.",
+    category: "invoicing",
+    tags: ["freelance pricing","project quotes","calculator","scope buffer","free tool"],
+    url: "https://hollinlabs.com/briefrate",
+    pricing: "freemium",
+    featured: false,
+    logo: "🧮",
+    domain: "hollinlabs.com",
+    pros: [
+          "Free calculator with no signup",
+          "Builds in a buffer for revisions and scope risk",
+          "Quick way to sense-check a quote",
+          "Optional extras are a one-time $9"
+    ],
+    cons: [
+          "Does not create invoices or proposals",
+          "Templates and scope tools are paid",
+          "Results depend on your own hour estimates"
+    ],
+    useCases: [
+          "Freelancer pricing a fixed-fee project",
+          "Designer allowing for extra revision rounds",
+          "New contractor moving away from hourly billing"
+    ],
+  },
 ];
