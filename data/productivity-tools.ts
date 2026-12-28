@@ -1130,4 +1130,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Writing footnote markers where formatting is stripped"
     ],
   },
+  {
+    slug: "anyfyle",
+    name: "AnyFyle",
+    tagline: "Free browser-based tools for PDFs, images, video, OCR and archives",
+    description: "AnyFyle is a free collection of online file tools covering PDF editing and conversion, images, video and audio, OCR, archives, QR codes and small developer utilities. Most tools process files in the browser rather than uploading them, and there is no account or paid tier. The site is supported by ads and available in English and Arabic, including Arabic OCR.",
+    category: "automation",
+    tags: ["pdf tools","file conversion","ocr","image tools","browser-based","arabic"],
+    url: "https://anyfyle.com",
+    pricing: "free",
+    featured: false,
+    logo: "🗂️",
+    domain: "anyfyle.com",
+    pros: [
+          "Free with no account or watermark",
+          "Most tools process files locally in the browser",
+          "Broad coverage across PDF, image, video and archives",
+          "English and Arabic interface with Arabic OCR"
+    ],
+    cons: [
+          "Ad-supported",
+          "Not every tool runs entirely on your device",
+          "Large video files are limited by browser memory"
+    ],
+    useCases: [
+          "Merging or compressing a PDF without uploading it",
+          "Converting images or video for a quick task",
+          "Extracting Arabic or English text from a scan"
+    ],
+  },
 ];
