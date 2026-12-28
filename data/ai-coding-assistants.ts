@@ -184,4 +184,33 @@ export const AI_CODING_TOOLS: AICodingTool[] = [
           "Security-minded engineer keeping agents away from local secrets and credential files"
     ],
   },
+  {
+    slug: "saycraft",
+    name: "SayCraft",
+    tagline: "Builds a working web prototype while your team talks through the idea",
+    description: "SayCraft listens to a product meeting and builds a web app as the discussion happens. When the meeting ends, the team has a running prototype with a shareable link and a replay of how it came together. Pro costs $4.90 a month after a three-day trial, and the $19.90 Max plan adds source code download.",
+    category: "ai-ide",
+    tags: ["prototyping","ai app builder","meetings","product teams","web apps"],
+    url: "https://saycraft.ai",
+    pricing: "paid",
+    featured: false,
+    logo: "🛠️",
+    domain: "saycraft.ai",
+    pros: [
+          "Turns discussion into something testable right away",
+          "Shareable preview link for feedback",
+          "Replay shows how the prototype developed",
+          "Low starting price"
+    ],
+    cons: [
+          "No free tier, and the trial requires a card",
+          "Source download is limited to the top plan",
+          "Prototypes need engineering work before production"
+    ],
+    useCases: [
+          "Product team exploring a feature idea live",
+          "Founder showing a client a rough version the same day",
+          "Agency turning a discovery call into a demo"
+    ],
+  },
 ];
