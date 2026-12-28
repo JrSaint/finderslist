@@ -264,4 +264,33 @@ export const AI_AGENTS_TOOLS: AIAgentsTool[] = [
           "Managers who want agent help but need sign-off on any system changes"
     ],
   },
+  {
+    slug: "orkas",
+    name: "Orkas",
+    tagline: "Open-source desktop app that coordinates a team of AI agents from one chat",
+    description: "Orkas is an open-source, local-first desktop app for macOS and Windows that runs several AI agents under a coordinating Commander. You describe a goal in one chat, and the Commander plans the work and assigns specialist agents in parallel or in sequence. The app is free with welcome credits, and paid plans add more credits for hosted AI.",
+    category: "autonomous-agents",
+    tags: ["ai agents","open source","desktop app","multi-agent","local-first"],
+    url: "https://orkas.ai/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🐋",
+    domain: "orkas.ai",
+    pros: [
+          "Open source under the MIT license",
+          "Runs as a desktop app on macOS and Windows",
+          "One chat controls several agents",
+          "Free to download with starter credits"
+    ],
+    cons: [
+          "Hosted AI use depends on credits",
+          "No Linux version is advertised",
+          "Agent output still needs review"
+    ],
+    useCases: [
+          "Splitting a research task across several agents",
+          "Running agents from the desktop instead of a web service",
+          "Developer exploring an open-source multi-agent app"
+    ],
+  },
 ];
