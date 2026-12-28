@@ -909,4 +909,33 @@ export const SECURITY_TOOLS: SecurityTool[] = [
           "Blocking agents from reading secrets or force-pushing"
     ],
   },
+  {
+    slug: "passwordseguro",
+    name: "PasswordSeguro",
+    tagline: "Free Spanish-language password generator that runs in your browser",
+    description: "PasswordSeguro is a free password generator for Spanish speakers. You choose the length and character types or start from presets such as Wi-Fi passwords and PINs, and the site says passwords are created in your browser and never sent to its servers. It only generates passwords, so you still need a password manager to store them.",
+    category: "password-managers",
+    tags: ["password generator","spanish","strong passwords","pin generator","free tool"],
+    url: "https://www.passwordseguro.com/",
+    pricing: "free",
+    featured: false,
+    logo: "🔑",
+    domain: "passwordseguro.com",
+    pros: [
+          "Free with no account",
+          "Passwords are generated in the browser",
+          "Presets for Wi-Fi, PINs and other uses",
+          "Useful for Spanish-speaking users"
+    ],
+    cons: [
+          "Does not store or autofill passwords",
+          "Site is in Spanish",
+          "Most password managers include a generator already"
+    ],
+    useCases: [
+          "Creating a strong Wi-Fi password",
+          "Generating a random PIN",
+          "Helping a Spanish-speaking relative choose safer passwords"
+    ],
+  },
 ];
