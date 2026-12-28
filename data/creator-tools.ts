@@ -1093,4 +1093,33 @@ export const CREATOR_TOOLS: CreatorTool[] = [
           "Generating starting ideas for a new upload"
     ],
   },
+  {
+    slug: "feedcover",
+    name: "Feedcover",
+    tagline: "Social platform for Nigerian and African video, stories and newsletters",
+    description: "Feedcover is a mobile-first content platform for Nigerian and African creators and audiences. People can watch videos, read stories and newsletters, ask questions and follow creators across web, Android and iOS. For creators, it offers a regionally focused place to publish several formats under one profile.",
+    category: "creator-platforms",
+    tags: ["african creators","nigeria","social platform","newsletters","video"],
+    url: "https://feedcover.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "🌍",
+    domain: "feedcover.com",
+    pros: [
+          "Focused on African voices and topics",
+          "Supports video, stories, newsletters and questions",
+          "Available on web, Android and iOS",
+          "Follow and save features for audiences"
+    ],
+    cons: [
+          "Smaller audience than global platforms",
+          "Paid features are not explained on the homepage",
+          "Limited reach outside its core region"
+    ],
+    useCases: [
+          "Nigerian creator reaching a local audience",
+          "Writer publishing stories and newsletters together",
+          "Reader discovering African creators"
+    ],
+  },
 ];
