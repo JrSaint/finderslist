@@ -1304,4 +1304,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Windows user wanting a desktop alternative to web planners"
     ],
   },
+  {
+    slug: "briko-daily",
+    name: "Briko Daily",
+    tagline: "Android app that turns a stuck task into one small first step",
+    description: "Briko Daily is an Android app for people who know what to do but struggle to begin. You speak or type a brain dump, and it creates tasks and reminders, then suggests one small physical action to start with. A free plan includes 100 AI credits and up to ten reminders a week, and the app is not a medical treatment.",
+    category: "ai-productivity",
+    tags: ["adhd","task initiation","reminders","android app","brain dump"],
+    url: "https://taskmaster-ai-9bac1.web.app/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🧱",
+    domain: "taskmaster-ai-9bac1.web.app",
+    pros: [
+          "Focuses on getting started rather than long lists",
+          "Accepts voice or typed brain dumps",
+          "Free plan to try",
+          "Breaks big tasks into single steps"
+    ],
+    cons: [
+          "Android only",
+          "Paid plan prices are shown only in the app",
+          "Free plan limits weekly reminders"
+    ],
+    useCases: [
+          "Starting a chore you keep putting off",
+          "Turning a messy list of thoughts into tasks",
+          "Getting a call-style reminder to begin"
+    ],
+  },
 ];
