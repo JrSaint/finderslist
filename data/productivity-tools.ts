@@ -1333,4 +1333,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Getting a call-style reminder to begin"
     ],
   },
+  {
+    slug: "fast-reply",
+    name: "Fast Reply",
+    tagline: "iPhone keyboard for saved replies, shortcuts and message templates",
+    description: "Fast Reply is an iPhone keyboard for people who send the same answers all day. Type a short trigger to expand a full message, or browse your saved replies without leaving the conversation. Templates can include fill-in-the-blank fields, and Pro costs $19.99 a year or $2.99 a month after a free tier of five replies.",
+    category: "communication",
+    tags: ["text expander","iphone keyboard","saved replies","templates","customer messages"],
+    url: "https://fastreplyapp.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "⚡",
+    domain: "fastreplyapp.com",
+    pros: [
+          "Works inside any messaging app",
+          "Fill-in fields keep templates personal",
+          "Free tier needs no account",
+          "Low annual price"
+    ],
+    cons: [
+          "iPhone only",
+          "Free tier is limited to five replies",
+          "Shared team library is not available yet"
+    ],
+    useCases: [
+          "Realtor answering common listing questions",
+          "Online seller sending shipping updates",
+          "Photographer replying to booking requests"
+    ],
+  },
 ];
