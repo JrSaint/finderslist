@@ -504,4 +504,33 @@ export const AI_VIDEO_TOOLS: AIVideoTool[] = [
           "Musician testing video concepts before a shoot"
     ],
   },
+  {
+    slug: "solice",
+    name: "Solice",
+    tagline: "Turn websites, scripts and your own voice into videos you can review by scene",
+    description: "Solice creates videos from a website, script, uploaded materials and your recorded voice. You review a scene plan first, refine individual scenes and keep a reusable personal style before exporting. It suits product introductions, explainers and tutorials, with plans from $20 a month and a seven-day trial on the $49 Pro plan.",
+    category: "text-to-video",
+    tags: ["ai video","explainer videos","product videos","script to video","voice recording"],
+    url: "https://soliceapp.ai",
+    pricing: "paid",
+    featured: false,
+    logo: "☀️",
+    domain: "soliceapp.ai",
+    pros: [
+          "Starts from a website, script or existing materials",
+          "Scene plan can be reviewed before rendering",
+          "Individual scenes can be refined",
+          "Reusable style keeps videos consistent"
+    ],
+    cons: [
+          "No free plan",
+          "Monthly credits limit output",
+          "The free trial applies to the Pro plan"
+    ],
+    useCases: [
+          "Startup making a product introduction from its website",
+          "Educator turning a script into a tutorial",
+          "Creator keeping a consistent look across a channel"
+    ],
+  },
 ];
