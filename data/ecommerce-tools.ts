@@ -795,4 +795,33 @@ export const ECOMMERCE_TOOLS: EcommerceTool[] = [
           "Merchant adding WhatsApp follow-up to email"
     ],
   },
+  {
+    slug: "roas-compare",
+    name: "ROAS Compare",
+    tagline: "Free break-even ROAS calculator for comparing pricing scenarios",
+    description: "ROAS Compare helps ecommerce sellers work out how much they can afford to spend on ads before losing money on an order. Enter revenue, product, shipping and payment costs to see break-even ROAS, contribution margin and maximum cost per acquisition across up to three scenarios. It is free, needs no account and exports to CSV.",
+    category: "analytics",
+    tags: ["roas","break-even calculator","ecommerce margins","cpa","ad budget","free tool"],
+    url: "https://roascompare.com/",
+    pricing: "free",
+    featured: false,
+    logo: "⚖️",
+    domain: "roascompare.com",
+    pros: [
+          "Free with no account",
+          "Compares up to three pricing scenarios",
+          "Inputs stay in your browser",
+          "CSV and print export"
+    ],
+    cons: [
+          "Figures are entered by hand",
+          "No connection to stores or ad platforms",
+          "Shows cost thresholds, not campaign forecasts"
+    ],
+    useCases: [
+          "Checking whether a discount leaves room for ads",
+          "Setting a target CPA before launch",
+          "Comparing the effect of supplier price changes"
+    ],
+  },
 ];
