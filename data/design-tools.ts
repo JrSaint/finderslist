@@ -1133,4 +1133,33 @@ export const DESIGN_TOOLS: DesignTool[] = [
           "Cleaning up a picture for a social post"
     ],
   },
+  {
+    slug: "svg-ai",
+    name: "SVG AI",
+    tagline: "Generate editable SVG icons, logos and illustrations from a prompt",
+    description: "SVG AI creates vector graphics from a text prompt or a reference image and lets you refine them with follow-up instructions. The output is editable SVG, which suits icons, logos and web illustrations better than flat images. Signup credits let you try generating, but downloading SVG files requires paid access, with plans from $19 a month.",
+    category: "graphic-design",
+    tags: ["svg","vector graphics","ai icons","logo design","illustration"],
+    url: "https://www.svgai.org/",
+    pricing: "paid",
+    featured: false,
+    logo: "🔷",
+    domain: "svgai.org",
+    pros: [
+          "Produces editable vector files",
+          "Accepts reference images as well as text",
+          "Follow-up prompts refine a design",
+          "Free credits to preview results"
+    ],
+    cons: [
+          "SVG export requires payment",
+          "Credit limits apply to each plan",
+          "Complex artwork may need cleanup in a vector editor"
+    ],
+    useCases: [
+          "Developer generating a set of web icons",
+          "Founder exploring logo ideas",
+          "Marketer creating a simple illustration for a landing page"
+    ],
+  },
 ];
