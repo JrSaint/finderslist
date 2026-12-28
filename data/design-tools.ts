@@ -1017,4 +1017,33 @@ export const DESIGN_TOOLS: DesignTool[] = [
           "Splitting a poster into printable tiles"
     ],
   },
+  {
+    slug: "avifcrate",
+    name: "AVIFCrate",
+    tagline: "Convert AVIF images to JPG, PNG or WebP locally in your browser",
+    description: "AVIFCrate converts AVIF images into more widely supported formats without uploading them. It handles batches, with controls for quality, size, rotation and background color, and packages results as a ZIP. The current release is free, with no subscriptions or credits.",
+    category: "asset-management",
+    tags: ["avif","image converter","jpg","batch conversion","browser-based","privacy"],
+    url: "https://avifcrate.com/",
+    pricing: "free",
+    featured: false,
+    logo: "🗃️",
+    domain: "avifcrate.com",
+    pros: [
+          "Images stay on your device",
+          "Batch conversion with ZIP download",
+          "Quality, resize and background controls",
+          "Free with no credits or subscription"
+    ],
+    cons: [
+          "Focused on AVIF source files",
+          "Large batches depend on your device's memory",
+          "Not a full image editor"
+    ],
+    useCases: [
+          "Opening AVIF downloads in older software",
+          "Preparing web images for a client who needs JPG",
+          "Converting a folder of images privately"
+    ],
+  },
 ];
