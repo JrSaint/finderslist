@@ -737,4 +737,33 @@ export const ECOMMERCE_TOOLS: EcommerceTool[] = [
           "Setting a minimum price that still breaks even"
     ],
   },
+  {
+    slug: "jst-fulfill",
+    name: "JST Fulfill",
+    tagline: "Product sourcing, quality checks and order fulfillment for Shopify sellers",
+    description: "JST Fulfill is a sourcing and fulfillment agent for Shopify and ecommerce sellers, shipping from warehouses in China and the US. It handles product sourcing, quality checks, custom packaging, blind dropshipping and tracking, with orders synced from your store. There is no monthly platform fee, and product and shipping costs are quoted per order.",
+    category: "dropshipping",
+    tags: ["dropshipping","fulfillment","product sourcing","shopify","print on demand"],
+    url: "https://jstfulfill.com/",
+    pricing: "paid",
+    featured: false,
+    logo: "📦",
+    domain: "jstfulfill.com",
+    pros: [
+          "No monthly platform fee",
+          "Sourcing and quality checks in the same service",
+          "Warehouses in both China and the US",
+          "Order sync through a Shopify app"
+    ],
+    cons: [
+          "Costs are quoted rather than published",
+          "The Shopify app is new, with no reviews yet",
+          "Delivery from China can be slower than local suppliers"
+    ],
+    useCases: [
+          "Dropshipper replacing marketplace suppliers",
+          "Shopify seller adding custom packaging",
+          "Store owner testing products without holding stock"
+    ],
+  },
 ];
