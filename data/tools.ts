@@ -3080,4 +3080,33 @@ export const TOOLS: Tool[] = [
           "Exploring makeup or hair color directions"
     ],
   },
+  {
+    slug: "adhd-reading",
+    name: "ADHD Reading",
+    tagline: "Chrome extension with focus highlighting and typography presets for easier reading",
+    description: "ADHD Reading is a Chrome extension that restyles web pages for people who find long text hard to stay with. It offers bolded word beginnings, semantic emphasis, focus highlighting and typography presets, with core modes free and fuller controls in a Pro tier. It is a reading aid rather than a treatment, and how much these formats help varies from person to person.",
+    category: "productivity",
+    tags: ["adhd","reading","chrome extension","focus","accessibility","typography"],
+    url: "https://adhdreading.org/",
+    pricing: "freemium",
+    featured: false,
+    logo: "📖",
+    domain: "adhdreading.org",
+    pros: [
+          "Core reading modes are free",
+          "Works on ordinary web pages in Chrome",
+          "Several emphasis styles to try",
+          "Adjustable typography presets"
+    ],
+    cons: [
+          "Evidence that bolded-text reading improves comprehension is limited",
+          "Full controls require Pro",
+          "Chrome only"
+    ],
+    useCases: [
+          "Staying focused on long articles",
+          "Restyling dense documentation for easier scanning",
+          "Testing which text format suits you"
+    ],
+  },
 ];
