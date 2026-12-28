@@ -1246,4 +1246,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Designer finding a screenshot taken weeks ago"
     ],
   },
+  {
+    slug: "borative",
+    name: "Borative",
+    tagline: "Tasks, notes, chat and project timelines in one workspace for small teams",
+    description: "Borative is a web workspace that keeps tasks, subtasks, notes, chat and planning boards together for small teams. Team plans add Project Hub, with phases, dependencies and Gantt timelines. Solo costs $2.99 a month and Teams $6 per seat, both after a 7-day trial, and the interface is available in English, Spanish and Portuguese.",
+    category: "project-management",
+    tags: ["task management","team chat","notes","gantt","small teams","multilingual"],
+    url: "https://www.borative.com/",
+    pricing: "paid",
+    featured: false,
+    logo: "🗒️",
+    domain: "borative.com",
+    pros: [
+          "Tasks, notes and chat in one place",
+          "Low entry price for solo users",
+          "Gantt planning included on team plans",
+          "English, Spanish and Portuguese interface"
+    ],
+    cons: [
+          "No permanent free plan, only a 7-day trial",
+          "Solo plan is limited to 100 tasks",
+          "AI assistant is a separate credit-based add-on"
+    ],
+    useCases: [
+          "Small team replacing separate chat and task apps",
+          "Freelancer organizing client work cheaply",
+          "Bilingual team working in Spanish and English"
+    ],
+  },
 ];
