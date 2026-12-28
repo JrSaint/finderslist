@@ -3167,4 +3167,33 @@ export const TOOLS: Tool[] = [
           "Personal touch for a wedding or retirement party"
     ],
   },
+  {
+    slug: "text-remover",
+    name: "Text Remover",
+    tagline: "Remove text, objects and backgrounds from images with AI",
+    description: "Text Remover is a browser tool that erases unwanted text from images and fills in the area behind it. You brush over what should go, and separate workflows handle objects, subtitles and backgrounds. The free plan allows ten edits a day, with faster priority plans from $29.90 for 30 days, and it should only be used on images you have the right to edit.",
+    category: "image",
+    tags: ["text removal","object removal","background removal","inpainting","photo editing"],
+    url: "https://text-remover.org",
+    pricing: "freemium",
+    featured: false,
+    logo: "🧼",
+    domain: "text-remover.org",
+    pros: [
+          "Free plan with ten edits a day",
+          "Brush mask gives control over what is removed",
+          "Separate workflows for text, objects and backgrounds",
+          "Works in the browser"
+    ],
+    cons: [
+          "Paid plans are expensive for occasional use",
+          "Free use is limited to five edits an hour",
+          "Complex backgrounds may need retouching"
+    ],
+    useCases: [
+          "Cleaning date stamps from your own photos",
+          "Removing old text from a graphic before reuse",
+          "Tidying product images for a listing"
+    ],
+  },
 ];
