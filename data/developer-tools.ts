@@ -1234,4 +1234,33 @@ export const DEVELOPER_TOOLS: DeveloperTool[] = [
           "Office manager keeping an eye on a handful of critical devices for free"
     ],
   },
+  {
+    slug: "m3u8-player",
+    name: "M3U8 Player",
+    tagline: "Play and test M3U8/HLS streams in the browser with no install",
+    description: "M3U8 Player is a browser-based toolkit for HLS streams. Paste an M3U8 URL to play it immediately, or use the companion tools to merge stream segments and convert the result to MP4, WEBM or MKV locally. The player is free without registration and an optional Pro tier adds cloud playlists; use it only with streams you own or are authorized to access.",
+    category: "api-tools",
+    tags: ["hls","m3u8","video streaming","stream testing","video converter"],
+    url: "https://m3u8-player.net/",
+    pricing: "freemium",
+    featured: false,
+    logo: "📺",
+    domain: "m3u8-player.net",
+    pros: [
+          "Plays HLS streams from a pasted URL",
+          "No install or registration for the player",
+          "In-browser merging and format conversion",
+          "Embeddable player option"
+    ],
+    cons: [
+          "Not suitable for DRM-protected streams",
+          "Cross-origin restrictions can block some streams",
+          "Lacks the diagnostics of a professional stream analyzer"
+    ],
+    useCases: [
+          "Checking that an HLS stream plays before release",
+          "Converting your own HLS recording to MP4",
+          "Sharing a quick test player with a colleague"
+    ],
+  },
 ];
