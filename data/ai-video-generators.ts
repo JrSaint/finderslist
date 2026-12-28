@@ -475,4 +475,33 @@ export const AI_VIDEO_TOOLS: AIVideoTool[] = [
           "Testing short video ideas before filming"
     ],
   },
+  {
+    slug: "music-video-ai",
+    name: "Music Video AI",
+    tagline: "Turn a track into a beat-synced AI music video",
+    description: "Music Video AI is a video generator aimed at musicians. You upload a track, describe a mood or style, and refine the beat-synced draft with an AI director, a step-by-step workflow or a timeline editor. There is a free starting option, with paid plans from $39.90 a month, and you need the rights to any music you upload.",
+    category: "text-to-video",
+    tags: ["music video","ai video","beat sync","musicians","timeline editor"],
+    url: "https://musicvideoai.pro/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🎵",
+    domain: "musicvideoai.pro",
+    pros: [
+          "Built around a music track rather than a text prompt alone",
+          "Three ways to refine a draft, including a timeline",
+          "Widescreen, vertical and square export",
+          "Free option to test the workflow"
+    ],
+    cons: [
+          "Paid plans start at a relatively high $39.90 a month",
+          "We found no independent reviews",
+          "Commercial rights vary by asset, so check the terms"
+    ],
+    useCases: [
+          "Independent artist making a visual for a new release",
+          "Producer creating vertical clips to promote a track",
+          "Musician testing video concepts before a shoot"
+    ],
+  },
 ];
