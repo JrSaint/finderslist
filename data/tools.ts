@@ -2993,4 +2993,33 @@ export const TOOLS: Tool[] = [
           "Real estate agents and designers producing quick concept visuals"
     ],
   },
+  {
+    slug: "sayvocal",
+    name: "SayVocal",
+    tagline: "Compare AI voices on the same script and download MP3 voiceovers",
+    description: "SayVocal is a browser-based text-to-speech tool for short-form video creators. It generates several voices from one script so you can compare them side by side, then download the best take as an MP3. The library covers more than 300 voices across 140-plus language locales, with a small daily free allowance and paid plans from $4.90 a month.",
+    category: "video-audio",
+    tags: ["text to speech","ai voice","voiceover","tiktok","mp3"],
+    url: "https://sayvocal.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🗣️",
+    domain: "sayvocal.com",
+    pros: [
+          "Side-by-side voice comparison from one script",
+          "300+ voices across 140+ language locales",
+          "Previews are available before signing up",
+          "Low-cost entry plan at $4.90 a month"
+    ],
+    cons: [
+          "Each render is capped at 1,000 characters",
+          "Free plan is limited to three uses a day",
+          "Downloading requires an account"
+    ],
+    useCases: [
+          "Picking a voice for a TikTok or Reels script",
+          "Producing quick voiceovers for short videos",
+          "Testing how one script sounds in different languages"
+    ],
+  },
 ];
