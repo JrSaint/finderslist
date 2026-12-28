@@ -1188,4 +1188,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Coach drawing plays before a match"
     ],
   },
+  {
+    slug: "betterstage",
+    name: "BetterStage",
+    tagline: "Group Mac windows by project and switch whole workspaces across displays",
+    description: "BetterStage is a Mac window and workspace manager that groups apps, windows and layouts into Stages, then switches the whole set across every display at once. Each display can use free placement or structured tiling with panes and tabs. The free tier includes three Stages, a lifetime Pro license starts at $19.99, and AI-suggested layouts are an optional extra.",
+    category: "automation",
+    tags: ["mac","window manager","workspaces","multi-monitor","tiling","productivity"],
+    url: "https://betterstage.app",
+    pricing: "freemium",
+    featured: false,
+    logo: "🪟",
+    domain: "betterstage.app",
+    pros: [
+          "Switches an entire project setup across displays",
+          "Permanent free tier with three Stages",
+          "One-time Pro license rather than a subscription",
+          "AI layouts can be reviewed and undone"
+    ],
+    cons: [
+          "Mac only",
+          "Tiling and saved workspaces require Pro",
+          "Managed AI features cost extra each month"
+    ],
+    useCases: [
+          "Developer switching between client projects",
+          "Multi-monitor user keeping work and meetings separate",
+          "Mac user who finds Stage Manager too limited"
+    ],
+  },
 ];
