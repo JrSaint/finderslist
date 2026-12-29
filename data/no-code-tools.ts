@@ -600,4 +600,33 @@ export const NO_CODE_TOOLS: NoCodeTool[] = [
     priceCurrency: "USD",
     lastReviewed: "2026-06-19",
   },
+  {
+    slug: "ipek",
+    name: "Ipek",
+    tagline: "Desktop app that turns repetitive data tasks into workflows on your own computer",
+    description: "Ipek is a Mac and Windows app for automating repeated data work, such as combining APIs, reading PDFs and cleaning up exports. You describe the job to an AI assistant like Claude Code or Codex, which builds the workflow, and each run saves its outputs so you can inspect them. The app is free, but you need your own AI plan to build with it.",
+    category: "automation",
+    tags: ["workflow automation","data processing","desktop app","mcp","claude code","pdf extraction"],
+    url: "https://ipek.run/",
+    pricing: "free",
+    featured: false,
+    logo: "🧵",
+    domain: "ipek.run",
+    pros: [
+          "Workflows run on your own computer",
+          "No fee per task",
+          "Every step saves files you can check",
+          "Scheduled runs are supported"
+    ],
+    cons: [
+          "Requires your own Claude Code, Codex or similar AI plan",
+          "Automations run only while the app is open and the computer is awake",
+          "Server and webhook runs are not available yet"
+    ],
+    useCases: [
+          "Merging weekly exports from several systems",
+          "Pulling fields from a folder of PDFs",
+          "Founder automating a routine operations report"
+    ],
+  },
 ];
