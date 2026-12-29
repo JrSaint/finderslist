@@ -3312,4 +3312,33 @@ export const TOOLS: Tool[] = [
           "Drafting responses for a long Google Form"
     ],
   },
+  {
+    slug: "manga-ai",
+    name: "Manga AI",
+    tagline: "Turn a story or script into editable manga pages with recurring characters",
+    description: "Manga AI converts a written story into manga pages with panels, dialogue and speech bubbles that stay editable afterward. Character profiles help keep faces and outfits consistent between pages, and finished work exports as PNG or a long strip. Projects and characters are free to set up, but image generation uses credits, with plans from $9 a month.",
+    category: "image",
+    tags: ["manga","comics","ai art","storytelling","character consistency"],
+    url: "https://mangaai.me",
+    pricing: "freemium",
+    featured: false,
+    logo: "📖",
+    domain: "mangaai.me",
+    pros: [
+          "Panels and dialogue stay editable",
+          "Character profiles for consistency",
+          "Exports pages or a long strip",
+          "Published content policy"
+    ],
+    cons: [
+          "Image generation requires credits",
+          "No clear free generation allowance",
+          "Refunds are reviewed case by case"
+    ],
+    useCases: [
+          "Writer turning a short story into a manga draft",
+          "Artist testing page layouts before drawing",
+          "Creator making a vertical strip for social media"
+    ],
+  },
 ];
