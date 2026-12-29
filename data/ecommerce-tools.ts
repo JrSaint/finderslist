@@ -853,4 +853,33 @@ export const ECOMMERCE_TOOLS: EcommerceTool[] = [
           "Showing a notice where a product is not sold"
     ],
   },
+  {
+    slug: "bl-bulk-product-image-uploader",
+    name: "BL Bulk Product Image Uploader",
+    tagline: "Match and upload product images in bulk by SKU, product ID or handle",
+    description: "BL Bulk Product Image Uploader matches image filenames to products by SKU, ID or handle, then uploads them in one pass. It supports JPEG, PNG, GIF and WebP files and is available for Shopify, with versions listed for other store platforms. The free Shopify plan covers 30 images, and unlimited use costs $3.99 a month.",
+    category: "inventory",
+    tags: ["shopify app","product images","bulk upload","sku","catalog management"],
+    url: "https://backlip.com/product/bl-bulk-product-image-uploader-smart-batch-image-upload-tool-for-shopify/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🏷️",
+    domain: "backlip.com",
+    pros: [
+          "Matches images by SKU, ID or handle",
+          "Unlimited plan costs $3.99 a month",
+          "Supports common image formats",
+          "Drag-and-drop upload on Shopify"
+    ],
+    cons: [
+          "Free plan stops at 30 images",
+          "Depends on consistent file names",
+          "Few reviews, and features vary by platform"
+    ],
+    useCases: [
+          "Adding photos to a new product catalog",
+          "Replacing images after a reshoot",
+          "Moving a store to a new platform"
+    ],
+  },
 ];
