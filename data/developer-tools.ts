@@ -1350,4 +1350,33 @@ export const DEVELOPER_TOOLS: DeveloperTool[] = [
           "Keeping an audit log of agent tool calls"
     ],
   },
+  {
+    slug: "gugudata-ai",
+    name: "GuGuData.AI",
+    tagline: "Japanese company checks and document extraction through an API or MCP server",
+    description: "GuGuData.AI helps developers check Japanese companies against corporate, invoice and business registries, with sanctions screening against OFAC, BIS and UN lists. It also converts public web pages and Japanese PDFs into Markdown or JSON. Access is through a REST API, CSV batches or a remote MCP server, paid from a credit balance with a free plan.",
+    category: "api-tools",
+    tags: ["japan","corporate registry","sanctions screening","document extraction","mcp"],
+    url: "https://www.gugudata.ai/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🗾",
+    domain: "gugudata.ai",
+    pros: [
+          "Several Japanese registries in one API",
+          "Remote MCP server for AI assistants",
+          "CSV batches for non-developers",
+          "Templates for Dify and n8n"
+    ],
+    cons: [
+          "Mainly useful for work involving Japan",
+          "Plan prices were not visible on the pages we checked",
+          "Results support compliance work but do not replace it"
+    ],
+    useCases: [
+          "Verifying a Japanese supplier's registration details",
+          "Checking invoice numbers in bulk",
+          "Extracting data from Japanese PDFs"
+    ],
+  },
 ];
