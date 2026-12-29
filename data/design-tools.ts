@@ -1220,4 +1220,33 @@ export const DESIGN_TOOLS: DesignTool[] = [
           "Host sharing a guest WiFi login"
     ],
   },
+  {
+    slug: "crochet-tapestry-pattern-maker",
+    name: "Crochet Tapestry Pattern Maker",
+    tagline: "Turn a photo into a tapestry crochet chart sized to your own gauge",
+    description: "Crochet Tapestry Pattern Maker converts an image into a single-crochet color chart based on your finished width and your stitch and row gauge. You can use 2 to 10 colors, clean up stray stitches and follow written instructions row by row. Basic charts are free without an account, and larger tiled PDFs cost a one-time $4.99 per pattern.",
+    category: "graphic-design",
+    tags: ["crochet","tapestry crochet","pattern maker","craft charts","image to chart"],
+    url: "https://crochetchartmaker.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🧶",
+    domain: "crochetchartmaker.com",
+    pros: [
+          "Uses separate stitch and row gauge",
+          "Free chart exports have no watermark",
+          "Written row-by-row instructions",
+          "Images stay in the browser"
+    ],
+    cons: [
+          "Multi-page PDFs require payment",
+          "Limited to 10 colors",
+          "Detailed photos may still need simplifying"
+    ],
+    useCases: [
+          "Making a pet portrait wall hanging",
+          "Charting a logo for a crochet bag",
+          "Seller preparing a printable pattern"
+    ],
+  },
 ];
