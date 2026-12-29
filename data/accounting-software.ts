@@ -337,4 +337,33 @@ export const ACCOUNTING_TOOLS: AccountingTool[] = [
           "Accountant handling client bank files without uploading them to a third-party server"
     ],
   },
+  {
+    slug: "ledger-file-lab",
+    name: "Ledger File Lab",
+    tagline: "View QBO, OFX and QFX bank files and convert them to Excel or CSV in your browser",
+    description: "Ledger File Lab opens QuickBooks Web Connect, OFX and QFX bank files so you can search transactions and export them to Excel or CSV. It highlights duplicate transaction IDs and can also build a QBO file from a bank CSV. The site says files are processed in the browser, and it is not affiliated with Intuit.",
+    category: "bookkeeping",
+    tags: ["qbo converter","ofx","bank transactions","csv","excel","quickbooks"],
+    url: "https://ledgerfilelab.com/",
+    pricing: "free",
+    featured: false,
+    logo: "🧮",
+    domain: "ledgerfilelab.com",
+    pros: [
+          "Bank files stay in the browser, according to the site",
+          "Flags duplicate transaction IDs",
+          "Converts in both directions",
+          "Previews transactions before export"
+    ],
+    cons: [
+          "Homepage does not state pricing or limits",
+          "No operator is named on the homepage",
+          "File converter only, not accounting software"
+    ],
+    useCases: [
+          "Bookkeeper opening a client's QBO file in Excel",
+          "Turning a bank CSV into a file for QuickBooks import",
+          "Checking a download for duplicate transactions"
+    ],
+  },
 ];
