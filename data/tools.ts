@@ -3457,4 +3457,33 @@ export const TOOLS: Tool[] = [
           "Book club preparing discussion questions"
     ],
   },
+  {
+    slug: "ai-slop-detector",
+    name: "AI Slop Detector",
+    tagline: "Free browser check for phrases and patterns that make writing sound like AI",
+    description: "AI Slop Detector scores pasted text for habits common in AI writing, such as template phrases, repeated openers, heavy dash use and uniform sentence rhythm. It runs in the browser, and the site says nothing is uploaded. For images it offers a checklist of visual clues to inspect yourself, not an automatic verdict.",
+    category: "writing",
+    tags: ["ai detection","writing check","editing","browser-based","free tool"],
+    url: "https://aislopdetector.net/",
+    pricing: "free",
+    featured: false,
+    logo: "🧹",
+    domain: "aislopdetector.net",
+    pros: [
+          "Free with no stated limits",
+          "Text stays in the browser",
+          "Points to specific patterns you can edit",
+          "Says its score is evidence, not proof"
+    ],
+    cons: [
+          "Rule-based scoring can flag human writing",
+          "Image check is a manual checklist",
+          "Should not be used to accuse someone of using AI"
+    ],
+    useCases: [
+          "Editing a draft that sounds generic",
+          "Checking blog copy before publishing",
+          "Learning which phrases to avoid"
+    ],
+  },
 ];
