@@ -209,4 +209,33 @@ export const TIME_TRACKING_TOOLS: TimeTrackingTool[] = [
           "Developers logging agent work from Claude Code or Cursor"
     ],
   },
+  {
+    slug: "calcul-heure",
+    name: "Calcul Heure",
+    tagline: "Free French-language calculator for work hours, breaks and overtime",
+    description: "Calcul Heure is a free French-language site for adding up working time. It calculates hours from start and end times with breaks, totals a weekly sheet and applies French overtime tiers above 35 hours. Results can be converted to decimal hours and exported as CSV, PDF or an image without signing up.",
+    category: "freelancer",
+    tags: ["work hours calculator","overtime","timesheet","french","free tool"],
+    url: "https://calcul-heure.fr/",
+    pricing: "free",
+    featured: false,
+    logo: "🕒",
+    domain: "calcul-heure.fr",
+    pros: [
+          "Free with no signup",
+          "Built-in French overtime tiers",
+          "Weekly timesheet with export",
+          "Converts hours to decimals"
+    ],
+    cons: [
+          "Site is in French",
+          "Calculator only, with no live time tracking",
+          "Results are indicative, not legal or payroll advice"
+    ],
+    useCases: [
+          "Employee in France checking weekly overtime",
+          "Freelancer totaling hours for an invoice",
+          "Small business converting hours for payroll"
+    ],
+  },
 ];
