@@ -3370,4 +3370,33 @@ export const TOOLS: Tool[] = [
           "Testing a design before paying a deposit"
     ],
   },
+  {
+    slug: "citepod",
+    name: "CitePod",
+    tagline: "Turn pasted study notes into a short two-voice audio recap with sources",
+    description: "CitePod turns 150 to 1,500 words of study notes into a 60 to 90 second conversation between two AI voices. Each preview comes with a transcript linked to your notes, a report on which topics were covered or missed, and recall questions. The preview is free without signup, but a full-length version has not launched yet.",
+    category: "video-audio",
+    tags: ["study tools","ai podcast","text to speech","recall questions","students"],
+    url: "https://citepod.com/",
+    pricing: "free",
+    featured: false,
+    logo: "🎓",
+    domain: "citepod.com",
+    pros: [
+          "Free with no signup",
+          "Transcript links back to your notes",
+          "Shows which topics were missed",
+          "Notes and audio are deleted after 24 hours"
+    ],
+    cons: [
+          "Audio is limited to about 90 seconds",
+          "No PDF upload",
+          "Full-length version is not available yet"
+    ],
+    useCases: [
+          "Reviewing one lecture topic on a walk",
+          "Checking recall before a quiz",
+          "Testing whether audio review suits you"
+    ],
+  },
 ];
