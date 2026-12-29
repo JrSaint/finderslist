@@ -1362,4 +1362,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Photographer replying to booking requests"
     ],
   },
+  {
+    slug: "voicestream",
+    name: "VoiceStream",
+    tagline: "Live and offline AI transcription on iPhone, Mac and web, sold in hour packs",
+    description: "VoiceStream records speech and turns it into transcripts and AI summaries across iPhone, Mac and the web. It offers real-time speech-to-text plus offline transcription of files up to four hours, with projects, search and a personal list of custom terms. Free use covers 30 minutes of real-time transcription a day and one hour of offline transcription, and one-time packs start at $0.99.",
+    category: "ai-productivity",
+    tags: ["transcription","speech to text","meeting notes","ai summaries","iphone","mac"],
+    url: "https://usevoicestream.com/en/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🎧",
+    domain: "usevoicestream.com",
+    pros: [
+          "One-time hour packs that do not expire",
+          "Works on iPhone, Mac and web with sync",
+          "Handles recordings up to four hours long",
+          "Custom term list for names and jargon"
+    ],
+    cons: [
+          "Free offline transcription is limited to one hour",
+          "Real-time use is capped daily, even after buying a pack",
+          "We found no independent reviews"
+    ],
+    useCases: [
+          "Transcribing a meeting as it happens",
+          "Turning a long interview recording into searchable text",
+          "Occasional user who does not want a monthly plan"
+    ],
+  },
 ];
