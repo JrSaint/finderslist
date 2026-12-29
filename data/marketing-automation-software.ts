@@ -277,4 +277,33 @@ export const MARKETING_AUTOMATION_TOOLS: MarketingAutomationTool[] = [
     domain: "iterable.com",
     pros: ["Enterprise-scale cross-channel orchestration across email, SMS, push, in-app, and web", "AI-powered send-time optimization and channel preference mapping", "Flexible data architecture handles complex customer profiles and events", "Trusted by high-volume brands in media, delivery, and fintech"], cons: ["Enterprise pricing excludes most small and mid-market companies", "Requires technical resources for setup and ongoing data management", "Sales-driven buying process with no public pricing or free trial", "Overkill for businesses with simple email-only marketing needs"], useCases: ["High-volume consumer brand sending millions of personalized messages monthly", "Fintech company orchestrating lifecycle campaigns across mobile and web channels", "Media company using AI to optimize send times and channel selection at scale"],
   },
+  {
+    slug: "6rsh",
+    name: "6rsh",
+    tagline: "WhatsApp and Instagram inbox with campaigns for online stores, in English and Arabic",
+    description: "6rsh is a shared inbox and campaign tool for WhatsApp, Instagram messages and website chat. It connects to WooCommerce, Shopify and Salla, and adds auto-replies, a CRM and an AI reply agent, with full Arabic right-to-left support. The free plan covers one WhatsApp number and 500 contacts, and paid plans start at $8.99 a month.",
+    category: "social-automation",
+    tags: ["whatsapp","instagram","woocommerce","arabic","shared inbox","ai agent"],
+    url: "https://www.6rsh.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "💬",
+    domain: "6rsh.com",
+    pros: [
+          "English and Arabic interface with right-to-left support",
+          "Connects to WooCommerce, Shopify and Salla",
+          "Free plan with 500 contacts",
+          "Low entry price for paid plans"
+    ],
+    cons: [
+          "Sales are final, with no refunds",
+          "Sources conflict on whether cart recovery is still free",
+          "Testimonials on the homepage are marked as samples"
+    ],
+    useCases: [
+          "Store in the Gulf answering customers on WhatsApp",
+          "WooCommerce shop following up on abandoned carts",
+          "Small team sharing one inbox for WhatsApp and Instagram"
+    ],
+  },
 ];
