@@ -824,4 +824,33 @@ export const ECOMMERCE_TOOLS: EcommerceTool[] = [
           "Comparing the effect of supplier price changes"
     ],
   },
+  {
+    slug: "bl-country-blocker",
+    name: "BL Country Blocker",
+    tagline: "Block or redirect online store visitors by country",
+    description: "BL Country Blocker lets store owners block visitors from chosen countries or send them to another page. It works with Shopify, Wix, Ecwid and Shoper, and rules are managed from a dashboard with a custom message for blocked visitors. On Shopify, one country is free, three cost $2.99 a month and unlimited countries cost $4.99.",
+    category: "store-builders",
+    tags: ["shopify app","country blocking","geo redirect","wix","ecwid"],
+    url: "https://backlip.com/product/bl-country-blocker/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🚧",
+    domain: "backlip.com",
+    pros: [
+          "Free plan for one country",
+          "Redirects as well as blocks",
+          "Low price for unlimited countries",
+          "Works on several store platforms"
+    ],
+    cons: [
+          "IP location can be wrong, and a VPN can get around it",
+          "Not a security firewall",
+          "Only a handful of Shopify reviews"
+    ],
+    useCases: [
+          "Store that cannot ship to certain countries",
+          "Sending visitors to a regional storefront",
+          "Showing a notice where a product is not sold"
+    ],
+  },
 ];
