@@ -1122,4 +1122,33 @@ export const CREATOR_TOOLS: CreatorTool[] = [
           "Reader discovering African creators"
     ],
   },
+  {
+    slug: "vhs-filter",
+    name: "VHS Filter",
+    tagline: "Add a retro tape look to photos and short videos in your browser",
+    description: "VHS Filter gives photos and short clips a worn videotape look, with 17 presets and sliders for noise, scanlines, tracking and color bleed. The site says processing happens on your device. Photos export free at 720p without a watermark, while removing the video watermark and unlocking 1080p and 4K costs a one-time $4.99.",
+    category: "video-editing",
+    tags: ["vhs effect","retro filter","video effects","photo effects","browser-based"],
+    url: "https://vhsfilter.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "📼",
+    domain: "vhsfilter.com",
+    pros: [
+          "One-time payment rather than a subscription",
+          "17 looks with detailed sliders",
+          "Files are processed on your device",
+          "Free photo exports have no watermark"
+    ],
+    cons: [
+          "Free video exports are watermarked",
+          "Free exports are limited to 720p",
+          "Commercial use needs the $9.99 pass"
+    ],
+    useCases: [
+          "Giving a short clip a 1990s camcorder feel",
+          "Making a retro cover image for a track",
+          "Adding a timestamp overlay to a photo"
+    ],
+  },
 ];
