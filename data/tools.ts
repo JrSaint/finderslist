@@ -3515,4 +3515,33 @@ export const TOOLS: Tool[] = [
           "Making an instrumental for practice"
     ],
   },
+  {
+    slug: "ai-agent-skills",
+    name: "AI Agent Skills",
+    tagline: "Searchable directory of open-source skills for Claude, Codex and other AI agents",
+    description: "AI Agent Skills is a community directory for finding skill packages that extend AI agents such as Claude and Codex. It lists thousands of open-source skills by category, with install commands and links to the source on GitHub. The site is independent of Anthropic and OpenAI, and you should read a skill's code before installing it.",
+    category: "coding",
+    tags: ["agent skills","claude","codex","open source","directory"],
+    url: "https://aiagentskills.net/",
+    pricing: "free",
+    featured: false,
+    logo: "🧠",
+    domain: "aiagentskills.net",
+    pros: [
+          "Free to browse",
+          "Links to each skill's source code",
+          "Search and category filters",
+          "Copy-ready install commands"
+    ],
+    cons: [
+          "Review process for skills is not explained in detail",
+          "Third-party skills can carry security risks",
+          "Quality varies across a very large catalog"
+    ],
+    useCases: [
+          "Finding a skill for a coding workflow",
+          "Comparing several skills for the same task",
+          "Seeing how other developers write skills"
+    ],
+  },
 ];
