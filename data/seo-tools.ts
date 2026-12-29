@@ -682,4 +682,33 @@ export const SEO_TOOL_TOOLS: SeoToolTool[] = [
           "Comparing mentions before and after a content update"
     ],
   },
+  {
+    slug: "base2026",
+    name: "Base2026",
+    tagline: "Free browser SEO tools plus a searchable library of expert video insights",
+    description: "Base2026 combines free technical SEO checkers with a search tool for insights from expert videos. The checkers cover sitemaps, robots.txt, redirects, hreflang, page HTML and crawl comparisons, and work without an account. The research library shows reviewed excerpts with links to the original videos, though coverage is selective.",
+    category: "technical-seo",
+    tags: ["free seo tools","sitemap","robots.txt","hreflang","open source","video research"],
+    url: "https://base2026.dev/",
+    pricing: "free",
+    featured: false,
+    logo: "🧪",
+    domain: "base2026.dev",
+    pros: [
+          "SEO tools need no account",
+          "Covers redirects, hreflang and robots.txt",
+          "Research excerpts link to the original video",
+          "Public GitHub repository"
+    ],
+    cons: [
+          "No rank tracking or backlink data",
+          "Video library covers only selected sources",
+          "Saving research requires signing in"
+    ],
+    useCases: [
+          "Checking a redirect map before a site move",
+          "Testing a robots.txt change",
+          "Finding what an expert said about an SEO topic"
+    ],
+  },
 ];
