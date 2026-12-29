@@ -3486,4 +3486,33 @@ export const TOOLS: Tool[] = [
           "Learning which phrases to avoid"
     ],
   },
+  {
+    slug: "waveroom-mastering",
+    name: "Waveroom Mastering",
+    tagline: "Online audio mastering with before-and-after comparison and a vocal remover",
+    description: "Waveroom Mastering prepares finished mixes for release in the browser. You upload a track, choose a natural, warm or loud preset, adjust the result and compare it with the original while watching loudness and peak levels. New accounts get one full master free, then pay $3.99 per track or $12 a month for unlimited use.",
+    category: "video-audio",
+    tags: ["audio mastering","vocal remover","music production","loudness","independent artists"],
+    url: "https://waveroommastering.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "🎚️",
+    domain: "waveroommastering.com",
+    pros: [
+          "First full master is free",
+          "Pay per track or by subscription",
+          "Compare the result with the original",
+          "Accepts WAV, MP3, FLAC and AIFF"
+    ],
+    cons: [
+          "Previews without an account are limited to 45 seconds",
+          "Finished files are stored for a limited time on the one-track pass",
+          "Cannot fix problems in a poor mix"
+    ],
+    useCases: [
+          "Independent artist preparing a single",
+          "Producer checking how a mix sounds when louder",
+          "Making an instrumental for practice"
+    ],
+  },
 ];
