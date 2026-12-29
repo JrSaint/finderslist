@@ -3283,4 +3283,33 @@ export const TOOLS: Tool[] = [
           "Pulling tables from a foreign-language PDF into Excel"
     ],
   },
+  {
+    slug: "foxifill",
+    name: "FoxiFill",
+    tagline: "Free Chrome extension that drafts form answers with AI for you to review",
+    description: "FoxiFill is a free, open-source Chrome extension for repetitive web forms. It captures the fields on a page, prepares an AI-ready prompt using context you supply, and shows suggested values for you to check before anything is filled in. It is an early project with a very small user base, so try it on low-stakes forms first.",
+    category: "productivity",
+    tags: ["form filling","chrome extension","autofill","open source","job applications"],
+    url: "https://foxifill.com/",
+    pricing: "free",
+    featured: false,
+    logo: "🦊",
+    domain: "foxifill.com",
+    pros: [
+          "Free and open source",
+          "Suggestions are reviewed before filling",
+          "Uses your own context documents",
+          "Developer states that no user data is collected"
+    ],
+    cons: [
+          "Very few users and reviews so far",
+          "Chrome extension only",
+          "AI suggestions still need careful checking"
+    ],
+    useCases: [
+          "Filling in similar job application forms",
+          "Answering repeated vendor questionnaires",
+          "Drafting responses for a long Google Form"
+    ],
+  },
 ];
