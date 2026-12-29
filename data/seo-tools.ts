@@ -653,4 +653,33 @@ export const SEO_TOOL_TOOLS: SeoToolTool[] = [
           "Agencies managing SEO for multiple clients"
     ],
   },
+  {
+    slug: "answerlume",
+    name: "Answerlume",
+    tagline: "See how ChatGPT Search and Perplexity mention and cite your product",
+    description: "Answerlume runs buyer-style prompts on ChatGPT Search and Perplexity and shows the raw answers, brand mentions and cited URLs. Each check covers five prompts, run three times on both platforms, so you see 30 observations rather than a modeled score. Every account gets three free checks, and Pro costs $19 a month for up to ten.",
+    category: "rank-tracking",
+    tags: ["ai visibility","chatgpt search","perplexity","citations","brand mentions"],
+    url: "https://answerlume.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🔦",
+    domain: "answerlume.com",
+    pros: [
+          "Shows raw answers and citation links",
+          "Repeats each prompt to expose variation",
+          "Three free checks with no card",
+          "Simple $19 monthly plan"
+    ],
+    cons: [
+          "Covers only ChatGPT Search and Perplexity",
+          "Checks are on demand, with ten a month on Pro",
+          "Report links last seven days"
+    ],
+    useCases: [
+          "Checking whether AI search recommends your product",
+          "Finding which pages get cited for a buyer question",
+          "Comparing mentions before and after a content update"
+    ],
+  },
 ];
