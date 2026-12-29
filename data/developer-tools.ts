@@ -1321,4 +1321,33 @@ export const DEVELOPER_TOOLS: DeveloperTool[] = [
           "Preparing snippets for a tutorial"
     ],
   },
+  {
+    slug: "contextstacker",
+    name: "ContextStacker",
+    tagline: "Turn team documents and OpenAPI specs into hosted MCP endpoints",
+    description: "ContextStacker takes documents and OpenAPI specs and publishes them as remote MCP endpoints that Claude, Cursor and ChatGPT can use. It includes document search with citations, scoped tokens, audit logs and human approval for write actions. The free plan covers two stacks, 20 documents and 1,000 tool calls a month, with Pro at $19 and Team at $49 a month.",
+    category: "api-tools",
+    tags: ["mcp","openapi","document search","ai agents","context engineering"],
+    url: "https://contextstacker.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "📚",
+    domain: "contextstacker.com",
+    pros: [
+          "Turns an existing OpenAPI spec into MCP tools",
+          "Human approval for write actions",
+          "Document answers include citations",
+          "Free plan to test the workflow"
+    ],
+    cons: [
+          "Free plan is limited to one member and 20 documents",
+          "Team use needs the $49 plan",
+          "We found no independent reviews"
+    ],
+    useCases: [
+          "Giving Claude or Cursor access to internal docs",
+          "Exposing a company API to AI assistants with approvals",
+          "Keeping an audit log of agent tool calls"
+    ],
+  },
 ];
