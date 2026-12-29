@@ -3341,4 +3341,33 @@ export const TOOLS: Tool[] = [
           "Creator making a vertical strip for social media"
     ],
   },
+  {
+    slug: "tryink",
+    name: "TryInk",
+    tagline: "Preview a tattoo on a photo of your own body before you book",
+    description: "TryInk places a tattoo design on a photo of your body so you can judge size, angle and position before an appointment. You can upload your own design or pick from a gallery of about 190, and wrap it around a limb. The first preview and a standard-size download are free, while full-resolution files use credits from one-time packs starting at $5.",
+    category: "image",
+    tags: ["tattoo","virtual try-on","body photo","design preview","ai image"],
+    url: "https://tryink.me/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🖋️",
+    domain: "tryink.me",
+    pros: [
+          "First preview needs no account",
+          "Works with your own design",
+          "Limb-wrap placement as well as flat",
+          "One-time credit packs, no subscription"
+    ],
+    cons: [
+          "Full-resolution files cost credits",
+          "Credits are generally not refundable",
+          "A preview cannot show how a tattoo heals or ages"
+    ],
+    useCases: [
+          "Choosing between two sizes on a forearm",
+          "Showing an artist the placement you want",
+          "Testing a design before paying a deposit"
+    ],
+  },
 ];
