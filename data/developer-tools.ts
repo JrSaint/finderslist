@@ -1379,4 +1379,33 @@ export const DEVELOPER_TOOLS: DeveloperTool[] = [
           "Extracting data from Japanese PDFs"
     ],
   },
+  {
+    slug: "gugudata",
+    name: "GuGuData",
+    tagline: "Catalog of data APIs for documents, images, QR codes and datasets",
+    description: "GuGuData is a catalog of more than 145 APIs covering document conversion, computer vision, QR codes and datasets. Developers get an OpenAPI definition, interactive docs, a Postman collection and a remote MCP endpoint for APIs they subscribe to. A free tier is available for testing, and paid access is generally sold per API on annual plans.",
+    category: "api-tools",
+    tags: ["data api","document conversion","computer vision","qr codes","mcp","openapi"],
+    url: "https://gugudata.io/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🗄️",
+    domain: "gugudata.io",
+    pros: [
+          "Wide range of APIs from one provider",
+          "OpenAPI definition and Postman collection",
+          "MCP access for subscribed APIs",
+          "Free tier for testing"
+    ],
+    cons: [
+          "Each API is priced separately",
+          "Paid plans are mostly annual",
+          "Free limits are not stated on the homepage"
+    ],
+    useCases: [
+          "Converting documents inside an app",
+          "Generating QR codes through an API",
+          "Giving an AI assistant access to subscribed data APIs"
+    ],
+  },
 ];
