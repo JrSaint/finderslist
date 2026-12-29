@@ -3428,4 +3428,33 @@ export const TOOLS: Tool[] = [
           "Printing a small keepsake at home"
     ],
   },
+  {
+    slug: "chatwithbook-ai",
+    name: "ChatWithBook.ai",
+    tagline: "Upload a book as PDF or EPUB and ask questions grounded in its text",
+    description: "ChatWithBook.ai lets you upload a PDF or EPUB and ask questions answered from the text. You can choose a scholarly, question-led or author-style voice, and several classics are ready to try without uploading anything. The free plan includes three book slots and 20 messages a day, and Pro costs $9.99 a month.",
+    category: "research",
+    tags: ["chat with pdf","epub","books","study tools","reading"],
+    url: "https://chatwithbook.ai/",
+    pricing: "freemium",
+    featured: false,
+    logo: "📕",
+    domain: "chatwithbook.ai",
+    pros: [
+          "Reads both PDF and EPUB files",
+          "Free plan with three book slots",
+          "Preset classics to try first",
+          "Several answer styles"
+    ],
+    cons: [
+          "Author-style replies are AI imitations, not the author's words",
+          "Free plan is limited to 20 messages a day",
+          "Usage and rating claims on the site are not verifiable"
+    ],
+    useCases: [
+          "Student reviewing the themes of a novel",
+          "Reader finding a passage in a long book",
+          "Book club preparing discussion questions"
+    ],
+  },
 ];
