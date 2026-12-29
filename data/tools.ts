@@ -3399,4 +3399,33 @@ export const TOOLS: Tool[] = [
           "Testing whether audio review suits you"
     ],
   },
+  {
+    slug: "story-chest",
+    name: "Story Chest",
+    tagline: "Create an illustrated children's story from a photo, with a free preview",
+    description: "Story Chest makes an eight-page illustrated story starring a child, based on an uploaded photo. You choose from six themes and five art styles, and can include up to four characters. The cover and first three pages are free to preview, and the full book with a printable PDF costs a one-time $9.99.",
+    category: "image",
+    tags: ["children's books","personalized story","ai illustration","printable pdf","gifts"],
+    url: "https://storychest.ai/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🧸",
+    domain: "storychest.ai",
+    pros: [
+          "Preview needs no account or card",
+          "One-time price per book",
+          "Up to four characters in a story",
+          "Printable PDF included"
+    ],
+    cons: [
+          "No printed book is shipped",
+          "Outside providers process the child's photo, so read the privacy policy first",
+          "Downloaded PDFs are normally not refundable"
+    ],
+    useCases: [
+          "Making a birthday story for a child",
+          "Creating a bedtime book with siblings as characters",
+          "Printing a small keepsake at home"
+    ],
+  },
 ];
