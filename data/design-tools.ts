@@ -1191,4 +1191,33 @@ export const DESIGN_TOOLS: DesignTool[] = [
           "Splitting a large image for printing"
     ],
   },
+  {
+    slug: "latestqr",
+    name: "LatestQR",
+    tagline: "Free QR code generator for links, WiFi, PDFs, menus and UPI payments",
+    description: "LatestQR creates QR codes for about a dozen uses, including links, WiFi logins, PDFs, menus, maps and UPI payments. You can change the colors and pattern, add a logo and download a PNG without signing up. Static codes do not expire, according to the site.",
+    category: "graphic-design",
+    tags: ["qr code","qr generator","upi","wifi qr","free tool"],
+    url: "https://latestqr.com/",
+    pricing: "free",
+    featured: false,
+    logo: "🔳",
+    domain: "latestqr.com",
+    pros: [
+          "Free with no account",
+          "Supports UPI payment codes",
+          "Custom colors, patterns and logos",
+          "Static codes do not expire"
+    ],
+    cons: [
+          "PNG is the only download format mentioned",
+          "No scan tracking is described",
+          "Test each code before printing it"
+    ],
+    useCases: [
+          "Shop displaying a UPI payment code",
+          "Restaurant linking to a menu",
+          "Host sharing a guest WiFi login"
+    ],
+  },
 ];
