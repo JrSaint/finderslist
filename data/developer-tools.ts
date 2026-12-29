@@ -1292,4 +1292,33 @@ export const DEVELOPER_TOOLS: DeveloperTool[] = [
           "Reviewing local usage patterns"
     ],
   },
+  {
+    slug: "highlightcode",
+    name: "HighlightCode",
+    tagline: "Turn source code into highlighted text for Word and Docs, or export it as an image",
+    description: "HighlightCode formats pasted source code so it stays readable in Word, OneNote, Google Docs and technical documents. It supports about 20 languages with automatic detection, several color themes, and options for fonts, tab width and line numbers. The result can be copied as formatted text or exported as PNG, JPEG or SVG.",
+    category: "api-tools",
+    tags: ["syntax highlighting","code snippets","code to image","word","documentation"],
+    url: "https://highlightcode.com/",
+    pricing: "free",
+    featured: false,
+    logo: "🖍️",
+    domain: "highlightcode.com",
+    pros: [
+          "Pastes cleanly into Word and Google Docs",
+          "Exports PNG, JPEG and SVG",
+          "Automatic language detection",
+          "Several themes and line-number options"
+    ],
+    cons: [
+          "Around 20 languages, fewer than some rivals",
+          "Single-purpose utility",
+          "No operator is named on the homepage"
+    ],
+    useCases: [
+          "Adding readable code to a Word report",
+          "Making a code image for slides",
+          "Preparing snippets for a tutorial"
+    ],
+  },
 ];
