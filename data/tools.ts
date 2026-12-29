@@ -3225,4 +3225,33 @@ export const TOOLS: Tool[] = [
           "Reading a foreign-language manual"
     ],
   },
+  {
+    slug: "promplify",
+    name: "Promplify",
+    tagline: "Open-source library for organizing, versioning and reusing AI prompts",
+    description: "Promplify is an open-source prompt manager for people who reuse prompts across ChatGPT, Claude and Gemini. It stores prompts as templates with categories, tags, variables and version history, and a REST API can retrieve a pinned version for use in an app. The code is on GitHub under an MIT license, so teams can host it themselves.",
+    category: "productivity",
+    tags: ["prompt management","prompt library","open source","self-hosted","version history"],
+    url: "https://promplify.com/",
+    pricing: "free",
+    featured: false,
+    logo: "🗃️",
+    domain: "promplify.com",
+    pros: [
+          "Open source under an MIT license",
+          "Version history for each prompt",
+          "Variables make templates reusable",
+          "REST API for fetching pinned prompt versions"
+    ],
+    cons: [
+          "Homepage gives little detail on hosted limits",
+          "Self-hosting requires a Supabase setup",
+          "Small project with few independent reviews"
+    ],
+    useCases: [
+          "Keeping a shared prompt library for a team",
+          "Tracking changes to a prompt used in production",
+          "Reusing one template with different inputs"
+    ],
+  },
 ];
