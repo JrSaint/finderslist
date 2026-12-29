@@ -1162,4 +1162,33 @@ export const DESIGN_TOOLS: DesignTool[] = [
           "Marketer creating a simple illustration for a landing page"
     ],
   },
+  {
+    slug: "slicsta",
+    name: "Slicsta",
+    tagline: "Free image splitter for grids, rows and columns, with ZIP download",
+    description: "Slicsta cuts one image into rows, columns or a grid of up to 12 by 12 and lets you preview each cut before downloading. Tiles export as PNG, JPG or WebP, singly or in a ZIP file. It is free with no account or watermark, and the site says images are processed in the browser rather than uploaded.",
+    category: "graphic-design",
+    tags: ["image splitter","grid maker","instagram grid","browser-based","free tool"],
+    url: "https://slicsta.com/",
+    pricing: "free",
+    featured: false,
+    logo: "🔲",
+    domain: "slicsta.com",
+    pros: [
+          "Free with no account or watermark",
+          "Grids up to 12 by 12",
+          "Download all tiles as a ZIP",
+          "Accepts files up to 30 MB"
+    ],
+    cons: [
+          "Single-purpose tool",
+          "No editing beyond slicing",
+          "No operator is named on the page"
+    ],
+    useCases: [
+          "Making an Instagram grid post",
+          "Cutting a sprite sheet into tiles",
+          "Splitting a large image for printing"
+    ],
+  },
 ];
