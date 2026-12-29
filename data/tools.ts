@@ -3254,4 +3254,33 @@ export const TOOLS: Tool[] = [
           "Reusing one template with different inputs"
     ],
   },
+  {
+    slug: "langpdf",
+    name: "LangPDF",
+    tagline: "Translate PDFs between English, Japanese and Chinese with the layout intact",
+    description: "LangPDF translates PDFs while keeping the original page layout, and can produce a side-by-side bilingual copy. It covers English, Japanese and Chinese, with exports to Markdown, Excel and CSV. The free plan includes 20 pages a month with a small footer mark, and Pro costs $9.90 a month or $79 a year for 500 pages a month.",
+    category: "productivity",
+    tags: ["pdf translation","bilingual pdf","japanese","chinese","document translation"],
+    url: "https://www.langpdf.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🈯",
+    domain: "langpdf.com",
+    pros: [
+          "Keeps the original page layout",
+          "Side-by-side bilingual output",
+          "Free plan with 20 pages a month",
+          "One-time page packs that do not expire"
+    ],
+    cons: [
+          "Free exports carry a footer mark",
+          "Limited to English, Japanese and Chinese",
+          "Glossaries require the Pro plan"
+    ],
+    useCases: [
+          "Reading a Japanese report in English beside the original",
+          "Translating a contract draft for internal review",
+          "Pulling tables from a foreign-language PDF into Excel"
+    ],
+  },
 ];
