@@ -1151,4 +1151,33 @@ export const CREATOR_TOOLS: CreatorTool[] = [
           "Adding a timestamp overlay to a photo"
     ],
   },
+  {
+    slug: "online-tone-generator",
+    name: "Online Tone Generator",
+    tagline: "Play test tones from 20 Hz to 20 kHz in the browser and save them as WAV",
+    description: "Online Tone Generator plays sine, square, triangle and sawtooth tones across the range of human hearing. It includes volume and left-right balance controls, a frequency sweep, a speaker test and a shareable link for your settings. It is free without an account and can save a five-second WAV file.",
+    category: "podcast",
+    tags: ["tone generator","audio test","frequency","speaker test","wav"],
+    url: "https://online-tone-generator.com/",
+    pricing: "free",
+    featured: false,
+    logo: "🔊",
+    domain: "online-tone-generator.com",
+    pros: [
+          "Free with no account",
+          "Four waveform types",
+          "Includes sweep and speaker test pages",
+          "Settings can be shared by link"
+    ],
+    cons: [
+          "WAV export is limited to five seconds",
+          "Results depend on your speakers or headphones",
+          "Start at low volume, since pure tones can be harsh"
+    ],
+    useCases: [
+          "Checking left and right speakers before recording",
+          "Finding a rattle in a studio monitor",
+          "Making a short test tone for a video"
+    ],
+  },
 ];
