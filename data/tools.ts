@@ -3631,4 +3631,33 @@ export const TOOLS: Tool[] = [
           "Adding a small surprise to a message"
     ],
   },
+  {
+    slug: "facialharmonyai",
+    name: "FacialHarmonyAI",
+    tagline: "Facial proportion analysis from one photo, with a free preview",
+    description: "FacialHarmonyAI measures facial proportions and symmetry from a single frontal photo. The company says analysis starts in the browser and that the photo is stored only if you opt in, although the measurements behind your report are kept until you delete them. A preview is free, the full report is a one-time purchase, and the results are not medical advice.",
+    category: "image",
+    tags: ["face analysis","facial symmetry","proportions","photo analysis","one-time purchase"],
+    url: "https://facialharmonyai.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "📏",
+    domain: "facialharmonyai.com",
+    pros: [
+          "Free preview before paying",
+          "One-time report instead of a subscription",
+          "Photo storage is opt-in, according to its privacy policy",
+          "Reports can be deleted"
+    ],
+    cons: [
+          "Report price is shown as both $5.99 and $9.99 on different pages",
+          "Attractiveness and harmony scores are subjective",
+          "Facial measurements are kept until you delete the report"
+    ],
+    useCases: [
+          "Exploring facial proportions out of curiosity",
+          "Choosing hairstyles or glasses",
+          "Seeing how photo angle changes measurements"
+    ],
+  },
 ];
