@@ -3660,4 +3660,33 @@ export const TOOLS: Tool[] = [
           "Seeing how photo angle changes measurements"
     ],
   },
+  {
+    slug: "jobfinder-ai",
+    name: "jobfinder-ai",
+    tagline: "Finds matching jobs and emails the hiring manager from your own inbox",
+    description: "jobfinder-ai ranks open roles against your profile, looks for the hiring manager behind each one, and writes a tailored email that goes out from your own inbox. It also handles follow-ups. Usage is prepaid with a $5 top-up instead of a subscription, but check at checkout how credits are counted, because the site's pages describe it differently.",
+    category: "productivity",
+    tags: ["job search","cold email","hiring managers","career","outreach"],
+    url: "https://www.jobfinder-ai.com",
+    pricing: "paid",
+    featured: false,
+    logo: "📬",
+    domain: "jobfinder-ai.com",
+    pros: [
+          "Contacts a person instead of only an application portal",
+          "Emails come from your own inbox",
+          "Low prepaid cost to try",
+          "Schedules follow-ups"
+    ],
+    cons: [
+          "Needs access to your email account",
+          "Descriptions of how credits work are inconsistent",
+          "Unsolicited emails do not suit every employer"
+    ],
+    useCases: [
+          "Job seeker who hears nothing back from application portals",
+          "Candidate contacting startups directly",
+          "Keeping track of follow-ups across many roles"
+    ],
+  },
 ];
