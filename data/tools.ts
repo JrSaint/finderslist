@@ -3573,4 +3573,33 @@ export const TOOLS: Tool[] = [
           "Multilingual site using WPML or Polylang"
     ],
   },
+  {
+    slug: "beadpattern",
+    name: "BeadPattern",
+    tagline: "Turn photos or text into Perler, Hama and Artkal bead patterns",
+    description: "BeadPattern converts a photo or text prompt into a fuse bead chart with color codes, bead counts and a printable file. It supports Perler, Hama and Artkal palettes, among others. Photo conversion is free with a watermark, while AI generation runs on paid credits.",
+    category: "image",
+    tags: ["bead patterns","perler beads","hama beads","crafts","photo to pattern"],
+    url: "https://beadpattern.net/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🧩",
+    domain: "beadpattern.net",
+    pros: [
+          "Photo conversion is free without a login",
+          "Matches colors to real bead brands",
+          "Includes bead counts for shopping",
+          "Printable PDF and PNG output"
+    ],
+    cons: [
+          "Free downloads carry a watermark",
+          "AI generation costs credits",
+          "Prices differ between pages on the site"
+    ],
+    useCases: [
+          "Making a bead portrait from a pet photo",
+          "Planning a classroom craft project",
+          "Working out how many beads to buy"
+    ],
+  },
 ];
