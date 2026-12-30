@@ -747,4 +747,33 @@ export const ELEARNING_TOOLS: ElearningTool[] = [
           "Moving from a paper planner"
     ],
   },
+  {
+    slug: "gonit",
+    name: "Gonit",
+    tagline: "Math practice app that builds from school basics to Olympiad problems",
+    description: "Gonit offers math practice for school students, moving from number basics to competition problems. It covers contests such as AMC, MATHCOUNTS, Math Kangaroo and MOEMS, with step-by-step explanations and progress tracking. The app is free to start with paid upgrades, and store listings differ on which grades are covered, so check before you subscribe.",
+    category: "microlearning",
+    tags: ["math olympiad","math practice","amc","students","competition prep"],
+    url: "https://gonit.app/",
+    pricing: "freemium",
+    featured: false,
+    logo: "➗",
+    domain: "gonit.app",
+    pros: [
+          "Covers several well-known contests",
+          "Step-by-step explanations",
+          "Starts with basic skills",
+          "Free to try"
+    ],
+    cons: [
+          "Grade coverage varies between store listings",
+          "Premium price is not clear before you install",
+          "No substitute for official past papers"
+    ],
+    useCases: [
+          "Student preparing for a first math contest",
+          "Parent looking for extra practice at home",
+          "Reviewing weak topics between lessons"
+    ],
+  },
 ];
