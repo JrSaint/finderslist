@@ -1565,4 +1565,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Checking page sizes before printing"
     ],
   },
+  {
+    slug: "sadfinder",
+    name: "SADFinder",
+    tagline: "Keyboard-first file manager for Mac with tabs, filtering and window snapping",
+    description: "SADFinder is a native Mac app for people who find Finder slow to use from the keyboard. It adds an editable path bar, quick folder filtering, cut and paste for files, and window snapping. It costs $5 a month, $29 a year or $49 for a lifetime license, covers up to three Macs, and has a 7-day trial.",
+    category: "automation",
+    tags: ["mac","file manager","finder alternative","keyboard shortcuts","window snapping"],
+    url: "https://sadfinder.com/",
+    pricing: "paid",
+    featured: false,
+    logo: "📁",
+    domain: "sadfinder.com",
+    pros: [
+          "Most actions work from the keyboard",
+          "Lifetime license available",
+          "One license covers three Macs",
+          "Trial does not require a card"
+    ],
+    cons: [
+          "Requires macOS Sequoia or later",
+          "No free plan after the trial",
+          "We found no independent reviews"
+    ],
+    useCases: [
+          "Moving from Windows and missing cut and paste for files",
+          "Developer jumping between deep folders",
+          "Arranging file windows without another app"
+    ],
+  },
 ];
