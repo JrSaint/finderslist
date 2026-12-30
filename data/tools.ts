@@ -3718,4 +3718,33 @@ export const TOOLS: Tool[] = [
           "Sketching a storyboard before animating"
     ],
   },
+  {
+    slug: "rewords-ai",
+    name: "ReWords AI",
+    tagline: "Change the words inside a finished image while matching the original style",
+    description: "ReWords AI replaces text that is already part of an image, such as a poster, label or screenshot. You select the text, type the new wording, and it tries to match the original font, color and background. New users get one free edit after signing in, and a standard image then costs 10 credits.",
+    category: "image",
+    tags: ["image text editor","text replacement","photo editing","posters","product labels"],
+    url: "https://rewordsai.app/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🔤",
+    domain: "rewordsai.app",
+    pros: [
+          "Edits the text itself instead of adding an overlay",
+          "No design software needed",
+          "One free edit to test the quality",
+          "Credit packs as well as subscriptions"
+    ],
+    cons: [
+          "Results vary with complex fonts and backgrounds",
+          "Larger exports use more credits",
+          "Should not be used to alter documents or mislead people"
+    ],
+    useCases: [
+          "Fixing a spelling mistake in an AI-generated image",
+          "Updating the date on an event poster",
+          "Translating the wording on your own graphic"
+    ],
+  },
 ];
