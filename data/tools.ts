@@ -3689,4 +3689,33 @@ export const TOOLS: Tool[] = [
           "Keeping track of follow-ups across many roles"
     ],
   },
+  {
+    slug: "ocmaker-ai",
+    name: "OCMaker AI",
+    tagline: "Create original anime characters, then turn them into images, comics and video",
+    description: "OCMaker AI is a creation suite for original anime-style characters, with tools for images, video, manga and storyboards. New accounts get 20 one-time credits, but free images are watermarked, public and limited to personal use. Paid plans add private generation and commercial use, and its terms prohibit explicit content.",
+    category: "image",
+    tags: ["anime","character creator","ai art","manga","ai video","storyboards"],
+    url: "https://www.ocmaker.ai/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🎭",
+    domain: "ocmaker.ai",
+    pros: [
+          "Covers images, video and comics in one place",
+          "Free credits to try it",
+          "Some simple generators need no sign-up",
+          "Paid plans include commercial use"
+    ],
+    cons: [
+          "Free creations are public and watermarked",
+          "Subscription credits reset each month",
+          "Some generators are based on existing franchises, so check rights before selling the results"
+    ],
+    useCases: [
+          "Designing a character for a story or game",
+          "Making a short comic with a recurring character",
+          "Sketching a storyboard before animating"
+    ],
+  },
 ];
