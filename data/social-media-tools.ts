@@ -732,4 +732,33 @@ export const SOCIAL_MEDIA_TOOLS: SocialMediaTool[] = [
           "Marketer tracking competitors alongside their own posts"
     ],
   },
+  {
+    slug: "maeve-social",
+    name: "Maeve Social",
+    tagline: "Plan, approve, schedule and report on social content in one workspace",
+    description: "Maeve Social is a social media workspace for teams and agencies, covering the content calendar, scheduling, inbox, analytics and reports. It also has an API, a command-line tool and an MCP server, with safeguards that stop AI agents from approving their own posts. Plans start at $25 a month for 20 connections, and approvals begin on the $99 plan.",
+    category: "scheduling-publishing",
+    tags: ["social media management","content calendar","approvals","agencies","mcp"],
+    url: "https://maevesocial.com",
+    pricing: "paid",
+    featured: false,
+    logo: "🗓️",
+    domain: "maevesocial.com",
+    pros: [
+          "Flat monthly pricing",
+          "20 social connections on the entry plan",
+          "API and MCP access on every plan",
+          "AI agents cannot approve their own drafts"
+    ],
+    cons: [
+          "Approval steps require the $99 plan",
+          "No free plan found",
+          "Few independent reviews"
+    ],
+    useCases: [
+          "Agency collecting client approval before posting",
+          "Marketing team managing several brands",
+          "Developer automating drafts through the API"
+    ],
+  },
 ];
