@@ -514,4 +514,33 @@ export const LEGAL_TOOLS: LegalTool[] = [
     ],
     useCases: ["Enterprise privacy compliance", "Privacy ops teams", "GDPR and CCPA program management"],
   },
+  {
+    slug: "specterai",
+    name: "SpecterAI",
+    tagline: "Legal research and document analysis for German law, with linked sources",
+    description: "SpecterAI answers questions about German law with links to the decisions and provisions it relies on, and it can review contracts and draft legal text. It serves individuals as well as law firms and in-house teams. A limited free plan is available, Pro costs €34.99 a month, and Business costs €99.99 per user a month.",
+    category: "legal-research",
+    tags: ["german law","legal research","contract analysis","legal ai","law firms"],
+    url: "https://www.specterlaw.ai/",
+    pricing: "freemium",
+    featured: false,
+    logo: "⚖️",
+    domain: "specterlaw.ai",
+    pros: [
+          "Answers link to their legal sources",
+          "Focused on German law",
+          "Free plan for occasional questions",
+          "Plans for individuals and firms"
+    ],
+    cons: [
+          "Not useful outside German law",
+          "Free plan is limited to a few questions a day",
+          "Provides general information, not individual legal advice"
+    ],
+    useCases: [
+          "Lawyer finding relevant German court decisions",
+          "In-house team doing a first contract review",
+          "Individual trying to understand a legal question"
+    ],
+  },
 ];
