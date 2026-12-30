@@ -418,4 +418,33 @@ export const FITNESS_APP_TOOLS: FitnessAppTool[] = [
           "Shopper scanning barcodes to compare sugar content"
     ],
   },
+  {
+    slug: "protein-buddy",
+    name: "Protein Buddy",
+    tagline: "Track a daily protein goal without counting every calorie",
+    description: "Protein Buddy focuses on one number: how much protein you have eaten against your daily target. Typed meals, barcode scanning and water tracking are free, while photo, voice and Protein Scout logging include three free tries each. It works on iPhone and Android without an account, and AI estimates from photos should be treated as approximate.",
+    category: "nutrition-diet",
+    tags: ["protein tracker","nutrition","barcode scanner","ai food logging","iphone","android"],
+    url: "https://heyproteinbuddy.app",
+    pricing: "freemium",
+    featured: false,
+    logo: "🥚",
+    domain: "heyproteinbuddy.app",
+    pros: [
+          "Simpler than a full calorie diary",
+          "Typed and barcode logging stay free",
+          "No account needed",
+          "Syncs with Apple Health and Health Connect"
+    ],
+    cons: [
+          "AI logging needs payment after a few tries",
+          "Photo estimates can be wrong",
+          "Not a replacement for medical or dietary advice"
+    ],
+    useCases: [
+          "Gym-goer aiming for a daily protein target",
+          "Choosing a higher-protein option from a menu",
+          "Someone who finds calorie counting tiring"
+    ],
+  },
 ];
