@@ -1209,4 +1209,33 @@ export const CREATOR_TOOLS: CreatorTool[] = [
           "Teaching over a shared screen"
     ],
   },
+  {
+    slug: "vidirelay",
+    name: "VidiRelay",
+    tagline: "Turn public video links or uploads into transcripts, captions and drafts",
+    description: "VidiRelay creates editable, timestamped transcripts from uploaded files or public links on TikTok, Instagram, YouTube and Facebook. From there you can export subtitles or draft summaries, chapters, translations and scripts. Credits are deducted only when a transcript succeeds, and paid options are listed from $9.99.",
+    category: "video-editing",
+    tags: ["transcription","subtitles","captions","content repurposing","video to text"],
+    url: "https://vidirelay.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "🎞️",
+    domain: "vidirelay.com",
+    pros: [
+          "Works with links and uploaded files",
+          "Exports SRT, VTT, TXT, CSV and JSON",
+          "Imports up to 50 links at once",
+          "Failed transcripts do not use credits"
+    ],
+    cons: [
+          "Private or region-blocked videos may not work",
+          "Plan details are hard to compare",
+          "Get permission before reusing someone else's content"
+    ],
+    useCases: [
+          "Making captions for your own videos",
+          "Turning a podcast episode into a written draft",
+          "Researcher searching several public videos"
+    ],
+  },
 ];
