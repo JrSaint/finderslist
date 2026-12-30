@@ -1478,4 +1478,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Moving an existing feed list to an audio reader"
     ],
   },
+  {
+    slug: "randomizerlab",
+    name: "RandomizerLab",
+    tagline: "Free picker wheels, list shufflers, random generators and group makers",
+    description: "RandomizerLab is a set of browser tools for making random choices, including picker wheels, list shufflers, group makers and a Secret Santa generator. You can type a list, import a CSV or start from a ready-made wheel. Lists stay in your browser, and an account is needed only for private cloud copies.",
+    category: "automation",
+    tags: ["random generator","picker wheel","team maker","list shuffler","classroom tools"],
+    url: "https://randomizerlab.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🎡",
+    domain: "randomizerlab.com",
+    pros: [
+          "No account needed for the public tools",
+          "Lists stay in your browser by default",
+          "CSV import for longer lists",
+          "Many ready-made wheels"
+    ],
+    cons: [
+          "We could not find a public price for the Plus plan",
+          "Cloud copies need an account",
+          "Many free wheel spinners offer similar features"
+    ],
+    useCases: [
+          "Teacher picking students or making groups",
+          "Team deciding who presents first",
+          "Host running a prize draw or Secret Santa"
+    ],
+  },
 ];
