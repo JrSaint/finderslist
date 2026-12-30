@@ -1437,4 +1437,33 @@ export const DEVELOPER_TOOLS: DeveloperTool[] = [
           "Formatting code before sharing it"
     ],
   },
+  {
+    slug: "nat-checker",
+    name: "NAT Checker",
+    tagline: "Check your NAT type in the browser and see how it affects connections",
+    description: "NAT Checker tests how your router handles peer-to-peer traffic and reports your NAT type within seconds. It suits gamers with connection trouble and developers working on WebRTC or other peer-to-peer apps. Guides cover consoles and Windows, and the site is clear that a browser test cannot confirm every console or network setup.",
+    category: "monitoring",
+    tags: ["nat type","network test","webrtc","gaming","router","free tool"],
+    url: "https://natchecker.com",
+    pricing: "free",
+    featured: false,
+    logo: "🌐",
+    domain: "natchecker.com",
+    pros: [
+          "Free with no account or install",
+          "Results usually appear in seconds",
+          "Setup guides for consoles and Windows",
+          "Explains what the result does not show"
+    ],
+    cons: [
+          "Tests only the browser's connection path",
+          "Cannot confirm double NAT or carrier-grade NAT",
+          "VPNs and firewalls can change the result"
+    ],
+    useCases: [
+          "Finding out why a game reports strict NAT",
+          "Checking a network before testing a WebRTC app",
+          "Comparing results after changing router settings"
+    ],
+  },
 ];
