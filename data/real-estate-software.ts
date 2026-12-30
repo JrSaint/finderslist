@@ -235,4 +235,33 @@ export const REAL_ESTATE_TOOLS: RealEstateTool[] = [
           "Giving solo agents a simple listings showcase"
     ],
   },
+  {
+    slug: "adestate-home-decision-engine",
+    name: "AdEstate Home Decision Engine",
+    tagline: "Free calculator for comparing the full cost of buying, renting or investing",
+    description: "AdEstate's Home Decision Engine connects several property calculations, so affordability, mortgage payments, ownership costs and rental returns use the same assumptions. It covers the US and Canada and includes tests for higher rates, lower income and falling prices. It is free without an account, but the results are planning estimates and not a lender's quote.",
+    category: "investor-tools",
+    tags: ["mortgage calculator","affordability","rent vs buy","rental returns","canada"],
+    url: "https://adestate.com/real-estate-calculators/home-decision-engine/",
+    pricing: "free",
+    featured: false,
+    logo: "🏡",
+    domain: "adestate.com",
+    pros: [
+          "Free with no account",
+          "Uses one set of figures across several calculations",
+          "Tests less favorable scenarios",
+          "Supports US and Canadian rules"
+    ],
+    cons: [
+          "Estimates may differ from a lender's decision",
+          "Accuracy depends on the figures you enter",
+          "Does not include live listings or rates"
+    ],
+    useCases: [
+          "First-time buyer checking a realistic budget",
+          "Comparing renting with buying",
+          "Investor estimating returns on a rental"
+    ],
+  },
 ];
