@@ -1420,4 +1420,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Formatting data during development work"
     ],
   },
+  {
+    slug: "diagrflow",
+    name: "Diagrflow",
+    tagline: "Free PRISMA 2020 flow diagram maker with SVG and PNG export",
+    description: "Diagrflow builds the PRISMA 2020 flow diagram that systematic reviews are expected to include. You type in your record counts, preview the identification, screening, eligibility and included boxes, then export an SVG or PNG without a watermark. It does this one job only, so you still need separate software for screening and managing references.",
+    category: "note-taking",
+    tags: ["prisma 2020","systematic review","flow diagram","academic writing","research","free tool"],
+    url: "https://diagrflow.com/",
+    pricing: "free",
+    featured: false,
+    logo: "🔀",
+    domain: "diagrflow.com",
+    pros: [
+          "Free with no watermark",
+          "Exports SVG as well as PNG",
+          "Preview updates before export",
+          "No diagram software needed"
+    ],
+    cons: [
+          "Only makes PRISMA flow diagrams",
+          "Does not screen studies or manage references",
+          "Check the result against the official PRISMA template before submitting"
+    ],
+    useCases: [
+          "Graduate student preparing a systematic review",
+          "Research team updating counts after a new search",
+          "Author replacing a low-resolution figure for a journal"
+    ],
+  },
 ];
