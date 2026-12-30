@@ -1507,4 +1507,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Host running a prize draw or Secret Santa"
     ],
   },
+  {
+    slug: "lossyinfo",
+    name: "LossyInfo",
+    tagline: "Free browser tools and sourced fact checks for people who work with information",
+    description: "LossyInfo pairs small browser tools with a Claim Ledger, a set of fact checks that link to their sources. The tools include a JPEG compression comparison, a timeline maker, a tracking link cleaner and a historical US dollar calculator. Files and links stay in your browser, and paid research help is available for creators.",
+    category: "automation",
+    tags: ["fact checking","link cleaner","timeline maker","image compression","free tool"],
+    url: "https://lossyinfo.xyz/",
+    pricing: "free",
+    featured: false,
+    logo: "🔍",
+    domain: "lossyinfo.xyz",
+    pros: [
+          "Tools are free",
+          "Files stay in your browser",
+          "Claim checks link to sources",
+          "Explains the limits of each tool"
+    ],
+    cons: [
+          "Small set of tools",
+          "Claim Ledger covers a narrow range of topics",
+          "One-person project"
+    ],
+    useCases: [
+          "Removing tracking codes before sharing a link",
+          "Comparing image quality with file size",
+          "Putting dates in order for an article or script"
+    ],
+  },
 ];
