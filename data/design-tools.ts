@@ -1278,4 +1278,33 @@ export const DESIGN_TOOLS: DesignTool[] = [
           "Designer looking for a starting shape"
     ],
   },
+  {
+    slug: "png-to-favicon",
+    name: "PNG to Favicon Converter",
+    tagline: "Turn an image into a complete favicon package with ready-to-use HTML",
+    description: "PNG to Favicon Converter creates the icon files a modern website needs, including ICO, Apple Touch and Android sizes plus a web manifest. It accepts PNG, JPG, SVG, WebP and GIF images up to 5 MB, and the site says files are converted in your browser. It also offers a favicon checker, text and emoji icons, and guides for common website builders.",
+    category: "asset-management",
+    tags: ["favicon","icon generator","web design","web manifest","free tool"],
+    url: "https://pngtofavicon.com/",
+    pricing: "free",
+    featured: false,
+    logo: "🌟",
+    domain: "pngtofavicon.com",
+    pros: [
+          "Free with no account",
+          "Creates all common icon sizes at once",
+          "Provides the HTML to paste into your site",
+          "Includes a favicon checker"
+    ],
+    cons: [
+          "Images are limited to 5 MB",
+          "Detailed logos can be hard to read at small sizes",
+          "Does not design a logo for you"
+    ],
+    useCases: [
+          "Adding a favicon to a new website",
+          "Checking why an icon is not showing",
+          "Creating app icons for a web app"
+    ],
+  },
 ];
