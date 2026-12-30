@@ -1267,4 +1267,33 @@ export const CREATOR_TOOLS: CreatorTool[] = [
           "Covering a face in a short interview"
     ],
   },
+  {
+    slug: "geeklink-voice-to-subtitle",
+    name: "GeekLink Voice to Subtitle",
+    tagline: "Create video subtitles on your own computer with Whisper",
+    description: "GeekLink is a Mac and Windows app that turns speech in videos into timed, editable subtitles without uploading the files. It handles batches, detects speakers and exports SRT or ASS. Speech recognition is free, but some guides on the site say free exports include a small credit line. Paid plans cost $12.99 a month, $99 a year or $129 for life.",
+    category: "video-editing",
+    tags: ["subtitles","whisper","transcription","srt","mac","windows"],
+    url: "https://geeklink.dev/voice-to-subtitle/",
+    pricing: "freemium",
+    featured: false,
+    logo: "💬",
+    domain: "geeklink.dev",
+    pros: [
+          "Videos stay on your computer",
+          "Processes several files at once",
+          "Lifetime license available",
+          "Works on Mac and Windows"
+    ],
+    cons: [
+          "Free exports may include a credit line",
+          "Speed depends on your computer",
+          "AI translation uses paid credits"
+    ],
+    useCases: [
+          "Creator subtitling a series of videos",
+          "Captioning footage that should not be uploaded",
+          "Preparing an SRT file for a video editor"
+    ],
+  },
 ];
