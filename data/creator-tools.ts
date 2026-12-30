@@ -1238,4 +1238,33 @@ export const CREATOR_TOOLS: CreatorTool[] = [
           "Researcher searching several public videos"
     ],
   },
+  {
+    slug: "faceblur",
+    name: "FaceBlur",
+    tagline: "Free browser tool for blurring faces in short videos",
+    description: "FaceBlur finds visible faces in a video and covers them with a mosaic, soft blur or solid block. It accepts MP4, MOV and WebM files up to 90 MB, can remove the audio, and exports without a watermark. The site warns that small, turned or fast-moving faces can be missed, so watch the whole result before you share it.",
+    category: "video-editing",
+    tags: ["face blur","video privacy","anonymization","video editing","free tool"],
+    url: "https://blurfaceinvideo.com/",
+    pricing: "free",
+    featured: false,
+    logo: "🫥",
+    domain: "blurfaceinvideo.com",
+    pros: [
+          "Free with no account or watermark",
+          "Handles several faces in one clip",
+          "Choice of blur, mosaic or solid cover",
+          "Can remove audio"
+    ],
+    cons: [
+          "Can miss some faces",
+          "Files are limited to 90 MB",
+          "Check the privacy policy for how files are handled before using sensitive footage"
+    ],
+    useCases: [
+          "Teacher sharing a classroom clip",
+          "Creator hiding bystanders in a street video",
+          "Covering a face in a short interview"
+    ],
+  },
 ];
