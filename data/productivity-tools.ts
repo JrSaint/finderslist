@@ -1623,4 +1623,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Testing screen sharing before a webinar"
     ],
   },
+  {
+    slug: "pidock",
+    name: "piDock",
+    tagline: "Group Windows desktop files, folders and tools into tidy docks",
+    description: "piDock organizes a crowded Windows desktop into movable docks for files, folders, drives, Git projects and more. An encrypted Vault holds sensitive files and notes, and an optional AI organizer sorts items with a model that runs on your computer. After a 7-day trial it costs a one-time CAD $20 per device, and it is free for some groups, including students and teachers.",
+    category: "automation",
+    tags: ["windows app","desktop organizer","file management","encrypted vault","one-time purchase"],
+    url: "https://www.pidock.com",
+    pricing: "paid",
+    featured: false,
+    logo: "🪟",
+    domain: "pidock.com",
+    pros: [
+          "One-time price",
+          "AI sorting runs locally",
+          "Encrypted Vault for sensitive items",
+          "Free for students, teachers and some other groups"
+    ],
+    cons: [
+          "Windows only",
+          "License covers one device",
+          "Free alternatives exist for basic desktop grouping"
+    ],
+    useCases: [
+          "Clearing a desktop full of files",
+          "Keeping project folders within reach",
+          "Student organizing course material"
+    ],
+  },
 ];
