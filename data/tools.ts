@@ -3544,4 +3544,33 @@ export const TOOLS: Tool[] = [
           "Seeing how other developers write skills"
     ],
   },
+  {
+    slug: "nextlerai-publisher",
+    name: "NextlerAI Publisher",
+    tagline: "WordPress plugin for AI research, long-form drafting, SEO metadata and scheduling",
+    description: "NextlerAI Publisher is a WordPress plugin that researches topics, drafts articles of 1,000 to 10,000 words, and adds SEO metadata, links and images. Posts can be saved as drafts, sent for review or published on a schedule. You connect your own OpenAI, Gemini, Claude or Grok key, so AI usage is billed separately from the annual or lifetime licence.",
+    category: "marketing",
+    tags: ["wordpress plugin","ai writing","seo","content automation","scheduling"],
+    url: "https://nextlerai.com/product/nextlerai-publisher/",
+    pricing: "paid",
+    featured: false,
+    logo: "📰",
+    domain: "nextlerai.com",
+    pros: [
+          "Works with several AI providers through your own keys",
+          "Supports Yoast, Rank Math, SEOPress and AIOSEO",
+          "Drafts can be held for review",
+          "Lifetime licence available as well as annual"
+    ],
+    cons: [
+          "AI provider costs are extra",
+          "Unreviewed bulk publishing can hurt quality and search visibility",
+          "Few independent reviews"
+    ],
+    useCases: [
+          "Site owner drafting articles inside WordPress",
+          "Agency scheduling posts across client sites",
+          "Multilingual site using WPML or Polylang"
+    ],
+  },
 ];
