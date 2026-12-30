@@ -711,4 +711,33 @@ export const SEO_TOOL_TOOLS: SeoToolTool[] = [
           "Finding what an expert said about an SEO topic"
     ],
   },
+  {
+    slug: "wranker",
+    name: "Wranker",
+    tagline: "SEO platform for audits, content, local listings and client reports",
+    description: "Wranker combines site audits, keyword research, backlink and competitor analysis, content editing and local SEO in one platform. It connects to Google Search Console and GA4 and can turn audit findings into tasks and branded reports. Several single-page tools are free, but we could not find public prices for the full platform.",
+    category: "all-in-one",
+    tags: ["seo platform","site audit","local seo","content optimization","agency reporting"],
+    url: "https://wranker.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "📈",
+    domain: "wranker.com",
+    pros: [
+          "Covers technical, content and local SEO",
+          "Free tools for quick page checks",
+          "Turns audit issues into tasks",
+          "Branded reports for agencies"
+    ],
+    cons: [
+          "Prices for the full platform are hard to find",
+          "Few independent reviews",
+          "Paid media and social integrations are still planned"
+    ],
+    useCases: [
+          "Agency reporting on several client sites",
+          "Checking one page before publishing",
+          "Local business managing its listings"
+    ],
+  },
 ];
