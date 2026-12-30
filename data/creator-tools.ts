@@ -1180,4 +1180,33 @@ export const CREATOR_TOOLS: CreatorTool[] = [
           "Making a short test tone for a video"
     ],
   },
+  {
+    slug: "iscribby",
+    name: "iScribby",
+    tagline: "Draw over your live screen on Windows with a keyboard shortcut",
+    description: "iScribby is a Windows app for drawing on top of whatever is on your screen, including full-screen apps and games. Press a shortcut to start, draw with a pen, arrow or shape, then press it again to return to work. It is still in development, and its premium features are currently free, though the developer says that may change.",
+    category: "screen-recording",
+    tags: ["screen annotation","windows app","presentations","tutorials","drawing"],
+    url: "https://iscribby.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "✏️",
+    domain: "iscribby.com",
+    pros: [
+          "Works over full-screen apps",
+          "Shortcut keeps interruptions short",
+          "Lines, arrows, shapes and fading ink",
+          "Whiteboard, blackboard and freeze-frame backgrounds"
+    ],
+    cons: [
+          "Windows only",
+          "Still an early version",
+          "Premium features may become paid later"
+    ],
+    useCases: [
+          "Pointing things out during a live demo",
+          "Marking up steps while recording a tutorial",
+          "Teaching over a shared screen"
+    ],
+  },
 ];
