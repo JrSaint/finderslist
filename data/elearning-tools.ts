@@ -718,4 +718,33 @@ export const ELEARNING_TOOLS: ElearningTool[] = [
           "Checking a statistics homework answer"
     ],
   },
+  {
+    slug: "flow-for-teachers",
+    name: "Flow for Teachers",
+    tagline: "Free planner for lessons, classes and homework, with a student hub",
+    description: "Flow for Teachers brings lesson plans, classes and the teaching week into one planner. Teachers can share lessons and homework with students through a Student Hub, and use a FlowBoard in class. It is free, with ads on teacher pages after the first 60 days unless you pay to remove them, and its listing says it does not use AI.",
+    category: "lms",
+    tags: ["lesson planning","teacher planner","homework","student communication","free tool"],
+    url: "https://flowforteachers.com/en",
+    pricing: "freemium",
+    featured: false,
+    logo: "🍎",
+    domain: "flowforteachers.com",
+    pros: [
+          "Core planner is free",
+          "Shares homework and messages with students",
+          "First 60 days have no ads",
+          "Made for individual teachers"
+    ],
+    cons: [
+          "Ads appear on teacher pages after 60 days unless you pay",
+          "No parent accounts yet",
+          "New product without independent reviews"
+    ],
+    useCases: [
+          "Teacher planning a week across several classes",
+          "Sharing homework in one place",
+          "Moving from a paper planner"
+    ],
+  },
 ];
