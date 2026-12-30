@@ -658,4 +658,33 @@ export const PROJECT_MANAGEMENT_TOOLS: ProjectManagementTool[] = [
           "Client viewing project progress without a paid seat"
     ],
   },
+  {
+    slug: "kolapp",
+    name: "KolApp",
+    tagline: "Project management with resource scheduling, capacity and budget tracking",
+    description: "KolApp combines project planning with resource scheduling, so managers can see both the work and who is available to do it. It includes Gantt charts, Kanban boards, workload views, budgets and automation, and can also schedule rooms, vehicles and equipment. Resource scheduling starts at about $5 per user a month and full project plans at about $9, with a 14-day trial.",
+    category: "resource-planning",
+    tags: ["resource scheduling","capacity planning","gantt charts","workload","budgets"],
+    url: "https://kolapp.com/",
+    pricing: "paid",
+    featured: false,
+    logo: "📊",
+    domain: "kolapp.com",
+    pros: [
+          "Shows projects and team capacity together",
+          "Schedules equipment and rooms as well as people",
+          "Low entry price",
+          "Trial does not require a card"
+    ],
+    cons: [
+          "No permanent free plan",
+          "Advanced capacity and budget features need higher plans",
+          "We found few independent reviews"
+    ],
+    useCases: [
+          "Agency balancing staff across client projects",
+          "Company booking shared equipment",
+          "Manager spotting overloaded team members"
+    ],
+  },
 ];
