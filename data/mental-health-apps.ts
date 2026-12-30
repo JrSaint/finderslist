@@ -687,4 +687,33 @@ export const MENTAL_HEALTH_TOOLS: MentalHealthTool[] = [
           "Users pairing a daily session with a short reflective journal entry"
     ],
   },
+  {
+    slug: "innercanvas",
+    name: "InnerCanvas",
+    tagline: "AI-guided drawing exercises for private journaling and self-reflection",
+    description: "InnerCanvas asks you to make a simple drawing, then uses AI to produce a written reflection you can use as a journaling prompt. It offers 15 drawing exercises, including versions of well-known projective tests, and describes its reports as non-diagnostic. Two preview credits are free, and a complete report costs $4.99 with no subscription.",
+    category: "mood-tracking",
+    tags: ["drawing","self-reflection","journaling","ai reports","self-awareness"],
+    url: "https://innercanvas.app",
+    pricing: "freemium",
+    featured: false,
+    logo: "🎨",
+    domain: "innercanvas.app",
+    pros: [
+          "An option for people who find writing hard to start",
+          "Free previews before buying",
+          "Pay per report, with no subscription",
+          "Sample reports are available to read first"
+    ],
+    cons: [
+          "Free previews show only part of each report",
+          "Drawing interpretation has limited scientific support",
+          "Not a diagnosis or a replacement for therapy"
+    ],
+    useCases: [
+          "Starting a journal entry from a sketch",
+          "Exploring a feeling that is hard to put into words",
+          "Taking a creative break for reflection"
+    ],
+  },
 ];
