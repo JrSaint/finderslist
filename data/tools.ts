@@ -3602,4 +3602,33 @@ export const TOOLS: Tool[] = [
           "Working out how many beads to buy"
     ],
   },
+  {
+    slug: "digibouquet-ai",
+    name: "DigiBouquet AI",
+    tagline: "Build or generate a digital bouquet with a note and share it as a link",
+    description: "DigiBouquet AI lets you arrange a virtual bouquet by hand or generate one from a prompt, then add a note and share it as a link or PNG. The manual builder is free, and recipients do not need an app. AI bouquets use one-time credit packs starting at $0.99, with no subscription.",
+    category: "image",
+    tags: ["digital flowers","ecards","ai gifts","greeting cards","image generator"],
+    url: "https://digibouquetai.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "💐",
+    domain: "digibouquetai.com",
+    pros: [
+          "Manual builder is free without an account",
+          "Recipients open a link, with no app needed",
+          "One-time credit packs instead of a subscription",
+          "Credits do not expire"
+    ],
+    cons: [
+          "AI images made with free credits are watermarked",
+          "The pricing page says it is all free, but AI generation is paid",
+          "Digital only, with no real flowers delivered"
+    ],
+    useCases: [
+          "Sending a last-minute birthday greeting",
+          "Sharing a sympathy note from far away",
+          "Adding a small surprise to a message"
+    ],
+  },
 ];
