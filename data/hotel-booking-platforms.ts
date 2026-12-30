@@ -530,4 +530,33 @@ export const HOTEL_BOOKING_TOOLS: HotelBookingTool[] = [
       "Asia-based traveler wanting competitive pricing on regional flights and hotels",
     ],
   },
+  {
+    slug: "cruise-terminal-hotels",
+    name: "Cruise Terminal Hotels",
+    tagline: "Find hotels close to the right cruise terminal, with transfer guidance",
+    description: "Cruise Terminal Hotels starts from your departure port and helps you compare nearby places to stay before or after a cruise. Its port guides cover walking times, transfers and which terminal a ship may use, for ports such as Miami, Galveston and Rotterdam. It is a planning aid, so confirm the terminal with your cruise line before booking.",
+    category: "budget",
+    tags: ["cruise hotels","port hotels","pre-cruise stay","travel planning","hotel search"],
+    url: "https://cruiseterminalhotels.com",
+    pricing: "free",
+    featured: false,
+    logo: "🚢",
+    domain: "cruiseterminalhotels.com",
+    pros: [
+          "Organized by port and terminal",
+          "Includes walking times and transfer notes",
+          "Free to use",
+          "Covers ports in several countries"
+    ],
+    cons: [
+          "Only useful for cruise travelers",
+          "Detailed guides cover only some ports",
+          "Ratings and walking times are approximate"
+    ],
+    useCases: [
+          "Booking a room the night before embarkation",
+          "Choosing between hotels near two terminals in one city",
+          "Planning a short stay after a cruise"
+    ],
+  },
 ];
