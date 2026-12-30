@@ -712,4 +712,33 @@ export const ATS_TOOLS: ATSTool[] = [
           "Startup founder hiring a first engineer directly"
     ],
   },
+  {
+    slug: "penroll",
+    name: "Penroll",
+    tagline: "Hiring workspace for small teams, paid per hire instead of by subscription",
+    description: "Penroll helps founders and small teams write job posts, review CVs, run interviews and draft offer letters. Its AI scores each CV against your criteria and shows the evidence, while the final decision stays with your team. The first hire is free for up to 10 candidate reviews, and one-time packages start at $19.",
+    category: "ats-platform",
+    tags: ["applicant tracking","cv screening","small teams","offer letters","one-time pricing"],
+    url: "https://penroll.app",
+    pricing: "freemium",
+    featured: false,
+    logo: "🧑‍💼",
+    domain: "penroll.app",
+    pros: [
+          "No subscription",
+          "First hire is free without a card",
+          "Shows the reasons behind each CV score",
+          "Does not reject candidates automatically"
+    ],
+    cons: [
+          "Each package limits the number of candidate reviews",
+          "AI scoring can carry bias, so check it carefully",
+          "Offer letters still need a legal review"
+    ],
+    useCases: [
+          "Founder hiring a first employee",
+          "Small company that hires a few times a year",
+          "Preparing interview questions from a CV"
+    ],
+  },
 ];
