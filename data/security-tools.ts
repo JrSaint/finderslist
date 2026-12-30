@@ -938,4 +938,33 @@ export const SECURITY_TOOLS: SecurityTool[] = [
           "Helping a Spanish-speaking relative choose safer passwords"
     ],
   },
+  {
+    slug: "shadowwatch",
+    name: "ShadowWatch",
+    tagline: "Browser-based monitoring of how employees use AI tools",
+    description: "ShadowWatch helps IT teams see which AI tools employees use and flag sensitive data before it is submitted. It works through an extension for Chrome, Edge, Brave and Firefox, with policies and an audit trail for compliance. Up to 10 devices are free, and Pro costs $4 per device a month. The site also uses the name Shadow Defend for the product.",
+    category: "compliance",
+    tags: ["ai governance","shadow ai","data loss prevention","browser extension","audit trail"],
+    url: "https://shadowwatch.ai",
+    pricing: "freemium",
+    featured: false,
+    logo: "🕶️",
+    domain: "shadowwatch.ai",
+    pros: [
+          "Free for up to 10 devices",
+          "No network changes needed",
+          "Warns before sensitive data is shared",
+          "Works with the main desktop browsers"
+    ],
+    cons: [
+          "Sees only browser activity, not desktop apps",
+          "Employees should be told about monitoring",
+          "Uses two product names, which can be confusing"
+    ],
+    useCases: [
+          "IT team finding unapproved AI tools",
+          "Small company writing its first AI policy",
+          "Collecting records for a compliance review"
+    ],
+  },
 ];
