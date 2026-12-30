@@ -1391,4 +1391,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Occasional user who does not want a monthly plan"
     ],
   },
+  {
+    slug: "handy-tools",
+    name: "Handy",
+    tagline: "Free collection of 32 web tools for text, webpages, images, PDFs and data",
+    description: "Handy gathers 32 small online utilities in one multilingual site, covering text, webpages, images, PDFs, developer data and a few AI tasks. You can search by name or filter by use case, and nothing needs installing. It also includes some tools built around Chinese cultural references, which sets it apart from the usual converter sites.",
+    category: "automation",
+    tags: ["online tools","pdf tools","image tools","text tools","multilingual","free tool"],
+    url: "https://tools.parryqiu.com/en",
+    pricing: "free",
+    featured: false,
+    logo: "🧰",
+    domain: "tools.parryqiu.com",
+    pros: [
+          "Free to use",
+          "Nothing to install",
+          "Search and use-case filters",
+          "Available in several languages"
+    ],
+    cons: [
+          "Smaller range than the largest utility sites",
+          "Individual tools are basic next to dedicated apps",
+          "We found no independent reviews"
+    ],
+    useCases: [
+          "Cleaning up a block of text",
+          "Making a quick change to an image or PDF",
+          "Formatting data during development work"
+    ],
+  },
 ];
