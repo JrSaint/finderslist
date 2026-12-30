@@ -150,4 +150,33 @@ export const INVOICING_TOOLS: InvoicingTool[] = [
           "Small agencies wanting branded invoices without an accounting suite"
     ],
   },
+  {
+    slug: "turf-landscape-invoice-quotes",
+    name: "Turf: Landscape Invoice Quotes",
+    tagline: "Estimates and invoices for lawn-care and landscaping crews on iPhone and iPad",
+    description: "Turf is an iPhone and iPad app for landscapers and lawn-care businesses that need to send estimates and invoices from the job site. It stores customer and property details, handles recurring invoices, creates PDFs and works offline. The download is free, and Pro costs $5.99 a month or $49.99 a year in the US.",
+    category: "invoicing-software",
+    tags: ["landscaping","lawn care","estimates","invoices","iphone","ipad"],
+    url: "https://apps.apple.com/us/app/turf-landscape-invoice-quotes/id6761702326",
+    pricing: "freemium",
+    featured: false,
+    logo: "🌿",
+    domain: "apps.apple.com",
+    pros: [
+          "Built around landscaping jobs",
+          "Works offline on site",
+          "Recurring invoices for regular customers",
+          "Low yearly price"
+    ],
+    cons: [
+          "iPhone and iPad only",
+          "Too few App Store ratings to show an average",
+          "Lacks the scheduling and dispatch tools of full field service software"
+    ],
+    useCases: [
+          "Solo landscaper quoting a job on site",
+          "Lawn-care business billing weekly customers",
+          "Small crew replacing paper invoices"
+    ],
+  },
 ];
