@@ -1449,4 +1449,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Author replacing a low-resolution figure for a journal"
     ],
   },
+  {
+    slug: "pressplayed",
+    name: "PressPlayed",
+    tagline: "RSS and news reader that reads articles aloud, one after another",
+    description: "PressPlayed is a browser-based RSS reader for people who would rather listen than scroll. Add feeds, import an OPML file or follow a topic, and it narrates each article before moving to the next. It reads the text publishers make available and does not write AI summaries, so paywalled or shortened feeds may play only in part.",
+    category: "note-taking",
+    tags: ["rss reader","text to speech","news","opml","listening"],
+    url: "https://pressplayed.com/",
+    pricing: "free",
+    featured: false,
+    logo: "▶️",
+    domain: "pressplayed.com",
+    pros: [
+          "Moves to the next article automatically",
+          "Imports feeds from other readers through OPML",
+          "Can be tried without an email address",
+          "Designed to keep playing with the phone locked"
+    ],
+    cons: [
+          "Daily narration allowance",
+          "Needs an internet connection",
+          "Paywalled and summary-only feeds may not play in full"
+    ],
+    useCases: [
+          "Catching up on industry news during a commute",
+          "Listening to blogs while doing chores",
+          "Moving an existing feed list to an audio reader"
+    ],
+  },
 ];
