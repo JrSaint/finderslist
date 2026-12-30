@@ -422,4 +422,33 @@ export const ECOMMERCE_PLATFORM_TOOLS: EcommercePlatformTool[] = [
           "Small businesses needing combined sales and customer support tools"
     ],
   },
+  {
+    slug: "shopaccino",
+    name: "Shopaccino",
+    tagline: "Hosted ecommerce for wholesale and retail sales from one system",
+    description: "Shopaccino is a hosted ecommerce platform for manufacturers, exporters, distributors and consumer brands that sell both wholesale and retail. It includes multi-currency checkout, inventory across several warehouses, and mobile apps, and it does not charge its own transaction fee. Third-party listings show plans from about $20 a month, with a 14-day trial.",
+    category: "b2b",
+    tags: ["b2b ecommerce","wholesale","multi-currency","inventory","manufacturers"],
+    url: "https://www.shopaccino.com/",
+    pricing: "paid",
+    featured: false,
+    logo: "🏭",
+    domain: "shopaccino.com",
+    pros: [
+          "Handles wholesale and retail together",
+          "No platform transaction fee",
+          "Multi-warehouse inventory",
+          "Rated well by reviewers on G2"
+    ],
+    cons: [
+          "No free plan after the trial",
+          "Some features need a higher plan",
+          "Smaller app ecosystem than Shopify"
+    ],
+    useCases: [
+          "Manufacturer adding online wholesale orders",
+          "Exporter selling in several currencies",
+          "Brand combining a shop with dealer ordering"
+    ],
+  },
 ];
