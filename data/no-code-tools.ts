@@ -629,4 +629,33 @@ export const NO_CODE_TOOLS: NoCodeTool[] = [
           "Founder automating a routine operations report"
     ],
   },
+  {
+    slug: "dotallio",
+    name: "Dotallio",
+    tagline: "Describe a workflow and get a working app with boards, forms and dashboards",
+    description: "Dotallio builds small business apps from a conversation, for people who do not write code. It assembles them from ready-made parts such as boards, forms, dashboards and documents, so you can keep editing the result. The free plan includes 25 AI credits a month, and the Member plan costs $59.99 a month with 500 credits and API access.",
+    category: "app-builders",
+    tags: ["ai app builder","no-code","forms","dashboards","small teams"],
+    url: "https://www.dotallio.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "🧱",
+    domain: "dotallio.com",
+    pros: [
+          "Starts from a plain-language description",
+          "Apps stay editable after they are built",
+          "Free plan needs no card",
+          "Combines boards, forms and documents"
+    ],
+    cons: [
+          "Large price jump from the free plan to Member",
+          "Free plan has few AI credits and no API",
+          "You are limited to the building blocks it provides"
+    ],
+    useCases: [
+          "Small team replacing a shared spreadsheet",
+          "Consultant building a client intake process",
+          "Founder tracking tasks before a launch"
+    ],
+  },
 ];
