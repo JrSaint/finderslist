@@ -687,4 +687,33 @@ export const PROJECT_MANAGEMENT_TOOLS: ProjectManagementTool[] = [
           "Manager spotting overloaded team members"
     ],
   },
+  {
+    slug: "nozzio",
+    name: "Nozzio",
+    tagline: "Wedding planning workspace for guests, RSVPs, budget, tasks and seating",
+    description: "Nozzio is a planning workspace built for weddings. Couples can manage the guest list, personal RSVP links, budget, tasks, seating plan and wedding website in one place. The free plan covers up to 50 people and five tables, while Premium raises the limits and lets you invite collaborators.",
+    category: "all-in-one",
+    tags: ["wedding planning","guest list","rsvp","seating plan","event planning"],
+    url: "https://nozzio.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "💍",
+    domain: "nozzio.com",
+    pros: [
+          "Guests can RSVP without an account",
+          "Wedding website included on the free plan",
+          "No ads on invitations or RSVP pages",
+          "Brings budget, tasks and seating together"
+    ],
+    cons: [
+          "Free plan is limited to 50 people",
+          "Inviting collaborators requires Premium",
+          "Not suited to general project management"
+    ],
+    useCases: [
+          "Couple planning a small wedding",
+          "Tracking RSVP replies as they arrive",
+          "Arranging a seating plan as guests confirm"
+    ],
+  },
 ];
