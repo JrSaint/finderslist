@@ -1594,4 +1594,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Arranging file windows without another app"
     ],
   },
+  {
+    slug: "device-test",
+    name: "Device-Test",
+    tagline: "Check your microphone, camera and screen sharing before a call",
+    description: "Device-Test is a free browser tool for checking your microphone, webcam and screen sharing before a meeting or recording. It shows a live sound level, a camera preview and your browser's sharing options, and the site says nothing is recorded or sent. It cannot check settings inside Zoom, Meet or Teams, so use their own preview as well.",
+    category: "communication",
+    tags: ["microphone test","webcam test","screen sharing","video calls","free tool"],
+    url: "https://device-test.com",
+    pricing: "free",
+    featured: false,
+    logo: "🎤",
+    domain: "device-test.com",
+    pros: [
+          "Free with no account",
+          "Tests run in your browser",
+          "Lets you choose between several cameras",
+          "Explains what it cannot check"
+    ],
+    cons: [
+          "Does not test your meeting app's settings",
+          "Does not measure internet speed",
+          "Most meeting apps include a basic preview"
+    ],
+    useCases: [
+          "Checking a new headset before an interview",
+          "Helping a relative fix a camera",
+          "Testing screen sharing before a webinar"
+    ],
+  },
 ];
