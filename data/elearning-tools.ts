@@ -689,4 +689,33 @@ export const ELEARNING_TOOLS: ElearningTool[] = [
           "Preparing to explain a plan to an instructor"
     ],
   },
+  {
+    slug: "calculator-campus",
+    name: "Calculator Campus",
+    tagline: "Free grade, GPA and classroom calculators that show how the answer is worked out",
+    description: "Calculator Campus offers free calculators for grades, GPA, percentages, statistics and other classroom sums. Each page explains the method and gives worked examples, so students can check the result. Teachers can also use the quiz calculator as a quick grading chart, although letter grades still depend on their own class policy.",
+    category: "microlearning",
+    tags: ["gpa calculator","grade calculator","statistics","teachers","students","free tool"],
+    url: "https://www.calculatorcampus.com/",
+    pricing: "free",
+    featured: false,
+    logo: "🧮",
+    domain: "calculatorcampus.com",
+    pros: [
+          "Free to use",
+          "Shows methods and worked examples",
+          "Grading chart for teachers",
+          "States what each calculator cannot account for"
+    ],
+    cons: [
+          "Does not know your school's grading policy",
+          "Uses AI in drafting its pages, with human editing",
+          "Does not track grades over time"
+    ],
+    useCases: [
+          "Student working out the final exam score they need",
+          "Teacher grading a short quiz",
+          "Checking a statistics homework answer"
+    ],
+  },
 ];
