@@ -745,4 +745,33 @@ export const MENTAL_HEALTH_TOOLS: MentalHealthTool[] = [
           "Listening to a short session before sleep"
     ],
   },
+  {
+    slug: "leaflo",
+    name: "Leaflo",
+    tagline: "Private guided journal for working through difficult emotions on iPhone",
+    description: "Leaflo is an iPhone journal that offers guided prompts instead of a blank page. Its developer describes the approach as inspired by cognitive behavioral therapy: you name what happened, look at what keeps the feeling going, and choose a next step. Entries stay on your device with optional iCloud backup, and it is a self-help tool, not therapy.",
+    category: "mood-tracking",
+    tags: ["journaling","cbt-inspired","mood check-in","privacy","iphone"],
+    url: "https://leaflo.app",
+    pricing: "freemium",
+    featured: false,
+    logo: "🍃",
+    domain: "leaflo.app",
+    pros: [
+          "Core journaling is free",
+          "No account needed",
+          "PIN or biometric lock",
+          "Exports notes as Markdown or PDF"
+    ],
+    cons: [
+          "iPhone only, and needs iOS 18.2 or later",
+          "Too few App Store ratings to show an average",
+          "Not a replacement for professional care"
+    ],
+    useCases: [
+          "Writing after a stressful conversation",
+          "Building a short evening reflection habit",
+          "Keeping private notes to discuss with a therapist"
+    ],
+  },
 ];
