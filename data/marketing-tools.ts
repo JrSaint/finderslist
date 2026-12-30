@@ -1394,4 +1394,33 @@ export const MARKETING_TOOLS: MarketingTool[] = [
           "Founder tracking what competitors publish"
     ],
   },
+  {
+    slug: "admapix",
+    name: "AdMapix",
+    tagline: "Research competitor ads, app rankings and download estimates in one place",
+    description: "AdMapix lets growth teams search competitor ads across Meta, Google, TikTok, YouTube and Apple Search Ads, then study the hooks and calls to action. It also tracks app rankings with estimates for downloads and revenue. You can start free, and the official pricing page lists credit-based plans from $49.90 a month.",
+    category: "advertising",
+    tags: ["ad intelligence","competitor research","ad creative","app analytics","mobile games","mcp"],
+    url: "https://www.admapix.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🗺️",
+    domain: "admapix.com",
+    pros: [
+          "Covers several major ad networks",
+          "Combines ad and app store research",
+          "Free way to start",
+          "MCP access for AI assistants"
+    ],
+    cons: [
+          "Usage is limited by credits",
+          "Download and revenue figures are estimates",
+          "Prices differ between the official site and software directories"
+    ],
+    useCases: [
+          "Finding ad ideas before a campaign",
+          "Game studio tracking competing apps",
+          "Agency preparing a competitor report"
+    ],
+  },
 ];
