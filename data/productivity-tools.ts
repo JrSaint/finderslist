@@ -1536,4 +1536,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Putting dates in order for an article or script"
     ],
   },
+  {
+    slug: "everypdftool",
+    name: "EveryPDFTool",
+    tagline: "More than 40 free PDF tools for compressing, merging, converting and checking",
+    description: "EveryPDFTool is a free website for common PDF jobs such as merging, compressing, splitting and converting. It also has less common checks, including page size, metadata and orientation. No account is needed, but files are generally uploaded to its server for processing, so use another option for confidential documents.",
+    category: "automation",
+    tags: ["pdf tools","compress pdf","merge pdf","pdf converter","metadata","free tool"],
+    url: "https://everypdftool.com/",
+    pricing: "free",
+    featured: false,
+    logo: "📄",
+    domain: "everypdftool.com",
+    pros: [
+          "Free with no account",
+          "More than 40 tools",
+          "Useful checks for metadata and page size",
+          "Merges up to 20 files at once"
+    ],
+    cons: [
+          "Files are processed on a server, not on your device",
+          "Compression is limited to 50 MB per file",
+          "Cannot merge password-protected PDFs"
+    ],
+    useCases: [
+          "Shrinking a PDF for an email attachment",
+          "Combining scanned pages into one file",
+          "Checking page sizes before printing"
+    ],
+  },
 ];
