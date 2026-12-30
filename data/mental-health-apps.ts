@@ -716,4 +716,33 @@ export const MENTAL_HEALTH_TOOLS: MentalHealthTool[] = [
           "Taking a creative break for reflection"
     ],
   },
+  {
+    slug: "claridad",
+    name: "Claridad",
+    tagline: "Guided meditation course and sleep sessions in 31 languages",
+    description: "Claridad is a meditation app built around a structured 12-week course, with shorter sessions for sleep, stress and anxiety. It is available on the web, iPhone and Android in 31 languages. Spanish sessions are narrated by a human teacher, while other languages use translated audio, and a subscription is needed after a free first week.",
+    category: "meditation-mindfulness",
+    tags: ["guided meditation","sleep","mindfulness course","spanish","multilingual"],
+    url: "https://claridad.io/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🌤️",
+    domain: "claridad.io",
+    pros: [
+          "Structured course for beginners",
+          "Available in 31 languages",
+          "Human narration in Spanish",
+          "Free first week with no card"
+    ],
+    cons: [
+          "Full course requires a subscription",
+          "Languages other than Spanish use translated audio",
+          "Not a replacement for therapy or medical care"
+    ],
+    useCases: [
+          "Spanish speaker looking for guided meditation",
+          "Beginner who wants a week-by-week plan",
+          "Listening to a short session before sleep"
+    ],
+  },
 ];
