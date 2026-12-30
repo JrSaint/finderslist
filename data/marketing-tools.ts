@@ -1365,4 +1365,33 @@ export const MARKETING_TOOLS: MarketingTool[] = [
           "Pay-per-call network routing and tracking inbound calls"
     ],
   },
+  {
+    slug: "whats-trending",
+    name: "What's Trending",
+    tagline: "Social listening that links content ideas back to the original conversations",
+    description: "What's Trending scans public conversations and competitor content, then turns them into content ideas with links to the original posts. It is aimed at founders, small marketing teams and agencies that want to see the evidence behind a trend. The free plan covers one full market scan, and paid plans start at $20 a month for a weekly scan.",
+    category: "social",
+    tags: ["social listening","content ideas","competitor analysis","trend monitoring","mcp"],
+    url: "https://whatstrending.cc",
+    pricing: "freemium",
+    featured: false,
+    logo: "📡",
+    domain: "whatstrending.cc",
+    pros: [
+          "Ideas link back to source posts",
+          "Free scan needs no card",
+          "Tracks competitor content as well as topics",
+          "API and MCP access on the top plan"
+    ],
+    cons: [
+          "Free plan is limited to one full scan",
+          "Entry paid plan runs only one full scan a week",
+          "New product with few independent reviews"
+    ],
+    useCases: [
+          "Finding timely topics for next week's posts",
+          "Agency backing up a content pitch with real conversations",
+          "Founder tracking what competitors publish"
+    ],
+  },
 ];
