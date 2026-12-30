@@ -3747,4 +3747,33 @@ export const TOOLS: Tool[] = [
           "Translating the wording on your own graphic"
     ],
   },
+  {
+    slug: "productshot-ai",
+    name: "ProductShot AI",
+    tagline: "Create listing photos and lifestyle scenes from one product image",
+    description: "ProductShot AI turns a single product photo into white-background shots, lifestyle scenes, infographics and ad images. Its Product Lock feature is designed to keep the shape, color and label consistent, although you should still check packaging text before publishing. Each image costs 10 credits, and monthly plans start at $19.90.",
+    category: "image",
+    tags: ["product photography","ecommerce","listing images","ai images","ad creative"],
+    url: "https://productshotai.app/",
+    pricing: "freemium",
+    featured: false,
+    logo: "📦",
+    domain: "productshotai.app",
+    pros: [
+          "Covers several listing image types",
+          "Product Lock aims to keep the product accurate",
+          "Free background removal and compression tools",
+          "Annual plans cost about half the monthly rate"
+    ],
+    cons: [
+          "Free credits cover only one or two images",
+          "Small label text can still change",
+          "Similar name to the separate ProductShots.ai"
+    ],
+    useCases: [
+          "Marketplace seller preparing a new listing",
+          "Small brand testing ad images",
+          "Replacing a cluttered background with a clean one"
+    ],
+  },
 ];
