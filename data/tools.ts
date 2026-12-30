@@ -3805,4 +3805,33 @@ export const TOOLS: Tool[] = [
           "Turning written notes into a short presentation"
     ],
   },
+  {
+    slug: "plansmith",
+    name: "PlanSmith",
+    tagline: "Planning files that help AI coding agents scope a business app",
+    description: "PlanSmith sells sets of Markdown files that guide AI coding agents through planning a specific type of software, such as a job board or online store. The agent uses them to ask questions and produce a build specification in AGENTS.md or CLAUDE.md. Each planner is a one-time $49 and works with Claude Code, Cursor and Codex, but it does not write the app for you.",
+    category: "coding",
+    tags: ["ai coding","specifications","agents.md","claude code","planning"],
+    url: "https://plansmith.io/",
+    pricing: "paid",
+    featured: false,
+    logo: "📐",
+    domain: "plansmith.io",
+    pros: [
+          "One-time price with future updates included",
+          "Works with several coding agents",
+          "Helps decide what to leave out",
+          "Plain Markdown files are easy to edit"
+    ],
+    cons: [
+          "Covers a limited set of markets",
+          "Each planner is bought separately",
+          "We found no independent reviews"
+    ],
+    useCases: [
+          "Founder scoping a first version of an app",
+          "Developer starting a client project",
+          "Turning a rough idea into a build plan"
+    ],
+  },
 ];
