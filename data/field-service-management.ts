@@ -582,4 +582,33 @@ export const FIELD_SERVICE_TOOLS: FieldServiceTool[] = [
           "Pool owner finding and tracking a local service professional"
     ],
   },
+  {
+    slug: "tradehand",
+    name: "Tradehand",
+    tagline: "Enquiries, quotes, scheduling and payments for small UK trade businesses",
+    description: "Tradehand helps UK sole traders and small trade businesses answer enquiries, send quotes, book jobs and chase payment. It also includes a local marketplace where customers can find trades. There is no monthly fee for the core service, but the site describes its 5% charge in more than one way, so confirm who pays it before signing up.",
+    category: "scheduling-dispatch",
+    tags: ["uk trades","quotes","job scheduling","payment reminders","sole traders"],
+    url: "https://tradehand.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "🔨",
+    domain: "tradehand.com",
+    pros: [
+          "No monthly fee for the core service",
+          "No charge per lead",
+          "Answers enquiries and drafts quotes",
+          "Chases unpaid invoices"
+    ],
+    cons: [
+          "The 5% charge is explained inconsistently",
+          "Available only in the UK",
+          "We found no independent reviews"
+    ],
+    useCases: [
+          "Plumber missing calls while on a job",
+          "Sole trader sending quotes in the evening",
+          "Small firm chasing late payments"
+    ],
+  },
 ];
