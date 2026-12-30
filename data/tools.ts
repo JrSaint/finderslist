@@ -3776,4 +3776,33 @@ export const TOOLS: Tool[] = [
           "Replacing a cluttered background with a clean one"
     ],
   },
+  {
+    slug: "htmlslides",
+    name: "HtmlSlides",
+    tagline: "Create and share interactive presentations that run in the browser",
+    description: "HtmlSlides makes presentations as HTML decks that you can play in a browser, share by link or embed on a website. You can start from a template or have an AI agent write the deck. The free plan includes 50 MB of storage, and Pro, listed at $9.90 a month, adds text editing, Speaker Mode and video export.",
+    category: "design",
+    tags: ["ai presentations","html slides","slide decks","templates","embedding"],
+    url: "https://www.htmlslides.ai",
+    pricing: "freemium",
+    featured: false,
+    logo: "🖥️",
+    domain: "htmlslides.ai",
+    pros: [
+          "Viewers need only a browser",
+          "Decks can be embedded on a website",
+          "Free plan includes sharing",
+          "Low-cost Pro plan"
+    ],
+    cons: [
+          "Editing text in saved decks requires Pro",
+          "Free storage is limited to 50 MB",
+          "We could not confirm PowerPoint export"
+    ],
+    useCases: [
+          "Embedding a pitch deck on a website",
+          "Teacher sharing an interactive lesson by link",
+          "Turning written notes into a short presentation"
+    ],
+  },
 ];
