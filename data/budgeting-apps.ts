@@ -418,4 +418,33 @@ export const BUDGETING_APP_TOOLS: BudgetingAppTool[] = [
           "Saver tracking progress toward several goals"
     ],
   },
+  {
+    slug: "untilfire",
+    name: "UntilFire",
+    tagline: "FIRE calculator that estimates your number, date and next step",
+    description: "UntilFire estimates how much you need for financial independence and when you might reach it, based on your income, spending and savings. The free calculator works without an account and suggests one next step. Pro costs $9 a month or $79 a year after a 30-day trial.",
+    category: "investment-tracking",
+    tags: ["fire calculator","financial independence","early retirement","savings rate","planning"],
+    url: "https://www.untilfire.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🔥",
+    domain: "untilfire.com",
+    pros: [
+          "Free calculator needs no account",
+          "Sliders show how changes affect your date",
+          "City pages adjust for local living costs",
+          "30-day trial of Pro"
+    ],
+    cons: [
+          "Built on the 25x rule, which may not suit every situation",
+          "Projections depend on the assumptions you enter",
+          "The site does not clearly list which features need Pro"
+    ],
+    useCases: [
+          "Estimating a first FIRE number",
+          "Seeing how a higher savings rate changes the timeline",
+          "Comparing the cost of independence in different cities"
+    ],
+  },
 ];
