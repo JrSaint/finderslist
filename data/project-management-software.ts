@@ -629,4 +629,33 @@ export const PROJECT_MANAGEMENT_TOOLS: ProjectManagementTool[] = [
           "Teams experimenting with human-plus-agent workflows"
     ],
   },
+  {
+    slug: "taskfolk",
+    name: "Taskfolk",
+    tagline: "Project management where AI agents join the board as named members",
+    description: "Taskfolk is a project management tool where people and AI agents work from the same board. Agents connect through MCP or a REST API, pick up tickets, comment and change status, while an Agents hub shows what each one is doing. The free plan covers unlimited members and five projects, and Pro costs $3 per editor a month.",
+    category: "all-in-one",
+    tags: ["ai agents","mcp","task management","team collaboration","rest api"],
+    url: "https://taskfolk.ai",
+    pricing: "freemium",
+    featured: false,
+    logo: "🤝",
+    domain: "taskfolk.ai",
+    pros: [
+          "Agents appear as named team members",
+          "Agents are not billed as seats",
+          "Viewers are free on every plan",
+          "Low price per editor"
+    ],
+    cons: [
+          "Free plan is limited to five projects",
+          "Free plan includes only 25 AI credits a month",
+          "Much newer than Asana, ClickUp or Jira"
+    ],
+    useCases: [
+          "Development team assigning tickets to coding agents",
+          "Small company tracking human and agent work together",
+          "Client viewing project progress without a paid seat"
+    ],
+  },
 ];
