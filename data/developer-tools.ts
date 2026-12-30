@@ -1408,4 +1408,33 @@ export const DEVELOPER_TOOLS: DeveloperTool[] = [
           "Giving an AI assistant access to subscribed data APIs"
     ],
   },
+  {
+    slug: "kivtools",
+    name: "KivTools",
+    tagline: "Free browser tools for JSON, APIs, tokens, code and data",
+    description: "KivTools is a collection of developer utilities for formatting and repairing JSON, testing JSONPath, inspecting JWTs and tidying code. Most work runs locally in the browser, and its privacy page explains which tools make network requests. It also offers PDF and image tools, plus an early desktop version for Mac and Windows.",
+    category: "api-tools",
+    tags: ["json formatter","jwt","openapi","code formatter","browser-based","free tool"],
+    url: "https://kivtools.com/",
+    pricing: "free",
+    featured: false,
+    logo: "🛠️",
+    domain: "kivtools.com",
+    pros: [
+          "Free to use",
+          "Many tools work locally",
+          "Repairs broken JSON as well as formatting it",
+          "Explains which tools use the network"
+    ],
+    cons: [
+          "Some tools do send network requests",
+          "Desktop app is still a preview",
+          "No API testing workspace like Postman or Hoppscotch"
+    ],
+    useCases: [
+          "Fixing invalid JSON from a log",
+          "Checking what is inside a test JWT",
+          "Formatting code before sharing it"
+    ],
+  },
 ];
