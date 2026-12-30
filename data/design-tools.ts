@@ -1249,4 +1249,33 @@ export const DESIGN_TOOLS: DesignTool[] = [
           "Seller preparing a printable pattern"
     ],
   },
+  {
+    slug: "geologo",
+    name: "GeoLogo",
+    tagline: "Free browser tool for creating abstract geometric logos",
+    description: "GeoLogo generates abstract logos from repeated shapes, with controls for symmetry, scale, layout and blending. It was made by Krill Studio, a design studio in Buenos Aires, and runs entirely in the browser. You can export SVG or a transparent PNG and use the result commercially, but the designs are not checked against existing trademarks.",
+    category: "graphic-design",
+    tags: ["logo maker","geometric design","svg","abstract logos","free tool"],
+    url: "https://estudiokrill.com.ar/geologo/",
+    pricing: "free",
+    featured: false,
+    logo: "🔶",
+    domain: "estudiokrill.com.ar",
+    pros: [
+          "Free for personal and commercial use",
+          "Exports SVG and high-resolution PNG",
+          "Designs stay in your browser",
+          "Gives more control than a one-click logo maker"
+    ],
+    cons: [
+          "Creates abstract shapes only",
+          "Does not add text or build a full brand kit",
+          "No trademark check"
+    ],
+    useCases: [
+          "Exploring ideas for a simple logo mark",
+          "Making a pattern or icon for a side project",
+          "Designer looking for a starting shape"
+    ],
+  },
 ];
