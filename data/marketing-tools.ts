@@ -1423,4 +1423,33 @@ export const MARKETING_TOOLS: MarketingTool[] = [
           "Agency preparing a competitor report"
     ],
   },
+  {
+    slug: "adsbud",
+    name: "AdsBud",
+    tagline: "AI assistant for Meta and Google Search ads that asks before making changes",
+    description: "AdsBud watches Meta and Google Search campaigns for wasted spend, tired creative and audience drift. It is read-only by default and waits for approval before changing anything, although an optional Autopilot can make spending cuts within a limit you set. Plans start at $29 a month after a 5-day trial, and Performance Max campaigns are not supported.",
+    category: "advertising",
+    tags: ["meta ads","google ads","ad monitoring","ai agent","mcp"],
+    url: "https://adsbud.ai",
+    pricing: "paid",
+    featured: false,
+    logo: "🌱",
+    domain: "adsbud.ai",
+    pros: [
+          "Asks for approval by default",
+          "Explains the figures behind each suggestion",
+          "Connects to Claude through MCP",
+          "Entry plan suits small advertisers"
+    ],
+    cons: [
+          "Google coverage is limited to Search",
+          "Trial lasts only five days",
+          "We found no independent reviews"
+    ],
+    useCases: [
+          "Solo marketer checking an account each day",
+          "Small agency reviewing client campaigns",
+          "Finding placements that waste budget"
+    ],
+  },
 ];
