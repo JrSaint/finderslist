@@ -1495,4 +1495,33 @@ export const DEVELOPER_TOOLS: DeveloperTool[] = [
           "Checking which icon a site serves"
     ],
   },
+  {
+    slug: "domainscout",
+    name: "DomainScout",
+    tagline: "Check domain availability across 46 extensions and compare registrar prices",
+    description: "DomainScout searches for available domain names across more than 46 extensions and shows what different registrars charge. It suits founders and developers who want a shortlist before buying. You still register the name with a registrar, so confirm the renewal price there first.",
+    category: "api-tools",
+    tags: ["domain search","domain availability","registrar prices","startup names","free tool"],
+    url: "https://domainscout.dev/",
+    pricing: "free",
+    featured: false,
+    logo: "🔭",
+    domain: "domainscout.dev",
+    pros: [
+          "Checks many extensions at once",
+          "Compares prices between registrars",
+          "Free to use",
+          "Simple, focused workflow"
+    ],
+    cons: [
+          "Does not register domains itself",
+          "First-year prices can hide higher renewals",
+          "We found no independent reviews"
+    ],
+    useCases: [
+          "Naming a new side project",
+          "Finding an available alternative to a .com",
+          "Comparing registrars before buying"
+    ],
+  },
 ];
