@@ -1652,4 +1652,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Student organizing course material"
     ],
   },
+  {
+    slug: "turborechner",
+    name: "Turborechner",
+    tagline: "Free percentage, VAT and tip calculators in German and English, with formulas shown",
+    description: "Turborechner is a free set of web calculators centered on percentages, covering increases, decreases, differences, VAT and fraction or decimal conversions. The formula is shown alongside the calculators, which helps when checking homework or an invoice. The site is mainly in German, with an English version of the percentage calculator.",
+    category: "automation",
+    tags: ["percentage calculator","vat","german","tip calculator","free tool"],
+    url: "https://turborechner.de/prozentrechner",
+    pricing: "free",
+    featured: false,
+    logo: "➗",
+    domain: "turborechner.de",
+    pros: [
+          "Free to use",
+          "Shows the formula as well as the answer",
+          "Handles VAT in both directions",
+          "Separate tools for change, difference and conversions"
+    ],
+    cons: [
+          "Most pages are in German",
+          "Narrow focus on percentage math",
+          "We found no independent reviews"
+    ],
+    useCases: [
+          "Student checking percentage homework",
+          "Freelancer working out VAT on an invoice",
+          "Shopper comparing discounts"
+    ],
+  },
 ];
