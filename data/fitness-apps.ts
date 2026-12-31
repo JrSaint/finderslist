@@ -505,4 +505,33 @@ export const FITNESS_APP_TOOLS: FitnessAppTool[] = [
           "Seeing how activity changes your daily balance"
     ],
   },
+  {
+    slug: "ultimate-nutrient-calculator",
+    name: "Ultimate Nutrient Calculator",
+    tagline: "Excel spreadsheet for tracking vitamins, minerals and macros",
+    description: "Ultimate Nutrient Calculator is a downloadable Excel tracker for people who want more detail than calories and protein. It records macros and micronutrients in a spreadsheet you keep, with a PDF guide included. It is a one-time purchase, and the current price should be checked on the site. It is a tracking aid, not medical or dietary advice.",
+    category: "nutrition-diet",
+    tags: ["nutrition tracker","excel","micronutrients","macros","one-time purchase"],
+    url: "https://www.ultimatenutrientcalculator.com/",
+    pricing: "paid",
+    featured: false,
+    logo: "🥦",
+    domain: "ultimatenutrientcalculator.com",
+    pros: [
+          "Tracks vitamins and minerals as well as macros",
+          "One-time purchase with no subscription",
+          "Your data stays in your own file",
+          "Includes a guide"
+    ],
+    cons: [
+          "No mobile app or barcode scanner",
+          "Requires entering food by hand",
+          "Current price is not clear from the product listing"
+    ],
+    useCases: [
+          "Checking whether a diet is low in certain nutrients",
+          "Spreadsheet user who dislikes subscription apps",
+          "Planning a week of meals in detail"
+    ],
+  },
 ];
