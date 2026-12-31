@@ -1354,4 +1354,33 @@ export const CREATOR_TOOLS: CreatorTool[] = [
           "Collecting public-domain clips for a project"
     ],
   },
+  {
+    slug: "vtt-subtitle-editor",
+    name: "VTT Subtitle Editor",
+    tagline: "Edit, check and export WebVTT subtitles in your browser",
+    description: "VTT Subtitle Editor lets you change subtitle text and timing, shift every cue at once and preview the result against a local video. It warns about overlaps and captions that are hard to read, and can export SRT as well as VTT. It is free without an account, and the site says files are not uploaded.",
+    category: "video-editing",
+    tags: ["subtitles","webvtt","srt","captions","free tool"],
+    url: "https://vttsubtitleeditor.com/",
+    pricing: "free",
+    featured: false,
+    logo: "💬",
+    domain: "vttsubtitleeditor.com",
+    pros: [
+          "Free with no account",
+          "Files are processed in the browser",
+          "Flags format errors before export",
+          "Keeps styling and notes in VTT files"
+    ],
+    cons: [
+          "Does not create subtitles from audio",
+          "SRT export drops styling",
+          "Browser drafts can be lost, so save your work"
+    ],
+    useCases: [
+          "Fixing a typo in a caption file",
+          "Correcting subtitles that run late",
+          "Checking captions before uploading a video"
+    ],
+  },
 ];
