@@ -1855,4 +1855,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Turning a set of photos into one PDF"
     ],
   },
+  {
+    slug: "qr-code-generator-for-business-card",
+    name: "QR Code Generator for Business Card",
+    tagline: "Chrome extension that turns your contact details into a vCard QR code",
+    description: "This Chrome extension makes a QR code that saves your contact details to someone's phone when they scan it. You can include your name, job title, phone number, email, company and website. It does this one job without the extra options of larger QR tools, and the details are visible to anyone who scans the code.",
+    category: "communication",
+    tags: ["qr code","vcard","business card","networking","chrome extension"],
+    url: "https://chromewebstore.google.com/detail/qr-code-generator-for-bus/fmikabjigpmpifjemcdnlemmenlpmpbg",
+    pricing: "free",
+    featured: false,
+    logo: "📇",
+    domain: "chromewebstore.google.com",
+    pros: [
+          "Free to use",
+          "Uses the standard contact format phones recognize",
+          "Quick to set up",
+          "No app needed by the person scanning"
+    ],
+    cons: [
+          "Chrome only",
+          "No logo or color options are mentioned",
+          "You need a new code when your details change"
+    ],
+    useCases: [
+          "Sharing contact details at a conference",
+          "Adding a code to a printed card",
+          "Freelancer putting a code on a slide"
+    ],
+  },
 ];
