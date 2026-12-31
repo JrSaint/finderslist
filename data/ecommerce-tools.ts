@@ -882,4 +882,33 @@ export const ECOMMERCE_TOOLS: EcommerceTool[] = [
           "Moving a store to a new platform"
     ],
   },
+  {
+    slug: "canweship",
+    name: "CanWeShip",
+    tagline: "Check whether USPS, UPS or FedEx will carry a product before you ship it",
+    description: "CanWeShip explains carrier rules for everyday items such as laptops, perfume, nail polish and food. Each page compares USPS, UPS and FedEx for shipments within the lower 48 states and links to official sources. It is a planning guide, not approval to ship, so confirm regulated items with the carrier.",
+    category: "shipping",
+    tags: ["shipping rules","usps","ups","fedex","hazardous materials"],
+    url: "https://canweship.com/can-i-ship/",
+    pricing: "free",
+    featured: false,
+    logo: "📮",
+    domain: "canweship.com",
+    pros: [
+          "Compares three carriers on one page",
+          "Covers common problem items such as batteries",
+          "Links to official carrier rules",
+          "Free to use"
+    ],
+    cons: [
+          "Focused on the lower 48 US states",
+          "Not a replacement for carrier approval",
+          "Does not create labels or quote prices"
+    ],
+    useCases: [
+          "Seller checking how to ship a used phone",
+          "Finding out why perfume needs ground shipping",
+          "Preparing to send food as a gift"
+    ],
+  },
 ];
