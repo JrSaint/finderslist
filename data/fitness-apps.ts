@@ -447,4 +447,33 @@ export const FITNESS_APP_TOOLS: FitnessAppTool[] = [
           "Someone who finds calorie counting tiring"
     ],
   },
+  {
+    slug: "wellypal",
+    name: "WellyPal",
+    tagline: "AI calorie tracker and nutrition coach for iPhone",
+    description: "WellyPal is an iPhone app for logging meals by photo, voice, text or barcode. It tracks calories, macros, water, weight and activity, and an AI coach answers questions about food choices. It is free to download with three days of Premium included, though we could not find the Premium price on the website.",
+    category: "nutrition-diet",
+    tags: ["calorie tracker","ai nutrition","macros","food logging","iphone"],
+    url: "https://www.wellypal.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🥑",
+    domain: "wellypal.com",
+    pros: [
+          "Several ways to log a meal",
+          "Tracks water, weight and activity too",
+          "AI coach for questions about food",
+          "Free to start"
+    ],
+    cons: [
+          "Premium price is not shown on the website",
+          "Photo estimates can be wrong",
+          "Not a replacement for medical or dietary advice"
+    ],
+    useCases: [
+          "Logging meals without typing every ingredient",
+          "Keeping an eye on protein and calories",
+          "Asking for a simple food swap"
+    ],
+  },
 ];
