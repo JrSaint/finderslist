@@ -562,4 +562,33 @@ export const AI_VIDEO_TOOLS: AIVideoTool[] = [
           "Developer adding video generation to an app"
     ],
   },
+  {
+    slug: "cliptrend-ai",
+    name: "ClipTrend.ai",
+    tagline: "Turn photos and prompts into short AI video clips using trend-based templates",
+    description: "ClipTrend.ai is a browser-based generator that animates still images or text prompts into short clips. Its templates are modeled on effects trending on TikTok and YouTube, and it offers several third-party video models from one account. Generation runs on credits, and published prices vary between sources, so check the pricing page before buying.",
+    category: "text-to-video",
+    tags: ["image to video","text to video","tiktok","templates","multi-model"],
+    url: "https://cliptrend.ai/",
+    pricing: "freemium",
+    featured: false,
+    logo: "📈",
+    domain: "cliptrend.ai",
+    pros: [
+          "Templates based on current social trends",
+          "Several video models in one account",
+          "Works from an image or a text prompt",
+          "Nothing to install"
+    ],
+    cons: [
+          "Credit pricing makes heavy use harder to budget",
+          "Relies on third-party models",
+          "Trend templates can date quickly"
+    ],
+    useCases: [
+          "Creator animating a photo for Reels or TikTok",
+          "Marketer testing short video ideas",
+          "Comparing how different models handle one image"
+    ],
+  },
 ];
