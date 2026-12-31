@@ -1452,4 +1452,33 @@ export const DESIGN_TOOLS: DesignTool[] = [
           "Developer finding out why an animation looks wrong"
     ],
   },
+  {
+    slug: "horizonx",
+    name: "HorizonX",
+    tagline: "React and Tailwind components, Figma kits and website sections by subscription",
+    description: "HorizonX is a library of ready-made interface pieces for designers and developers, with React and Tailwind code, Figma templates, dashboards and page sections. It is aimed at people building with tools such as Cursor, Lovable and v0. Plans run from $24.99 to $99.99 a month with limits on premium downloads, and paid plans include a commercial license.",
+    category: "ui-design",
+    tags: ["ui kit","react components","tailwind","figma templates","shadcn"],
+    url: "https://horizonx.so/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🌅",
+    domain: "horizonx.so",
+    pros: [
+          "Code and Figma files in one library",
+          "Commercial license on paid plans",
+          "Annual billing costs about half as much",
+          "Includes full page sections and dashboards"
+    ],
+    cons: [
+          "Premium downloads are limited each month",
+          "No one-time purchase option",
+          "Free component libraries cover many basics"
+    ],
+    useCases: [
+          "Founder building a landing page quickly",
+          "Developer adding polished components to an app",
+          "Freelancer starting client designs from a kit"
+    ],
+  },
 ];
