@@ -3892,4 +3892,33 @@ export const TOOLS: Tool[] = [
           "Showing a photographer the mood you want"
     ],
   },
+  {
+    slug: "ideahunter",
+    name: "IdeaHunter",
+    tagline: "Find app and micro-SaaS ideas backed by public demand signals",
+    description: "IdeaHunter helps solo founders look for product ideas in public complaints, feature requests, job posts and app reviews. Each idea comes with evidence, a suggested first version and ways to test it. A third-party listing shows a free plan with three full ideas a week and Pro at $9.99 a month, so confirm the current price on the site.",
+    category: "research",
+    tags: ["startup ideas","micro-saas","idea validation","market research","indie hackers"],
+    url: "https://ideahunter.today",
+    pricing: "freemium",
+    featured: false,
+    logo: "💡",
+    domain: "ideahunter.today",
+    pros: [
+          "Ideas link back to signs of demand",
+          "Suggests a small first version to build",
+          "Free plan to try",
+          "Low-cost Pro plan"
+    ],
+    cons: [
+          "Public signals do not prove people will pay",
+          "Other users may see the same ideas",
+          "We found no independent reviews"
+    ],
+    useCases: [
+          "Developer looking for a side project",
+          "Founder comparing several niches",
+          "Collecting evidence before talking to customers"
+    ],
+  },
 ];
