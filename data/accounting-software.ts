@@ -366,4 +366,33 @@ export const ACCOUNTING_TOOLS: AccountingTool[] = [
           "Checking a download for duplicate transactions"
     ],
   },
+  {
+    slug: "ajirbook",
+    name: "AjirBook",
+    tagline: "Cloud accounting and ERP for growing businesses in Africa",
+    description: "AjirBook combines double-entry accounting with invoicing, inventory, purchasing, payroll and approvals. It is aimed at African companies that have outgrown spreadsheets, and an Accountant plan covers firms with several clients. Prices start at 20,500 naira a month, billed annually, with setup and integrations quoted separately.",
+    category: "small-business",
+    tags: ["accounting","erp","africa","inventory","payroll"],
+    url: "https://ajirbook.com/",
+    pricing: "paid",
+    featured: false,
+    logo: "📗",
+    domain: "ajirbook.com",
+    pros: [
+          "Accounting and operations in one system",
+          "Local-currency pricing",
+          "Dedicated plan for accounting firms",
+          "Audit trail and approvals on the entry plan"
+    ],
+    cons: [
+          "Billed annually",
+          "Payroll needs the Business plan",
+          "Setup and integrations cost extra"
+    ],
+    useCases: [
+          "Nigerian business replacing spreadsheets",
+          "Accounting firm managing up to ten clients",
+          "Company tracking stock across branches"
+    ],
+  },
 ];
