@@ -1307,4 +1307,33 @@ export const DESIGN_TOOLS: DesignTool[] = [
           "Creating app icons for a web app"
     ],
   },
+  {
+    slug: "epapercraft-shiryu",
+    name: "ePaperCraft SHIRYU",
+    tagline: "Model, unfold and print papercraft from one Windows app",
+    description: "ePaperCraft SHIRYU lets you build a simple 3D shape, color it, unfold it into printable parts and assemble it with scissors and glue. It includes more than 70 ready-made models and does not depend on files from another 3D program. It costs a one-time $5 on Steam or the Microsoft Store and is meant for hobby and classroom use, not precision work.",
+    category: "graphic-design",
+    tags: ["papercraft","3d modeling","windows app","printable crafts","one-time purchase"],
+    url: "https://craft.inazuma7.co.jp/index_en.html",
+    pricing: "paid",
+    featured: false,
+    logo: "🐉",
+    domain: "craft.inazuma7.co.jp",
+    pros: [
+          "Modeling, unfolding and printing in one app",
+          "More than 70 models included",
+          "Low one-time price",
+          "Available in English and Japanese"
+    ],
+    cons: [
+          "Built for Windows",
+          "Best for simple, blocky shapes",
+          "Not suited to high-precision work"
+    ],
+    useCases: [
+          "Hobbyist designing a paper model",
+          "Teacher running a craft lesson",
+          "Beginner learning how 3D shapes unfold"
+    ],
+  },
 ];
