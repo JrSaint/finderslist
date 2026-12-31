@@ -1710,4 +1710,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Dictating a short note into text"
     ],
   },
+  {
+    slug: "cutlistengine",
+    name: "CutListEngine",
+    tagline: "Free cut list optimizer for plywood, MDF and other sheet materials",
+    description: "CutListEngine turns a list of parts into a cutting plan for rectangular sheet goods, taking blade width, margins and grain rotation into account. You can compare free nesting with guillotine layouts and export the plan as CSV, PNG or PDF. The calculator is free without an account, and Pro at $9 a month adds cloud projects and reusable libraries, not better cutting plans.",
+    category: "automation",
+    tags: ["cut list","woodworking","plywood","sheet optimization","free tool"],
+    url: "https://cutlistengine.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🪚",
+    domain: "cutlistengine.com",
+    pros: [
+          "Full calculator is free with no account",
+          "Allows for blade width and margins",
+          "Compares two layout methods",
+          "Exports CSV, PNG and PDF"
+    ],
+    cons: [
+          "Handles rectangular sheets only",
+          "Saving projects to the cloud requires Pro",
+          "Offcut stock is not updated automatically"
+    ],
+    useCases: [
+          "Woodworker planning cabinet parts",
+          "Small shop estimating how many sheets to buy",
+          "DIYer reducing plywood waste"
+    ],
+  },
 ];
