@@ -723,4 +723,33 @@ export const FINANCE_TOOLS: FinanceTool[] = [
           "Checking a freight class before asking for a quote"
     ],
   },
+  {
+    slug: "quoteboundary",
+    name: "QuoteBoundary",
+    tagline: "Free tool for freelancers to price a project and set limits on extra work",
+    description: "QuoteBoundary turns your hours, complexity, revisions and deadline pressure into three quote options. It then drafts client-ready wording on what is included, what is not and how changes are handled. The core tool is free without an account, and an optional template pack costs a one-time $9. Review the wording yourself, since it is not legal advice.",
+    category: "invoicing",
+    tags: ["freelance pricing","project quotes","scope creep","proposals","free tool"],
+    url: "https://quoteboundary.evanguy.chatgpt.site/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🧭",
+    domain: "quoteboundary.evanguy.chatgpt.site",
+    pros: [
+          "Free with no account",
+          "Gives three price levels",
+          "Covers revisions and exclusions",
+          "Optional extras are a one-time cost"
+    ],
+    cons: [
+          "Does not send invoices or contracts",
+          "Hosted on a shared address rather than its own domain",
+          "We found no independent reviews"
+    ],
+    useCases: [
+          "Freelancer quoting a fixed-price job",
+          "Explaining what a price includes",
+          "Responding when a client asks for extra work"
+    ],
+  },
 ];
