@@ -3834,4 +3834,33 @@ export const TOOLS: Tool[] = [
           "Turning a rough idea into a build plan"
     ],
   },
+  {
+    slug: "jpg2excel",
+    name: "JPG2Excel",
+    tagline: "Convert pictures of tables into editable Excel or CSV files",
+    description: "JPG2Excel uses OCR to read tables in photos, scans and screenshots and turn them into XLSX, XLS or CSV files. You can preview the result before downloading, although merged cells and unusual layouts may need fixing by hand. Free use covers two single-image conversions a day, so check amounts and dates against the original before relying on them.",
+    category: "productivity",
+    tags: ["ocr","image to excel","table extraction","spreadsheets","csv"],
+    url: "https://jpg2excel.app",
+    pricing: "freemium",
+    featured: false,
+    logo: "📊",
+    domain: "jpg2excel.app",
+    pros: [
+          "Exports XLSX, XLS and CSV",
+          "Preview before download",
+          "Keeps rows and columns editable",
+          "Free daily conversions"
+    ],
+    cons: [
+          "Free use is limited to two images a day",
+          "Complex tables need manual cleanup",
+          "Images are processed on a server"
+    ],
+    useCases: [
+          "Turning a photographed worksheet into a spreadsheet",
+          "Reusing a table from a screenshot",
+          "Digitizing a printed price list"
+    ],
+  },
 ];
