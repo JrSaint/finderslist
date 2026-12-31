@@ -264,4 +264,33 @@ export const REAL_ESTATE_TOOLS: RealEstateTool[] = [
           "Investor estimating returns on a rental"
     ],
   },
+  {
+    slug: "mapgrid",
+    name: "MapGrid",
+    tagline: "Property map with parcels, flood zones, regulations and tax sale dates",
+    description: "MapGrid puts parcel data, flood zones, regulatory layers and environmental risk on one interactive map for land and property research. Parcel coverage includes 16 states and Washington, DC, and the site lists what each layer covers. The free Explorer plan allows 10 parcel lookups a day, with paid plans from $39 a month and a 14-day trial.",
+    category: "investor-tools",
+    tags: ["parcel data","gis","flood zones","tax sales","land research"],
+    url: "https://mapgrid.us/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🗺️",
+    domain: "mapgrid.us",
+    pros: [
+          "Several property data layers on one map",
+          "Free plan without a card",
+          "Publishes its data sources and coverage",
+          "API for developers"
+    ],
+    cons: [
+          "Parcel data does not cover every state",
+          "Free plan is limited to 10 lookups a day",
+          "Confirm findings with the local authority before buying"
+    ],
+    useCases: [
+          "Checking flood risk before making an offer",
+          "Investor researching tax sale properties",
+          "Land buyer comparing zoning limits"
+    ],
+  },
 ];
