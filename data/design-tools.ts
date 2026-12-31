@@ -1423,4 +1423,33 @@ export const DESIGN_TOOLS: DesignTool[] = [
           "Checking accents before launching a translated site"
     ],
   },
+  {
+    slug: "animated-webp-viewer",
+    name: "Animated WebP Viewer",
+    tagline: "Pause, step through and export frames from animated WebP files",
+    description: "Animated WebP Viewer opens an animated image in the browser so you can pause it, change its speed and move one frame at a time. You can save a single frame as a PNG or export up to 500 at once with timing data. It is free, files stay on your device, and an offline version is available.",
+    category: "motion",
+    tags: ["webp","animation","frame export","image viewer","free tool"],
+    url: "https://animatedwebpviewer.com/",
+    pricing: "free",
+    featured: false,
+    logo: "🎞️",
+    domain: "animatedwebpviewer.com",
+    pros: [
+          "Free, with files kept on your device",
+          "Frame-by-frame controls",
+          "Exports PNG frames with timing data",
+          "Offline version available"
+    ],
+    cons: [
+          "Works with WebP only",
+          "Does not edit or create animations",
+          "Files are limited to 100 MB"
+    ],
+    useCases: [
+          "Checking the timing of a web animation",
+          "Saving one frame as a still image",
+          "Developer finding out why an animation looks wrong"
+    ],
+  },
 ];
