@@ -1296,4 +1296,33 @@ export const CREATOR_TOOLS: CreatorTool[] = [
           "Preparing an SRT file for a video editor"
     ],
   },
+  {
+    slug: "moviie",
+    name: "Moviie",
+    tagline: "Video hosting for courses and sales pages, with protection and revenue analytics",
+    description: "Moviie is a Brazilian video hosting platform for course creators, marketers and software companies. It combines a customizable player with access protection, automatic captions, retention curves and analytics that connect views to sales. Plans run from R$79.90 to R$379.90 a month and differ by storage, bandwidth and AI credits rather than features, with a 14-day trial.",
+    category: "creator-platforms",
+    tags: ["video hosting","online courses","video protection","video analytics","brazil"],
+    url: "https://moviie.ai/",
+    pricing: "paid",
+    featured: false,
+    logo: "🎬",
+    domain: "moviie.ai",
+    pros: [
+          "All features are included on every plan",
+          "Protection tools for paid course videos",
+          "Captions do not use AI credits",
+          "API and webhooks for developers"
+    ],
+    cons: [
+          "Priced in Brazilian reais",
+          "No permanent free plan",
+          "Storage and bandwidth limits apply to each plan"
+    ],
+    useCases: [
+          "Course creator hosting paid lessons",
+          "Marketer measuring where viewers leave a sales video",
+          "SaaS team embedding onboarding videos"
+    ],
+  },
 ];
