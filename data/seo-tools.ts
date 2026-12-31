@@ -740,4 +740,33 @@ export const SEO_TOOL_TOOLS: SeoToolTool[] = [
           "Local business managing its listings"
     ],
   },
+  {
+    slug: "ai-rank-inspector",
+    name: "AI Rank Inspector",
+    tagline: "Free Chrome extension that checks a page for search and AI answer readiness",
+    description: "AI Rank Inspector opens beside a web page and runs about 60 checks on technical SEO, content, answer structure and trust signals. Each one is marked as passed, needing review or failed. Audits run in the browser, and data is sent only if you ask for an emailed report. The developer says its scores do not guarantee rankings or AI citations.",
+    category: "technical-seo",
+    tags: ["seo audit","chrome extension","aeo","geo","on-page seo"],
+    url: "https://airankinspector.com/",
+    pricing: "free",
+    featured: false,
+    logo: "🔎",
+    domain: "airankinspector.com",
+    pros: [
+          "Free to use",
+          "Standard audits run in the browser",
+          "Shows which items need attention",
+          "Clear about what a score means"
+    ],
+    cons: [
+          "Checks one page at a time",
+          "Very new, with few users so far",
+          "Emailed reports send your address and findings to its server"
+    ],
+    useCases: [
+          "Checking a post before publishing",
+          "Finding missing schema or meta tags",
+          "Freelancer reviewing a client page"
+    ],
+  },
 ];
