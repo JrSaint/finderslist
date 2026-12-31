@@ -1466,4 +1466,33 @@ export const DEVELOPER_TOOLS: DeveloperTool[] = [
           "Comparing results after changing router settings"
     ],
   },
+  {
+    slug: "favicondl",
+    name: "FaviconDL",
+    tagline: "Download any site's favicon, or fetch it through a free API",
+    description: "FaviconDL finds a website's favicon and lets you download it in common sizes. Developers can call a free API without a key and get an image or JSON that shows whether the icon came from the site or a fallback service. The site asks users to cache results and avoid heavy traffic.",
+    category: "api-tools",
+    tags: ["favicon","icon api","web development","free tool","image extraction"],
+    url: "https://favicondl.com/",
+    pricing: "free",
+    featured: false,
+    logo: "🔖",
+    domain: "favicondl.com",
+    pros: [
+          "No API key or account needed",
+          "Sizes from 16 to 512 pixels",
+          "JSON shows where each icon came from",
+          "Works from a simple URL"
+    ],
+    cons: [
+          "API examples differ between pages, so check the documentation",
+          "No stated uptime guarantee",
+          "Site logos remain the property of their owners"
+    ],
+    useCases: [
+          "Showing site icons in a link directory",
+          "Adding favicons to a bookmark app",
+          "Checking which icon a site serves"
+    ],
+  },
 ];
