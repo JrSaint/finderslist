@@ -1681,4 +1681,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Shopper comparing discounts"
     ],
   },
+  {
+    slug: "conveerter",
+    name: "Conveerter",
+    tagline: "Free online converters, calculators and text tools with no account",
+    description: "Conveerter is a free collection of browser tools for PDFs, images, video, units, text and data. Alongside the usual converters it has a speech-to-text tool and a short link analyzer. The site says no account or paid plan is needed, which suits quick one-off jobs more than regular heavy work.",
+    category: "automation",
+    tags: ["file conversion","unit converter","pdf tools","speech to text","free tool"],
+    url: "https://conveerter.com/",
+    pricing: "free",
+    featured: false,
+    logo: "🔄",
+    domain: "conveerter.com",
+    pros: [
+          "Free with no registration",
+          "Wide mix of file, unit and text tools",
+          "Speech to text exports TXT or DOCX",
+          "Nothing to install"
+    ],
+    cons: [
+          "Individual tools are basic next to dedicated apps",
+          "Check how files are handled before using confidential documents",
+          "We found no independent reviews"
+    ],
+    useCases: [
+          "Converting a PDF for a quick edit",
+          "Changing cooking or travel units",
+          "Dictating a short note into text"
+    ],
+  },
 ];
