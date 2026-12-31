@@ -179,4 +179,33 @@ export const INVOICING_TOOLS: InvoicingTool[] = [
           "Small crew replacing paper invoices"
     ],
   },
+  {
+    slug: "pocket-invoice",
+    name: "Pocket Invoice",
+    tagline: "Free invoice maker with PDF export and no sign-up",
+    description: "Pocket Invoice lets freelancers and small businesses fill in a template and download a PDF invoice without creating an account. There are 21 templates, and you can add a logo and change colors. The no-account version does not save records, email invoices or take payments, but iPhone and Android apps store clients and items for repeat work.",
+    category: "invoicing-software",
+    tags: ["free invoice generator","pdf invoice","freelancers","receipts","no sign-up"],
+    url: "https://www.freedominvoice.com/",
+    pricing: "free",
+    featured: false,
+    logo: "🧾",
+    domain: "freedominvoice.com",
+    pros: [
+          "Free with no account on the web",
+          "21 templates to choose from",
+          "iPhone and Android apps for saved clients",
+          "Also makes receipts"
+    ],
+    cons: [
+          "The web version does not save invoices",
+          "Does not email invoices or collect payments",
+          "Invoice details are sent to its server to create the PDF"
+    ],
+    useCases: [
+          "Freelancer sending a first invoice",
+          "Contractor making a quick PDF on site",
+          "Small seller creating a receipt"
+    ],
+  },
 ];
