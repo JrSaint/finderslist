@@ -476,4 +476,33 @@ export const FITNESS_APP_TOOLS: FitnessAppTool[] = [
           "Asking for a simple food swap"
     ],
   },
+  {
+    slug: "burnfat",
+    name: "BurnFat",
+    tagline: "iPhone calorie tracker that estimates fat loss from your daily deficit",
+    description: "BurnFat logs meals by photo, barcode or text and compares calories eaten with calories burned. It turns the difference into an estimated fat-loss figure and can read activity from Apple Health. The app is free to download with yearly and lifetime purchases, and its fat-loss number is an estimate, not a body measurement.",
+    category: "nutrition-diet",
+    tags: ["calorie tracker","calorie deficit","fat loss","food scanner","iphone"],
+    url: "https://getburnfat.app",
+    pricing: "freemium",
+    featured: false,
+    logo: "🔥",
+    domain: "getburnfat.app",
+    pros: [
+          "Shows a trend, not only daily calories",
+          "Logs by photo, barcode or text",
+          "Connects to Apple Health",
+          "Lifetime purchase available"
+    ],
+    cons: [
+          "iPhone only",
+          "Fat-loss figures are estimates",
+          "Not suitable as medical or eating disorder support"
+    ],
+    useCases: [
+          "Tracking a calorie deficit over several weeks",
+          "Scanning packaged food quickly",
+          "Seeing how activity changes your daily balance"
+    ],
+  },
 ];
