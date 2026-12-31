@@ -1383,4 +1383,33 @@ export const CREATOR_TOOLS: CreatorTool[] = [
           "Checking captions before uploading a video"
     ],
   },
+  {
+    slug: "instagram-reel-safe-zone",
+    name: "Instagram Reel Safe Zone",
+    tagline: "Check that Reel text and faces are not hidden behind Instagram's buttons",
+    description: "Instagram Reel Safe Zone places your image or video under an overlay of the Reels interface, so you can see what the caption and buttons may cover. It also previews profile grid and feed crops, and exports a transparent overlay for your editor. Files stay in the browser. It is not an Instagram product, and layouts change, so check in the app before posting.",
+    category: "video-editing",
+    tags: ["instagram reels","safe zone","video overlay","social video","free tool"],
+    url: "https://instagramreelsafezone.com/",
+    pricing: "free",
+    featured: false,
+    logo: "📐",
+    domain: "instagramreelsafezone.com",
+    pros: [
+          "Free with no signup",
+          "Works with images and video",
+          "Downloadable overlay for editing apps",
+          "Previews grid and feed crops"
+    ],
+    cons: [
+          "Covers Instagram only",
+          "The interface differs by device and can change",
+          "Not affiliated with Instagram or Meta"
+    ],
+    useCases: [
+          "Placing captions where viewers can read them",
+          "Checking a Reel cover on the profile grid",
+          "Building a reusable editing template"
+    ],
+  },
 ];
