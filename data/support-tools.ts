@@ -675,4 +675,33 @@ export const SUPPORT_TOOLS: SupportTool[] = [
           "Qualifying inbound leads before routing to sales"
     ],
   },
+  {
+    slug: "ollabear",
+    name: "Ollabear",
+    tagline: "AI agent for website chat, sales questions and support tickets",
+    description: "Ollabear answers routine customer questions, helps qualify sales leads and sorts support tickets, then passes a conversation to a person when needed. The company says it connects to more than 200 tools. The free plan covers 100 conversations a month and two seats without a card, while paid prices are not published.",
+    category: "help-desk",
+    tags: ["ai chatbot","customer support","ticket triage","lead qualification","free plan"],
+    url: "https://ollabear.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "🐻",
+    domain: "ollabear.com",
+    pros: [
+          "Free plan that does not expire",
+          "Handles both sales and support chats",
+          "Hands over to a person when needed",
+          "Large number of integrations claimed"
+    ],
+    cons: [
+          "Paid prices require contacting sales",
+          "Plan names differ between its pages",
+          "Few independent reviews"
+    ],
+    useCases: [
+          "Small business answering common questions after hours",
+          "Support team sorting incoming tickets",
+          "Sales team collecting details from website visitors"
+    ],
+  },
 ];
