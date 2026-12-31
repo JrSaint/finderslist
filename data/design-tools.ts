@@ -1394,4 +1394,33 @@ export const DESIGN_TOOLS: DesignTool[] = [
           "Checking whether a photo contains location data"
     ],
   },
+  {
+    slug: "woff2-font-preview",
+    name: "WOFF2 Font Preview",
+    tagline: "Preview web fonts, glyphs and variable axes in your browser",
+    description: "WOFF2 Font Preview opens a web font file so you can test it with your own text, check for missing characters and adjust variable settings. You can compare two fonts side by side and copy the CSS needed to use one. The site says font files stay in your browser, and each can be up to 25 MB.",
+    category: "asset-management",
+    tags: ["woff2","web fonts","font viewer","variable fonts","free tool"],
+    url: "https://woff2fontpreview.com/",
+    pricing: "free",
+    featured: false,
+    logo: "🔠",
+    domain: "woff2fontpreview.com",
+    pros: [
+          "Font files are not uploaded",
+          "Compares two fonts with the same text",
+          "Finds missing characters",
+          "Creates the CSS for you"
+    ],
+    cons: [
+          "Focused on WOFF2 files",
+          "Does not convert fonts",
+          "Check the font's license before using it"
+    ],
+    useCases: [
+          "Developer testing a variable font",
+          "Designer comparing two typefaces",
+          "Checking accents before launching a translated site"
+    ],
+  },
 ];
