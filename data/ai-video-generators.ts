@@ -591,4 +591,33 @@ export const AI_VIDEO_TOOLS: AIVideoTool[] = [
           "Comparing how different models handle one image"
     ],
   },
+  {
+    slug: "shottoprompt",
+    name: "ShotToPrompt",
+    tagline: "Turn a short reference clip into an editable prompt for AI video models",
+    description: "ShotToPrompt analyzes a clip of up to 15 seconds and breaks it into shots and actions, then drafts prompts you can edit for models such as Veo, Kling and Seedance. It does not generate video itself. New accounts get three free analyses, and a launch pack of 40 credits costs a one-time $7.99, with credits lasting 180 days.",
+    category: "ai-editing",
+    tags: ["video to prompt","prompt engineering","shot list","veo","kling"],
+    url: "https://shottoprompt.com/",
+    pricing: "paid",
+    featured: false,
+    logo: "🎯",
+    domain: "shottoprompt.com",
+    pros: [
+          "Breaks a clip into shots you can edit",
+          "Works with several video models",
+          "Failed analyses return the credit",
+          "One-time pack rather than a subscription"
+    ],
+    cons: [
+          "Clips are limited to 15 seconds",
+          "Credits expire after 180 days",
+          "You need a separate tool to generate the video"
+    ],
+    useCases: [
+          "Studying how a reference shot is built",
+          "Writing a more precise video prompt",
+          "Planning a short sequence before generating it"
+    ],
+  },
 ];
