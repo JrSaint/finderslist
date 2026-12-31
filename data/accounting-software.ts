@@ -395,4 +395,33 @@ export const ACCOUNTING_TOOLS: AccountingTool[] = [
           "Company tracking stock across branches"
     ],
   },
+  {
+    slug: "pathquest",
+    name: "PathQuest",
+    tagline: "Financial reporting and accounts payable automation for growing companies",
+    description: "PathQuest offers two connected products: reporting and forecasting on top of your accounting data, and software that automates supplier invoices and approvals. It suits mid-sized companies and accounting firms, especially those with several entities. Pricing is by quote and depends on the number of entities, reporting needs and integrations.",
+    category: "financial-reporting",
+    tags: ["financial reporting","accounts payable","forecasting","multi-entity","accounting firms"],
+    url: "https://pathquest.com",
+    pricing: "paid",
+    featured: false,
+    logo: "📊",
+    domain: "pathquest.com",
+    pros: [
+          "Reporting and accounts payable from one provider",
+          "Supports companies with several entities",
+          "Automates invoice approvals",
+          "Useful for accounting firms with many clients"
+    ],
+    cons: [
+          "No public price list",
+          "More than a very small business needs",
+          "Works alongside your accounting system rather than replacing it"
+    ],
+    useCases: [
+          "Finance team combining reports from several companies",
+          "Controller speeding up invoice approvals",
+          "Accounting firm preparing client reports"
+    ],
+  },
 ];
