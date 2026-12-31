@@ -694,4 +694,33 @@ export const FINANCE_TOOLS: FinanceTool[] = [
           "New contractor moving away from hourly billing"
     ],
   },
+  {
+    slug: "calculatorqueen",
+    name: "CalculatorQueen",
+    tagline: "Free paycheck, loan, tax and everyday calculators with the steps shown",
+    description: "CalculatorQueen is a free site with more than 350 calculators, including state paycheck, mortgage, loan and federal income tax estimates. It also covers math, exam scores, freight class and tips. Results show the formula and steps, and many pages state their limits, so treat the figures as planning estimates rather than payroll or tax advice.",
+    category: "payroll",
+    tags: ["paycheck calculator","loan calculator","income tax","calculators","free tool"],
+    url: "https://calculatorqueen.com/",
+    pricing: "free",
+    featured: false,
+    logo: "👑",
+    domain: "calculatorqueen.com",
+    pros: [
+          "Free with no signup",
+          "Shows the steps behind each answer",
+          "Covers finance, math, health and business",
+          "States the limits of its estimates"
+    ],
+    cons: [
+          "Does not run payroll or file taxes",
+          "Results depend on the figures you enter",
+          "Check tax rates against official sources"
+    ],
+    useCases: [
+          "Estimating take-home pay for a job offer",
+          "Comparing interest-only and full loan payments",
+          "Checking a freight class before asking for a quote"
+    ],
+  },
 ];
