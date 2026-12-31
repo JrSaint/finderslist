@@ -1739,4 +1739,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "DIYer reducing plywood waste"
     ],
   },
+  {
+    slug: "presentwell",
+    name: "PresentWell",
+    tagline: "Practice a more relaxed expression for video calls on iPhone and iPad",
+    description: "PresentWell is a camera-presence coach for people who feel stiff or tense on video. A 45-second check learns your relaxed expression, then short exercises work on smile, gaze and facial tension. The developer says analysis runs on your device and no video is uploaded. One check is free, and Pro costs $12.99 a month or $59.99 a year.",
+    category: "ai-productivity",
+    tags: ["video calls","camera presence","interview practice","on-device ai","iphone"],
+    url: "https://presentwell.tepesoft.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "🙂",
+    domain: "presentwell.tepesoft.com",
+    pros: [
+          "Face analysis runs on the device",
+          "Checks take under a minute",
+          "One free baseline check",
+          "Focused on a specific video call problem"
+    ],
+    cons: [
+          "Later checks need a subscription",
+          "iPhone and iPad only",
+          "Not a medical or mental health tool"
+    ],
+    useCases: [
+          "Preparing for a video interview",
+          "Warming up before recording a message",
+          "Remote worker who looks tense on calls"
+    ],
+  },
 ];
