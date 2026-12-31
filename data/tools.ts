@@ -3979,4 +3979,33 @@ export const TOOLS: Tool[] = [
           "Resizing a batch of images"
     ],
   },
+  {
+    slug: "readgzh",
+    name: "ReadGZH",
+    tagline: "Turn WeChat articles into clean text for you or your AI assistant",
+    description: "ReadGZH converts articles from WeChat Official Accounts into readable text or Markdown, which many AI tools cannot open directly. You can use it on the web, through an API or as an MCP server for Claude and Cursor. New articles cost credits, with a small daily free allowance and plans from 9 yuan a month, while articles already saved in its cache are free. The site is mainly in Chinese.",
+    category: "research",
+    tags: ["wechat","mcp","article reader","chinese content","api"],
+    url: "https://readgzh.site/",
+    pricing: "freemium",
+    featured: false,
+    logo: "📰",
+    domain: "readgzh.site",
+    pros: [
+          "Works with Claude and Cursor through MCP",
+          "Cached articles do not use credits",
+          "Low starting price",
+          "Web and API access"
+    ],
+    cons: [
+          "Website is mainly in Chinese",
+          "Free credits must be claimed daily",
+          "Articles belong to their authors, so check before republishing"
+    ],
+    useCases: [
+          "Researcher following Chinese industry news",
+          "Asking an AI assistant to summarize a WeChat article",
+          "Saving articles as Markdown notes"
+    ],
+  },
 ];
