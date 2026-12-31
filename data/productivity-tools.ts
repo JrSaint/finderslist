@@ -1768,4 +1768,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Remote worker who looks tense on calls"
     ],
   },
+  {
+    slug: "calkulator",
+    name: "Calkulator",
+    tagline: "Free calculators for age, time, sleep, BMI and work hours",
+    description: "Calkulator is a free site with calculators for everyday questions, including exact age, adding or subtracting time, sleep schedules, BMI and work hours. The age tool also shows a birthday countdown and the weekday you were born. It is handy for quick answers, but the health results are general estimates and its terms allow personal use only.",
+    category: "time-tracking",
+    tags: ["age calculator","time calculator","sleep calculator","bmi","free tool"],
+    url: "https://calkulator.org",
+    pricing: "free",
+    featured: false,
+    logo: "🎂",
+    domain: "calkulator.org",
+    pros: [
+          "Free to use",
+          "Covers dates, time, sleep and health",
+          "Time tool handles sums that pass midnight",
+          "Birthday countdown in the age tool"
+    ],
+    cons: [
+          "Terms limit it to personal, non-commercial use",
+          "Health figures are general estimates",
+          "Many free sites offer similar calculators"
+    ],
+    useCases: [
+          "Finding an exact age for a form",
+          "Adding up hours and minutes",
+          "Working out a bedtime from a wake-up time"
+    ],
+  },
 ];
