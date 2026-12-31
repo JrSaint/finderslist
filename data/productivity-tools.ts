@@ -1884,4 +1884,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Freelancer putting a code on a slide"
     ],
   },
+  {
+    slug: "altftool",
+    name: "AltFTool",
+    tagline: "Thousands of free browser tools for files, text, code and calculations",
+    description: "AltFTool is a very large collection of free online tools, including converters, PDF and image editors, calculators, developer helpers and small games. No account is needed, and the site is paid for by ads. It says most file tools work on your device and labels the few that send images to a server.",
+    category: "automation",
+    tags: ["online tools","pdf tools","calculators","developer utilities","free tool"],
+    url: "https://www.altftool.com/",
+    pricing: "free",
+    featured: false,
+    logo: "🧰",
+    domain: "altftool.com",
+    pros: [
+          "Free with no account",
+          "Covers a wide range of small jobs",
+          "Most file tools work on your device",
+          "Labels tools that use a server"
+    ],
+    cons: [
+          "Supported by ads",
+          "The size of the catalog makes quality uneven",
+          "Tool counts differ between pages"
+    ],
+    useCases: [
+          "Compressing an image quickly",
+          "Formatting JSON while coding",
+          "Merging PDFs without installing software"
+    ],
+  },
 ];
