@@ -1234,4 +1234,33 @@ export const CRM_TOOLS: CRMTool[] = [
           "Agency giving a client pipeline visibility"
     ],
   },
+  {
+    slug: "promptifi",
+    name: "Promptifi",
+    tagline: "Library of AI prompts and workflows for B2B sales teams",
+    description: "Promptifi collects more than 2,900 prompts for sales work, from account research and outreach to negotiation and renewals. They can be used with ChatGPT, Claude, Gemini and Copilot. You can read 100 prompts free, and Pro opens the full library for $12 a month or $89 a year. It is sold to individuals, with no team plan at present.",
+    category: "sales-engagement",
+    tags: ["ai prompts","b2b sales","sales enablement","outreach","prompt library"],
+    url: "https://promptifi.co/",
+    pricing: "freemium",
+    featured: false,
+    logo: "💬",
+    domain: "promptifi.co",
+    pros: [
+          "Organized around stages of a sale",
+          "Works with the main AI assistants",
+          "100 free prompts without a card",
+          "Annual plan costs less than paying monthly"
+    ],
+    cons: [
+          "No team or enterprise plan",
+          "Does not connect to your CRM",
+          "Prompts still need your own account details"
+    ],
+    useCases: [
+          "SDR preparing for a cold call",
+          "Account executive drafting a renewal email",
+          "Sales manager building a prompt playbook"
+    ],
+  },
 ];
