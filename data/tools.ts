@@ -3921,4 +3921,33 @@ export const TOOLS: Tool[] = [
           "Collecting evidence before talking to customers"
     ],
   },
+  {
+    slug: "ai-img-editor",
+    name: "AI Image Editor",
+    tagline: "Edit and generate images or short videos with several AI models",
+    description: "AI Image Editor is a browser workspace for changing photos with written instructions, generating images and making short videos. It offers several third-party models, each with its own credit cost. Image compression is free and runs on your device, while most AI work needs a monthly plan or credit pack.",
+    category: "image",
+    tags: ["ai image editor","image generation","ai video","multi-model","credits"],
+    url: "https://ai-img-editor.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "🖌️",
+    domain: "ai-img-editor.com",
+    pros: [
+          "Several image and video models in one account",
+          "Shows credit costs by model",
+          "Free image compressor",
+          "Credit packs do not reset each month"
+    ],
+    cons: [
+          "Every revision can use more credits",
+          "Subscription credits do not roll over",
+          "Trial allowance varies by account"
+    ],
+    useCases: [
+          "Changing one detail in a product photo",
+          "Making a T-shirt mockup",
+          "Comparing models on the same idea"
+    ],
+  },
 ];
