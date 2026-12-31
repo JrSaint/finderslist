@@ -1553,4 +1553,33 @@ export const DEVELOPER_TOOLS: DeveloperTool[] = [
           "Collecting public product data for research"
     ],
   },
+  {
+    slug: "openapi-schema-viewer",
+    name: "OpenAPI Schema Viewer",
+    tagline: "Browse OpenAPI and Swagger files in your browser without uploading them",
+    description: "OpenAPI Schema Viewer opens JSON or YAML API documents and lets you search endpoints, fields and models. It follows references between files and shows which routes use each schema. It supports Swagger 2.0 and OpenAPI 3.0 to 3.2, runs locally and has an offline version. It is a viewer, so use a separate validator for full checks.",
+    category: "api-tools",
+    tags: ["openapi","swagger","api documentation","schema viewer","free tool"],
+    url: "https://openapischemaviewer.com/",
+    pricing: "free",
+    featured: false,
+    logo: "📖",
+    domain: "openapischemaviewer.com",
+    pros: [
+          "Files are read in the browser",
+          "Shows where each schema is used",
+          "Supports several specification versions",
+          "Offline version available"
+    ],
+    cons: [
+          "Does not send test requests",
+          "Not a full validator",
+          "Share links contain the whole document"
+    ],
+    useCases: [
+          "Understanding an unfamiliar API",
+          "Tracing a field through nested models",
+          "Reviewing a private specification offline"
+    ],
+  },
 ];
