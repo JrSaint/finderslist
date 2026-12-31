@@ -1263,4 +1263,33 @@ export const CRM_TOOLS: CRMTool[] = [
           "Sales manager building a prompt playbook"
     ],
   },
+  {
+    slug: "localtry",
+    name: "LocalTry",
+    tagline: "CRM for service companies with jobs, scheduling, estimates and invoices",
+    description: "LocalTry puts customer records, sales pipelines, jobs, scheduling, estimates and invoices in one workspace. A Workspace Builder lets you add your own fields and views, and AI features help with routine tasks. Plans are listed at $59, $99 and $199, and the company advertises a separate $999 setup fee that is sometimes waived.",
+    category: "crm",
+    tags: ["service business","crm","job scheduling","estimates","invoicing"],
+    url: "https://localtry.com/",
+    pricing: "paid",
+    featured: false,
+    logo: "🧰",
+    domain: "localtry.com",
+    pros: [
+          "Sales and job management in one place",
+          "Custom fields and views",
+          "Includes estimates and invoices",
+          "Setup help with moving your data"
+    ],
+    cons: [
+          "Advertised $999 setup fee on top of the subscription",
+          "No free plan mentioned",
+          "We found no independent reviews"
+    ],
+    useCases: [
+          "Home service company tracking jobs and leads",
+          "Contractor sending estimates from one system",
+          "Small team replacing several separate apps"
+    ],
+  },
 ];
