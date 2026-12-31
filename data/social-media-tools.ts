@@ -761,4 +761,33 @@ export const SOCIAL_MEDIA_TOOLS: SocialMediaTool[] = [
           "Developer automating drafts through the API"
     ],
   },
+  {
+    slug: "oruclick",
+    name: "OruClick",
+    tagline: "Social media scheduling with AI content help, from a wider business suite",
+    description: "OruClick's Engage app schedules and publishes posts, helps write content with AI and tracks results, with connections for Facebook, Instagram and LinkedIn. It belongs to a larger business software suite priced in Indian rupees. Engage advertises a free starting tier, while the main site includes it in the top bundle, so confirm which plan covers what you need.",
+    category: "scheduling-publishing",
+    tags: ["social scheduling","ai content","content calendar","india","small business"],
+    url: "https://www.oruclick.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "📣",
+    domain: "oruclick.com",
+    pros: [
+          "Scheduling and analytics in one place",
+          "AI help with post writing",
+          "Free starting tier advertised",
+          "Can be combined with other business apps"
+    ],
+    cons: [
+          "Pricing differs between its two sites",
+          "Bundle prices are in rupees and billed for six or twelve months",
+          "Few independent reviews"
+    ],
+    useCases: [
+          "Small business planning a month of posts",
+          "Agency managing several brands",
+          "Indian company that wants marketing and business apps together"
+    ],
+  },
 ];
