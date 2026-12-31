@@ -1797,4 +1797,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Working out a bedtime from a wake-up time"
     ],
   },
+  {
+    slug: "discord-time-converter",
+    name: "Discord Time Converter",
+    tagline: "Create Discord timestamps that show in each reader's own time zone",
+    description: "Discord Time Converter turns a date and time zone into the code Discord uses for local times and countdowns. It covers all nine styles, previews each one and can decode an existing timestamp. It is free without an account and is not an official Discord tool.",
+    category: "communication",
+    tags: ["discord","timestamps","time zones","community tools","free tool"],
+    url: "https://discordtimeconverter.org/",
+    pricing: "free",
+    featured: false,
+    logo: "🕒",
+    domain: "discordtimeconverter.org",
+    pros: [
+          "Free with no signup",
+          "Previews all nine formats",
+          "Decodes existing timestamps",
+          "Works on a phone browser"
+    ],
+    cons: [
+          "Only useful for Discord",
+          "Repeating events need a new code each time",
+          "Discord has its own way to insert a time"
+    ],
+    useCases: [
+          "Announcing a game night across time zones",
+          "Adding a countdown to a server event",
+          "Working out what a timestamp code means"
+    ],
+  },
 ];
