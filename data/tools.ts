@@ -3863,4 +3863,33 @@ export const TOOLS: Tool[] = [
           "Digitizing a printed price list"
     ],
   },
+  {
+    slug: "wedwow",
+    name: "WedWow",
+    tagline: "Create AI wedding portraits from couple photos on iPhone",
+    description: "WedWow is an iPhone app that turns one to four couple photos into wedding portrait concepts in cinematic, destination and editorial styles. It suits planning, invitations or a brief for your photographer. Each image uses credits, from 2 for a preview to 34 for print quality, and the likeness depends on the photos you upload.",
+    category: "image",
+    tags: ["wedding photos","ai portraits","couples","iphone app","credits"],
+    url: "https://wedwow.tepesoft.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "💍",
+    domain: "wedwow.tepesoft.com",
+    pros: [
+          "Low-credit previews before a print-quality image",
+          "Several wedding styles",
+          "Can guide dress and scene changes",
+          "Useful as a visual brief for a photographer"
+    ],
+    cons: [
+          "iPhone only",
+          "Print-quality images use far more credits",
+          "Not a replacement for real wedding photos"
+    ],
+    useCases: [
+          "Couple exploring wedding styles",
+          "Making a save-the-date image",
+          "Showing a photographer the mood you want"
+    ],
+  },
 ];
