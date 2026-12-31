@@ -1336,4 +1336,33 @@ export const DESIGN_TOOLS: DesignTool[] = [
           "Beginner learning how 3D shapes unfold"
     ],
   },
+  {
+    slug: "fudge",
+    name: "Fudge",
+    tagline: "Inspect real websites for fonts, colors and layout, and pass them to your AI agent",
+    description: "Fudge studies live websites and returns their typography, colors, spacing and other design details. You can save references with a Chrome extension or connect AI coding tools through its MCP server, so they build from real examples. There is a free tier, but its limits and paid prices differ between the company's pages, so check them before subscribing.",
+    category: "ui-design",
+    tags: ["design references","web design","mcp","typography","color palettes"],
+    url: "https://design.withfudge.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🍫",
+    domain: "design.withfudge.com",
+    pros: [
+          "Pulls design details from live sites",
+          "MCP server for AI coding tools",
+          "Chrome extension for saving references",
+          "Free tier to try"
+    ],
+    cons: [
+          "Prices differ between the company's own pages",
+          "Free access to AI features is limited or unclear",
+          "Use it for reference, not for copying another site's design"
+    ],
+    useCases: [
+          "Finding a font pairing used on a real site",
+          "Giving a coding agent better design direction",
+          "Collecting references before a redesign"
+    ],
+  },
 ];
