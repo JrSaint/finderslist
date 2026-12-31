@@ -3950,4 +3950,33 @@ export const TOOLS: Tool[] = [
           "Comparing models on the same idea"
     ],
   },
+  {
+    slug: "utilmesh",
+    name: "UtilMesh",
+    tagline: "Free AI image and video tools plus everyday file utilities, with no login",
+    description: "UtilMesh offers free browser tools for making AI images and videos, creating favicons, resizing images and working with documents. It also publishes AI API price comparisons. The free AI image options send prompts to outside services where results may be public, so do not enter private information.",
+    category: "image",
+    tags: ["free ai image generator","ai video","favicon generator","image tools","free tool"],
+    url: "https://utilmesh.com/topics/free-ai-image-and-video-tools",
+    pricing: "free",
+    featured: false,
+    logo: "🕸️",
+    domain: "utilmesh.com",
+    pros: [
+          "Many tools need no login or API key",
+          "AI and file tools in one place",
+          "Privacy policy explains where prompts go",
+          "Free to use"
+    ],
+    cons: [
+          "Prompts and images may be shared publicly",
+          "Quality and speed depend on outside services",
+          "Usage limits are not clearly stated"
+    ],
+    useCases: [
+          "Trying AI images without an account",
+          "Making a favicon for a new site",
+          "Resizing a batch of images"
+    ],
+  },
 ];
