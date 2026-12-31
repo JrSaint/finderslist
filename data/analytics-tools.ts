@@ -566,4 +566,33 @@ export const ANALYTICS_TOOLS: AnalyticsTool[] = [
           "Sending scheduled alerts when database values change"
     ],
   },
+  {
+    slug: "csv-datalog-viewer",
+    name: "CSV Datalog Viewer",
+    tagline: "Graph and compare ECU and sensor logs in your browser",
+    description: "CSV Datalog Viewer turns logs from engine control units, OBD scanners and other sensors into charts you can zoom and compare. It opens CSV, TSV and TXT files up to 100 MB, handles up to three logs at once and names support for exports from Haltech, MoTeC, COBB and others. It is free without an account, and it only displays data, so it cannot tell you whether a tune is safe.",
+    category: "bi-dashboards",
+    tags: ["csv","ecu logs","automotive","sensor data","free tool"],
+    url: "https://csvdatalogviewer.com/",
+    pricing: "free",
+    featured: false,
+    logo: "🏎️",
+    domain: "csvdatalogviewer.com",
+    pros: [
+          "Free with no account",
+          "Compares up to three logs",
+          "Works with exports from many loggers",
+          "Exports charts and selected rows"
+    ],
+    cons: [
+          "Shows data but does not diagnose problems",
+          "Some logger formats need manual import settings",
+          "Files are limited to 100 MB"
+    ],
+    useCases: [
+          "Comparing two runs after a tuning change",
+          "Checking a sensor reading over time",
+          "Sharing a chart with a tuner"
+    ],
+  },
 ];
