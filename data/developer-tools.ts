@@ -1524,4 +1524,33 @@ export const DEVELOPER_TOOLS: DeveloperTool[] = [
           "Comparing registrars before buying"
     ],
   },
+  {
+    slug: "datablue",
+    name: "DataBlue",
+    tagline: "Web scraping, crawling and search result APIs on one credit balance",
+    description: "DataBlue offers APIs that turn web pages, whole sites and Google results into Markdown or JSON for apps and AI projects. Each endpoint uses a set number of credits, and crawled pages that fail are not charged. New accounts get 1,000 one-time credits, with plans from $29 a month. Check each site's terms before collecting its data.",
+    category: "api-tools",
+    tags: ["web scraping api","crawling","serp api","structured data","ai data"],
+    url: "https://www.datablue.dev",
+    pricing: "freemium",
+    featured: false,
+    logo: "🔵",
+    domain: "datablue.dev",
+    pros: [
+          "Several types of web data under one account",
+          "Failed crawl pages are not charged",
+          "Free credits without a card",
+          "One-time packs do not expire"
+    ],
+    cons: [
+          "Credit costs vary by endpoint",
+          "Credit packs are not refundable",
+          "You are responsible for following site terms and privacy rules"
+    ],
+    useCases: [
+          "Feeding documentation pages to an AI app",
+          "Tracking search results for a set of keywords",
+          "Collecting public product data for research"
+    ],
+  },
 ];
