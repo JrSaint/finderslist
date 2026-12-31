@@ -1826,4 +1826,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Working out what a timestamp code means"
     ],
   },
+  {
+    slug: "files-converter",
+    name: "Files Converter",
+    tagline: "More than 300 free file tools that run in your browser",
+    description: "Files Converter brings together over 300 tools for PDFs, images and other files, including merging, splitting, compressing and converting. The site says files are handled on your device and not uploaded, and no account is needed. Very large files depend on how much memory your browser has.",
+    category: "automation",
+    tags: ["file conversion","pdf tools","image compression","browser-based","free tool"],
+    url: "https://filesconv.online",
+    pricing: "free",
+    featured: false,
+    logo: "🗃️",
+    domain: "filesconv.online",
+    pros: [
+          "No account needed",
+          "Files stay on your device, according to the site",
+          "Large range of tools",
+          "Nothing to install"
+    ],
+    cons: [
+          "Large files can strain the browser",
+          "Individual tools are basic",
+          "We found no independent reviews"
+    ],
+    useCases: [
+          "Merging PDFs before sending them",
+          "Compressing images for a website",
+          "Turning a set of photos into one PDF"
+    ],
+  },
 ];
