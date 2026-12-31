@@ -967,4 +967,33 @@ export const SECURITY_TOOLS: SecurityTool[] = [
           "Collecting records for a compliance review"
     ],
   },
+  {
+    slug: "frontend-watch",
+    name: "frontend.watch",
+    tagline: "Alerts when your website is copied, hijacked or changed without permission",
+    description: "frontend.watch monitors domains for phishing copies, DNS changes, certificate changes and unexpected edits to page content. It sends an alert when something looks wrong, which matters most for sites that handle logins or payments. You can sign up online, though we could not find public prices.",
+    category: "network-security",
+    tags: ["website monitoring","dns hijacking","phishing detection","tls monitoring","change detection"],
+    url: "https://frontend.watch/",
+    pricing: "freemium",
+    featured: false,
+    logo: "👁️",
+    domain: "frontend.watch",
+    pros: [
+          "Covers DNS, certificates and page content",
+          "Real-time alerts",
+          "Watches for phishing copies",
+          "Quick online signup"
+    ],
+    cons: [
+          "Pricing is not easy to find",
+          "Alerts you to problems but does not fix them",
+          "We found no independent reviews"
+    ],
+    useCases: [
+          "Online store watching for tampered checkout pages",
+          "Crypto project guarding against DNS hijacking",
+          "Agency monitoring client websites"
+    ],
+  },
 ];
