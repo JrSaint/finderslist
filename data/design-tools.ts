@@ -1365,4 +1365,33 @@ export const DESIGN_TOOLS: DesignTool[] = [
           "Collecting references before a redesign"
     ],
   },
+  {
+    slug: "geotaggingphotos",
+    name: "GeotaggingPhotos",
+    tagline: "Add or edit GPS location and EXIF data on photos in your browser",
+    description: "GeotaggingPhotos writes location data to images after you enter coordinates or place a pin on a map. It can tag up to 50 photos at once and shows any GPS data already in a file. The site says files are processed in your browser. Remember that location data stays with a photo when you share it, so avoid tagging private places.",
+    category: "asset-management",
+    tags: ["geotagging","exif editor","gps","photo metadata","free tool"],
+    url: "https://www.geotaggingphotos.com/",
+    pricing: "free",
+    featured: false,
+    logo: "📍",
+    domain: "geotaggingphotos.com",
+    pros: [
+          "Free to use",
+          "Tags up to 50 photos together",
+          "Shows existing location data",
+          "Map pin or typed coordinates"
+    ],
+    cons: [
+          "One location applies to the whole batch",
+          "Pages disagree on HEIC support",
+          "Shared photos can reveal where they were taken"
+    ],
+    useCases: [
+          "Photographer organizing travel images",
+          "Drone operator adding missing coordinates",
+          "Checking whether a photo contains location data"
+    ],
+  },
 ];
