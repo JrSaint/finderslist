@@ -1325,4 +1325,33 @@ export const CREATOR_TOOLS: CreatorTool[] = [
           "SaaS team embedding onboarding videos"
     ],
   },
+  {
+    slug: "dwnld",
+    name: "DWNLD",
+    tagline: "Desktop media downloader with batch queues for Mac and Windows",
+    description: "DWNLD saves video, audio, clips and article images from supported sites, with a queue you can pause, resume and retry. It is aimed at editors who need files ready for their software. The free version has every feature but allows five downloads in 24 hours, and a lifetime Pro license costs $9.99. Use it only for media you own or have permission to save, and check each site's terms.",
+    category: "video-editing",
+    tags: ["video downloader","batch download","mac","windows","one-time purchase"],
+    url: "https://byctrlone.com/dwnld",
+    pricing: "freemium",
+    featured: false,
+    logo: "⬇️",
+    domain: "byctrlone.com",
+    pros: [
+          "Free version includes every feature",
+          "Lifetime license instead of a subscription",
+          "Pause, resume and retry each item",
+          "Saves clips and audio as well as full videos"
+    ],
+    cons: [
+          "Free use is limited to five downloads in 24 hours",
+          "Many platforms restrict downloading in their terms",
+          "The site does not name the sources it supports"
+    ],
+    useCases: [
+          "Editor saving client-approved footage",
+          "Creator backing up their own uploads",
+          "Collecting public-domain clips for a project"
+    ],
+  },
 ];
