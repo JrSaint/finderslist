@@ -1611,4 +1611,33 @@ export const DEVELOPER_TOOLS: DeveloperTool[] = [
           "Checking what is inside a test JWT"
     ],
   },
+  {
+    slug: "xgr-mcp-gateway",
+    name: "XGR MCP Gateway",
+    tagline: "Open-source MCP server that connects AI agents to XGRChain data and workflows",
+    description: "XGR MCP Gateway lets AI assistants read XGRChain blocks, search its explorer and inspect workflow sessions through the Model Context Protocol. It can also prepare blockchain actions, which you sign in your own wallet. It is Apache-2.0 licensed with mainnet and testnet endpoints, and the testnet is the safer place to start because mainnet actions can involve real funds.",
+    category: "api-tools",
+    tags: ["mcp","blockchain","xgrchain","ai agents","open source"],
+    url: "https://github.com/xgr-network/xgr-mcp",
+    pricing: "free",
+    featured: false,
+    logo: "⛓️",
+    domain: "github.com",
+    pros: [
+          "Open source under Apache 2.0",
+          "States that it never holds your private keys",
+          "Separate testnet endpoint",
+          "Can be self-hosted"
+    ],
+    cons: [
+          "Only useful for the XGR network",
+          "Very small project with little public adoption",
+          "Self-hosting needs an explorer and a Postgres mirror"
+    ],
+    useCases: [
+          "Developer querying XGRChain from an AI assistant",
+          "Testing a workflow on the testnet",
+          "Preparing a transaction for manual signing"
+    ],
+  },
 ];
