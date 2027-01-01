@@ -293,4 +293,33 @@ export const REAL_ESTATE_TOOLS: RealEstateTool[] = [
           "Land buyer comparing zoning limits"
     ],
   },
+  {
+    slug: "simple-virtual-tour",
+    name: "Simple Virtual Tour",
+    tagline: "Build 360° property tours on your own server or in the cloud",
+    description: "Simple Virtual Tour lets agents, photographers and agencies create 360° tours with hotspots, maps and lead forms. You can buy the self-hosted version once, from $79, or use the cloud service, which has a small free plan and paid plans from €2.99 a month. Plugins for AI tools, Google Street View and reselling tours cost extra on the self-hosted version.",
+    category: "lead-generation",
+    tags: ["virtual tours","360 photos","self-hosted","property marketing","one-time purchase"],
+    url: "https://simplevirtualtour.com",
+    pricing: "freemium",
+    featured: false,
+    logo: "🏠",
+    domain: "simplevirtualtour.com",
+    pros: [
+          "One-time price for the self-hosted version",
+          "Low-cost cloud plans",
+          "Lead forms inside the tour",
+          "Can be resold as a service with a plugin"
+    ],
+    cons: [
+          "Free cloud plan covers one tour and adds a watermark",
+          "Self-hosting needs a PHP and MySQL server",
+          "Several features are sold as separate plugins"
+    ],
+    useCases: [
+          "Agent adding a walkthrough to a listing",
+          "Photographer selling tours to property clients",
+          "Agency hosting tours on its own server"
+    ],
+  },
 ];
