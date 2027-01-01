@@ -587,4 +587,33 @@ export const TEST_PREP_TOOLS: TestPrepTool[] = [
           "Adding low-cost practice alongside an official study guide"
     ],
   },
+  {
+    slug: "lsat-lens",
+    name: "LSAT Lens",
+    tagline: "Turn LawHub practice test reports into a list of question types to study",
+    description: "LSAT Lens reads a completed LawHub score report and shows which Logical Reasoning and Reading Comprehension question types cost you the most points. You can upload the PDF or use an optional browser extension, then follow recent and lifetime accuracy. Three saved tests are free, and unlimited history costs $7.99 a month. It is independent of LSAC and does not claim to raise scores.",
+    category: "lsat",
+    tags: ["lsat","practice test analysis","lawhub","study plan","law school"],
+    url: "https://www.lsatlens.store",
+    pricing: "freemium",
+    featured: false,
+    logo: "🔍",
+    domain: "lsatlens.store",
+    pros: [
+          "Breaks results down by question type",
+          "Three saved tests are free",
+          "Tracks accuracy over time",
+          "Low monthly price"
+    ],
+    cons: [
+          "Needs completed LawHub tests to work",
+          "Does not include lessons or practice questions",
+          "The company says score gains have not been proven"
+    ],
+    useCases: [
+          "Finding weak question types after a practice test",
+          "Self-studying student planning the next week",
+          "Tutor reviewing a student's recent tests"
+    ],
+  },
 ];
