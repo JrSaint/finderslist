@@ -1539,4 +1539,33 @@ export const DESIGN_TOOLS: DesignTool[] = [
           "Designing a photo calendar"
     ],
   },
+  {
+    slug: "image-resizer-tool",
+    name: "Image Resizer Tool",
+    tagline: "Resize images by pixels in your browser without signing up",
+    description: "Image Resizer Tool changes the width and height of pictures for websites, email or social posts and lets you download the results together. The site also links to tools for hitting a target file size, converting formats, cropping and flipping. It is free without an account, and the site says images are not uploaded to its server.",
+    category: "graphic-design",
+    tags: ["image resizer","crop","image converter","browser-based","free tool"],
+    url: "https://imageresizer.tools/",
+    pricing: "free",
+    featured: false,
+    logo: "📐",
+    domain: "imageresizer.tools",
+    pros: [
+          "Free with no account",
+          "Images are processed in the browser, according to the site",
+          "Download all results at once",
+          "Related tools for cropping and conversion"
+    ],
+    cons: [
+          "File size and format limits are not stated on the homepage",
+          "Basic next to a full image editor",
+          "Many free sites offer the same function"
+    ],
+    useCases: [
+          "Shrinking a photo for an email",
+          "Matching an image to a social media size",
+          "Preparing pictures for a website"
+    ],
+  },
 ];
