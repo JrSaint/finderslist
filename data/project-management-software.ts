@@ -716,4 +716,33 @@ export const PROJECT_MANAGEMENT_TOOLS: ProjectManagementTool[] = [
           "Arranging a seating plan as guests confirm"
     ],
   },
+  {
+    slug: "nomoi-governance",
+    name: "NOMOI Governance",
+    tagline: "Exception register that shows PMOs only the projects that need attention",
+    description: "NOMOI Governance is built for PMO and delivery leaders who want to see problems rather than full status reports. Original plan dates stay fixed, healthy projects stay quiet, and off-track ones show the reason, the owner and the decision needed. It also covers vendor scoring and contract renewals. Plans start at AED 299 a month for up to five active projects, with a 30-day trial.",
+    category: "enterprise-ppm",
+    tags: ["pmo","project governance","exception reporting","vendor management","uae"],
+    url: "https://governance.nomoi.ai/",
+    pricing: "paid",
+    featured: false,
+    logo: "🚦",
+    domain: "governance.nomoi.ai",
+    pros: [
+          "Keeps the original plan dates visible",
+          "Unlimited seats on every plan",
+          "30-day trial without a card",
+          "Project data is stored in Frankfurt, according to the site"
+    ],
+    cons: [
+          "Entry plan is limited to five active projects",
+          "Not a tool for day-to-day task management",
+          "We found no independent reviews"
+    ],
+    useCases: [
+          "PMO lead reporting only red and amber projects",
+          "Delivery manager recording date-change requests",
+          "Company tracking vendor contract renewals"
+    ],
+  },
 ];
