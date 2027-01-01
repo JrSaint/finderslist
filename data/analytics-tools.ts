@@ -595,4 +595,33 @@ export const ANALYTICS_TOOLS: AnalyticsTool[] = [
           "Sharing a chart with a tuner"
     ],
   },
+  {
+    slug: "pickproof",
+    name: "PickProof",
+    tagline: "Record sports picks before the event and measure how they perform",
+    description: "PickProof keeps a time-stamped record of sports picks so results cannot be quietly edited later. It reports units, return, win rate and closing line value, and eligible picks can be shared as public receipts. It does not take bets or give betting advice. Recording is free, while Pro costs $9.99 a month or $99.99 a year and adds private picks and advanced filters.",
+    category: "bi-dashboards",
+    tags: ["sports analytics","pick tracking","closing line value","performance tracking","verification"],
+    url: "https://pickproof.app/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🧾",
+    domain: "pickproof.app",
+    pros: [
+          "Picks are recorded before the event",
+          "Public receipts others can check",
+          "Core recording is free",
+          "Web, iPhone and Android subscriptions"
+    ],
+    cons: [
+          "Private picks require Pro",
+          "The Pro trial needs a payment method",
+          "A good past record does not predict future results"
+    ],
+    useCases: [
+          "Analyst publishing a checkable track record",
+          "Fan reviewing how past picks performed",
+          "Checking whether a pick beat the closing line"
+    ],
+  },
 ];
