@@ -1568,4 +1568,33 @@ export const DESIGN_TOOLS: DesignTool[] = [
           "Preparing pictures for a website"
     ],
   },
+  {
+    slug: "discord-sticker-compressor",
+    name: "Discord Sticker Compressor",
+    tagline: "Turn images and GIFs into stickers that meet Discord's size limits",
+    description: "Discord Sticker Compressor converts GIF, APNG, WebP, PNG or JPG files into 320 by 320 stickers under Discord's 512 KB limit. It handles up to ten files at a time and animations of up to five seconds. It is free without an account, files stay on your device, and it is not connected to Discord.",
+    category: "motion",
+    tags: ["discord","stickers","apng","image compression","free tool"],
+    url: "https://discordstickercompressor.com/",
+    pricing: "free",
+    featured: false,
+    logo: "🗜️",
+    domain: "discordstickercompressor.com",
+    pros: [
+          "Free with no account",
+          "Works with still and animated files",
+          "Processes up to ten files together",
+          "Files are not uploaded, according to the site"
+    ],
+    cons: [
+          "Made for Discord stickers only",
+          "Animations are limited to five seconds",
+          "Heavy compression can reduce quality"
+    ],
+    useCases: [
+          "Server owner adding custom stickers",
+          "Artist preparing an animated sticker",
+          "Fixing a file Discord rejected as too large"
+    ],
+  },
 ];
