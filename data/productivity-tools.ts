@@ -1913,4 +1913,33 @@ export const PRODUCTIVITY_TOOLS: ProductivityTool[] = [
           "Merging PDFs without installing software"
     ],
   },
+  {
+    slug: "wellsplit",
+    name: "WellSplit",
+    tagline: "Free calculators for splitting rent, bills and group costs fairly",
+    description: "WellSplit is a set of free web calculators for sharing costs between couples, roommates and groups. It can divide household bills by income and rent by room size, as well as splitting a shared expense. It works out the numbers only, so you will need another app to track who has paid over time.",
+    category: "automation",
+    tags: ["bill splitting","rent split","expense calculator","roommates","free tool"],
+    url: "https://www.wellsplit.net/",
+    pricing: "free",
+    featured: false,
+    logo: "🧮",
+    domain: "wellsplit.net",
+    pros: [
+          "Free to use",
+          "Splits household bills by income",
+          "Weighs rent by room size",
+          "Separate calculators for couples, roommates and groups"
+    ],
+    cons: [
+          "No running balance or payment tracking described",
+          "The homepage does not say how entries are handled",
+          "We found no independent reviews"
+    ],
+    useCases: [
+          "Couple sharing bills on different incomes",
+          "Roommates agreeing on rent for unequal rooms",
+          "Friends dividing the cost of a trip"
+    ],
+  },
 ];
