@@ -1510,4 +1510,33 @@ export const DESIGN_TOOLS: DesignTool[] = [
           "Team exporting tokens for a design system"
     ],
   },
+  {
+    slug: "mycollages",
+    name: "MyCollages",
+    tagline: "Free photo collage maker with no sign-up or watermark",
+    description: "MyCollages is a browser editor for arranging photos in grids or creative shapes, with frames, text and a photo calendar. Smart fill suggests a layout, keeps faces in view and points out duplicates. You can export PNG, JPG, MP4 or a 300 DPI PDF, and the site says photos never leave your device. It is paid for by ads.",
+    category: "graphic-design",
+    tags: ["photo collage","collage maker","templates","print pdf","free tool"],
+    url: "https://mycollages.io",
+    pricing: "free",
+    featured: false,
+    logo: "🖼️",
+    domain: "mycollages.io",
+    pros: [
+          "Free with no sign-up or watermark",
+          "Accepts HEIC photos from iPhones",
+          "Print-ready PDF export",
+          "Photos stay on your device, according to the site"
+    ],
+    cons: [
+          "Ads appear often",
+          "Photos are limited to 20 MB each",
+          "The homepage does not name the company behind it"
+    ],
+    useCases: [
+          "Making a family photo collage to print",
+          "Creating a quick collage for social media",
+          "Designing a photo calendar"
+    ],
+  },
 ];
