@@ -1582,4 +1582,33 @@ export const DEVELOPER_TOOLS: DeveloperTool[] = [
           "Reviewing a private specification offline"
     ],
   },
+  {
+    slug: "decode-base64",
+    name: "Decode Base64",
+    tagline: "Encode and decode Base64 text, files, images and JWTs in your browser",
+    description: "Decode Base64 converts text in both directions, with standard and URL-safe modes and automatic detection. Separate pages handle files, images, PDFs, data URLs, hex and JWTs. The site says normal conversions run locally, but it also offers share links, so avoid using those with private values.",
+    category: "api-tools",
+    tags: ["base64","encoder","decoder","jwt","browser-based","free tool"],
+    url: "https://decode-base64.com/",
+    pricing: "free",
+    featured: false,
+    logo: "🔡",
+    domain: "decode-base64.com",
+    pros: [
+          "Free with no account",
+          "Supports URL-safe Base64",
+          "Handles files and images as well as text",
+          "Includes a validator"
+    ],
+    cons: [
+          "The homepage does not explain how share links are stored",
+          "File size limits are not stated",
+          "Many free tools do the same basic job"
+    ],
+    useCases: [
+          "Reading an encoded value from an API response",
+          "Turning a small image into a data URL",
+          "Checking what is inside a test JWT"
+    ],
+  },
 ];
