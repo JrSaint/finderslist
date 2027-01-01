@@ -1481,4 +1481,33 @@ export const DESIGN_TOOLS: DesignTool[] = [
           "Freelancer starting client designs from a kit"
     ],
   },
+  {
+    slug: "oklch-color-palette-generator",
+    name: "OKLCH Color Palette Generator",
+    tagline: "Build OKLCH color scales, check contrast and export design tokens",
+    description: "OKLCH Color Palette Generator, also called OKLCH Palette Lab, creates color scales of 3 to 15 steps, harmony palettes and palettes taken from an image. It checks WCAG contrast, previews APCA and exports CSS variables, Tailwind v4 themes and design-token JSON. It runs in the browser, but share links show your colors and settings to anyone who has the link.",
+    category: "ui-design",
+    tags: ["oklch","color palette","design tokens","contrast checker","tailwind","free tool"],
+    url: "https://oklchcolorpalettegenerator.com/",
+    pricing: "free",
+    featured: false,
+    logo: "🎨",
+    domain: "oklchcolorpalettegenerator.com",
+    pros: [
+          "WCAG checks alongside the palette",
+          "Exports CSS, Tailwind v4 and token JSON",
+          "Supports sRGB and Display P3",
+          "Can pull a palette from an image"
+    ],
+    cons: [
+          "Shared image palettes can include samples from the original",
+          "APCA is offered as a preview",
+          "Source images are limited to 12 MB"
+    ],
+    useCases: [
+          "Developer creating a Tailwind color scale",
+          "Designer checking text contrast",
+          "Team exporting tokens for a design system"
+    ],
+  },
 ];
