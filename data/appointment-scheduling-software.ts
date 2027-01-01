@@ -551,4 +551,33 @@ export const APPOINTMENT_SCHEDULING_TOOLS: AppointmentSchedulingTool[] = [
           "Small team wanting a free Calendly-style booking page"
     ],
   },
+  {
+    slug: "rehberlix",
+    name: "Rehberlix",
+    tagline: "Lessons, appointments, progress and payments for tutors, coaches and parents",
+    description: "Rehberlix is a planning app for private tutors, coaches, parents and people following their own study plan. It keeps a weekly calendar with reminders, session notes, learner or client history and payment records, and the home screen changes to suit your role. It is available in Turkish and English, but its website does not publish prices.",
+    category: "professional-services",
+    tags: ["tutoring","coaching","lesson planning","turkish","payment tracking","mobile app"],
+    url: "https://rehberlix.com/",
+    pricing: "freemium",
+    featured: false,
+    logo: "🧭",
+    domain: "rehberlix.com",
+    pros: [
+          "Home screen adapts to your role",
+          "Session notes and payments kept with each client",
+          "Parents can follow a child's plan",
+          "Web, iPhone and Android versions"
+    ],
+    cons: [
+          "Prices and free limits are not shown on the website",
+          "No public self-booking page is described",
+          "We found no independent reviews"
+    ],
+    useCases: [
+          "Private tutor tracking lessons and payments",
+          "Coach keeping notes between sessions",
+          "Parent following a child's study plan"
+    ],
+  },
 ];
